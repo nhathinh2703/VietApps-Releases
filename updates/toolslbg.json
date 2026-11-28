@@ -1,11 +1,11 @@
 {
   "appId": "ToolsLBG",
   "appName": "Tools-LBG",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-11-26",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/toolslbg-v1.0.1/ToolsLBG_v1.0.1.zip",
-  "sha256": "D0F099B726CF4B0152F719404EAB873AA9624E2A1EA8CD4F13B7809ABFB972E9",
-  "changelog": "### Tools-LBG v1.0.1 - Bản cập nhật cải tiến\n\n- Sửa tiêu đề phần 1: Tinh gọn thành '1. CHỌN DỮ LIỆU ĐẦU VÀO'.\n- Tích hợp kiểm tra cập nhật online tự động qua VietUpdate.\n- Cố định kích thước cửa sổ ứng dụng (FixedSingle) chống vỡ khung hình.",
+  "releaseDate": "2026-11-28",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/toolslbg-v1.0.2/ToolsLBG_v1.0.2.zip",
+  "sha256": "717C9E9FA77DD2A3E5DDBA2667FE4D8E5DEF14E9B716FB31ACCE73E08530E160",
+  "changelog": "### Tools-LBG v1.0.2 - Cải tiến mẫu GV Chuyên & Đặt tên tệp\n\n- Loại bỏ triệt để dòng chữ ký 'Người lập biểu' xuất hiện nhầm trong bảng.\n- Tự động ngắt trang (Page Break) sau Tuần 1 cho mẫu GV chuyên.\n- Chuẩn hóa tên file Word xuất ra: LBG _ TUAN {X+Y} _ {TÊN GV}.",
   "isMandatory": false
 }
