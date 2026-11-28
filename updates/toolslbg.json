@@ -1,11 +1,11 @@
 {
   "appId": "ToolsLBG",
   "appName": "Tools-LBG",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-11-28",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/toolslbg-v1.0.2/ToolsLBG_v1.0.2.zip",
-  "sha256": "717C9E9FA77DD2A3E5DDBA2667FE4D8E5DEF14E9B716FB31ACCE73E08530E160",
-  "changelog": "### Tools-LBG v1.0.2 - Cải tiến mẫu GV Chuyên & Đặt tên tệp\n\n- Loại bỏ triệt để dòng chữ ký 'Người lập biểu' xuất hiện nhầm trong bảng.\n- Tự động ngắt trang (Page Break) sau Tuần 1 cho mẫu GV chuyên.\n- Chuẩn hóa tên file Word xuất ra: LBG _ TUAN {X+Y} _ {TÊN GV}.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/toolslbg-v1.0.3/ToolsLBG_v1.0.3.zip",
+  "sha256": "1A9261AF0179F8AB4A0A300319AECD861A1374D4E652ACEE5C1B3B1B6FB7B191",
+  "changelog": "### Tools-LBG v1.0.3 - Hoàn thiện bố cục 3 trang & Đồng bộ người ký\n\n- Chuẩn hóa bố cục 3 trang GV Chuyên: Trang 1 (Tuần A) -> Trang 2 (Tuần B) -> Trang 3 (Ký tên), không sinh trang trắng.\n- Đồng nhất khoảng cách giữa tiêu đề và bảng (không bị dính liền ở trang 2).\n- Tự động lấy tên giáo viên từ file Excel và bảo toàn cấu hình ký khi chuyển chế độ.",
   "isMandatory": false
 }
