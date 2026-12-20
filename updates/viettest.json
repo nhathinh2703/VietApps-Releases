@@ -5,7 +5,7 @@
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-20",
     "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.0/VietTest_v1.0.0.zip",
-    "sha256":  "281863DAC2D9BB3D6CEE2FBF5B13F571D728F18DDA10ECED1E57A53DDD35E276",
+    "sha256":  "3F9EECEC3C7AC404123EE7BE88025D6ADAC4E29796C8CEA7C96860D81DB3BB69",
     "changelog":  "### VietTest v1.0.0 - Hệ thống Khảo thí \u0026 Thi trực tuyến LAN (Bản phát hành chuẩn)\n\n- Tổ chức thi phòng máy LAN trực tuyến ổn định với 4 dạng câu hỏi chuẩn GDPT 2018 (Nhiều lựa chọn, Đúng/Sai, Trả lời ngắn, Tự luận) và đồng bộ đề chuẩn hóa trực tiếp từ VietMix.\n- Hiển thị đầy đủ ngữ liệu / đề dẫn chung (`[\u003cNHOM\u003e]`) trên mọi câu hỏi thuộc cùng chùm bài đọc hoặc sơ đồ cơ sở dữ liệu ngay trên màn hình làm bài và xem lại.\n- Tích hợp chấm bài Tự luận thông minh bằng Gemini AI (hỗ trợ cả văn bản và ảnh chụp bài viết tay) kèm quy trình duyệt điểm giáo viên.\n- Chuẩn hóa tên tệp và thư mục xuất báo cáo, bảng điểm, danh sách thí sinh, hồ sơ thi theo tiền tố gọn `VT_*` và chuẩn quy chế Bộ GD\u0026ĐT.",
     "isMandatory":  false
 }
