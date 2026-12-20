@@ -1,11 +1,11 @@
 {
     "appId":  "VietMix",
     "appName":  "VietMix",
-    "version":  "3.0.0",
+    "version":  "1.0.0",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-11-16",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v3.0.0/VietMix_v3.0.0.zip",
-    "sha256":  "23CB88BB565A2BC40923D4487B67D6473CD8E452E853E280C17FA4D5B8E626B0",
-    "changelog":  "### VietMix v3.0.0 - Trộn đề thi GDPT 2018\n\n- Chuẩn hóa cấu trúc đề thi trắc nghiệm GDPT 2018 (Phần I, II, III).\n- Bảo toàn trọn vẹn công thức Toán (OMML, MathType) và hình ảnh.\n- Xuất đề thi và phiếu trả lời chuẩn xác sang Word và Excel.\n- Giao diện chuẩn hóa, đồng bộ CSDL hệ sinh thái VietApps.",
+    "releaseDate":  "2026-12-20",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.0/VietMix_v1.0.0.zip",
+    "sha256":  "72E579AE1D462D11761D790657F903D536F79CD98E55895917F1EDF4315C38F4",
+    "changelog":  "### VietMix v1.0.0 - Chuẩn hóa \u0026 Trộn đề thi GDPT 2018 (Bản phát hành chuẩn)\n\n- Chuẩn hóa cấu trúc đề thi nhiều môn theo GDPT 2018 (Nhiều lựa chọn, Đúng/Sai, Trả lời ngắn, Tự luận) và đề Tiếng Anh theo cấu trúc `SECTION -\u003e Task -\u003e Câu hỏi`.\n- Nhận diện chính xác đáp án tô đỏ / gạch chân ngay ký hiệu nhãn (tránh nhầm gạch chân phát âm từ vựng), hỗ trợ câu 2 lựa chọn `True/False` và tự động chia điểm theo Section/Task.\n- Xuất trực tiếp Đề chuẩn hóa, Đề gốc 000, Đề cương ôn tập và bộ đề trộn theo quy ước tên file chuẩn hệ sinh thái (`VM_\u003cKyThi\u003e_\u003cMon\u003e_\u003cKhoi\u003e_\u003cNamHoc\u003e_*.docx`).\n- Bảo toàn trọn vẹn công thức Toán (OMML, MathType), hình ảnh và đồng bộ CSDL liên thông sang VietTest.",
     "isMandatory":  false
 }

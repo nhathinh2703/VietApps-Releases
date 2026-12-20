@@ -1,11 +1,11 @@
 {
     "appId":  "VietLab",
     "appName":  "VietLab",
-    "version":  "3.0.5",
+    "version":  "1.0.0",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-11-16",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietlab-v3.0.5/VietLab_v3.0.5.zip",
-    "sha256":  "B336106A64075CCA715D026F1DF3EB140B88EAAE331284298074788249816F71",
-    "changelog":  "### VietLab v3.0.5 - Tối ưu Sơ đồ Phòng máy \u0026 Tinh gọn Nút Điều khiển Máy trạm\n\n- **Khắc phục triệt để lỗi tràn nội dung Card sơ đồ**: Bỏ giới hạn chiều cao cố định cứng, chuyển sang cơ chế co giãn linh hoạt theo nội dung thực tế (`min-h-[195px] h-full` kết hợp CSS Grid `items-stretch`). Đảm bảo card luôn bao trọn 100% nội dung (tên máy, họ tên học sinh, IP/phiên bản, dải icon công tắc trạng thái và toàn bộ các huy hiệu Màn đen, Chặn web, Cần update...) mà không bị cắt xén hay che khuất.\n- **Tinh gọn nút Điều khiển thành dạng Icon**: Chuyển nút \"Điều khiển\" ở chân card sơ đồ sang biểu tượng game controller duy nhất (`fa-gamepad`), giúp cụm nút chân card cân đối, đồng đều và hiển thị hoàn hảo ngay cả khi thu nhỏ kích thước card về 155px.\n- **Thao tác nhấp đúp tiện lợi**: Bổ sung thao tác nhấp đúp chuột trực tiếp vào card máy trên sơ đồ để phóng to ảnh chụp màn hình máy trạm ngay lập tức.\n- **Đồng bộ phiên bản Client \u0026 Server v3.0.5**: Đồng bộ số hiệu phiên bản 3.0.5 trên toàn hệ thống Server và Client Agent.",
+    "releaseDate":  "2026-12-20",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietlab-v1.0.0/VietLab_v1.0.0.zip",
+    "sha256":  "EA2E54B65830AC08F1D6B3AC1D3D43D0CDCF2DC56ABAC38DAF376C5DD8880E22",
+    "changelog":  "### VietLab v1.0.0 - Hệ thống Quản lý \u0026 Giám sát Phòng máy LAN (Bản Dựng Chuẩn Mới)\n\n- **Theo dõi phản hồi từng máy trạm \u0026 Gửi lại 1-Click**: Thanh trạng thái thời gian thực (`✓ đã nhận / đang chờ / lỗi`), hiển thị theo tên User Windows và hỗ trợ nút gửi lại cho các máy chưa hoàn tất.\n- **Sắp xếp tự nhiên \u0026 Truyền lệnh song song**: Sắp xếp máy theo lưới/tên User tự nhiên (`May01..May30`), gửi lệnh đồng thời qua SignalR và phát tệp lớn (Cách 2) qua HTTP LAN tốc độ cao.\n- **Quản lý Điểm danh \u0026 Ca học mới chuẩn xác**: Nút \"Ca học mới (Xóa tên)\" xóa sạch tên ca cũ trên Server, file tạm và máy trạm mà không tự bật hộp thoại hỏi tên; tự động lưu bảng điểm danh tại `Documents\\VietLab\\Exports`.\n- **Quản lý cập nhật Windows (Tắt / Bật Windows Update)**: Hỗ trợ tắt an toàn Windows Update trên máy trạm (Group Policy + tạm hoãn UX + dừng/tắt service `wuauserv`) hoặc bật lại khi bảo trì.\n- **Cài đặt phần mềm LAN \u0026 Tối ưu máy trạm**: Bỏ qua máy đã cài sẵn, cài chuẩn UniKey ZIP kèm shortcut Desktop, đặt Microsoft Edge làm trình duyệt mặc định, xác nhận an toàn trước thao tác nhạy cảm.",
     "isMandatory":  false
 }

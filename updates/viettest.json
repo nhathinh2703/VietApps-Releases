@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "3.0.3",
+    "version":  "1.0.0",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-11-17",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v3.0.3/VietTest_v3.0.3.zip",
-    "sha256":  "59E729EEFD1A277F4051C55C44FDF31EBDBCBCE131A4F3F969FF7D7DF1C87C37",
-    "changelog":  "### VietTest v3.0.3 - Chuẩn hóa cú pháp Tên Sheet Bảng điểm Excel\n\n- Chuẩn hóa tên sheet bảng điểm Excel theo cú pháp: {Tên môn}_{Khối}_{Tên ca} (ví dụ: Toán_12_Ca 1, Anh_12_Ca 1, Tin_10_Ca 2), trực quan, chuẩn mực và dễ phân loại khi mở file Excel toàn kỳ thi.\n- Tự động chuẩn hóa tên tệp và thư mục sang ASCII không dấu: Chống lỗi font chữ, đường dẫn và tệp hỏng trên hệ điều hành Windows khi xuất bảng điểm và hồ sơ thi trọn bộ.\n- Bổ sung cột Điểm làm tròn sau Tổng điểm theo chuẩn quy chế Bộ GD\u0026ĐT (làm tròn 1 số thập phân, ví dụ 6.25 -\u003e 6.3).\n- Tinh gọn quản lý thí sinh: Hợp nhất chức năng Thêm thí sinh và Vét thí sinh vắng thi thành 1 nút trực quan, tự động nhận diện và đề xuất vét thí sinh thi bù.\n- Sửa lỗi lọc dữ liệu khối/lớp cho các ca thi được thêm thủ công (Chưa có ca, Theo lớp, Tùy chọn từng em).\n- Hiển thị trực quan số lượng thí sinh chưa thi cần chuyển ca ngay trên nút bấm.\n- Cải tiến giao diện di động, hướng dẫn phòng thi và tối ưu trải nghiệm thi phòng máy LAN.",
+    "releaseDate":  "2026-12-20",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.0/VietTest_v1.0.0.zip",
+    "sha256":  "281863DAC2D9BB3D6CEE2FBF5B13F571D728F18DDA10ECED1E57A53DDD35E276",
+    "changelog":  "### VietTest v1.0.0 - Hệ thống Khảo thí \u0026 Thi trực tuyến LAN (Bản phát hành chuẩn)\n\n- Tổ chức thi phòng máy LAN trực tuyến ổn định với 4 dạng câu hỏi chuẩn GDPT 2018 (Nhiều lựa chọn, Đúng/Sai, Trả lời ngắn, Tự luận) và đồng bộ đề chuẩn hóa trực tiếp từ VietMix.\n- Hiển thị đầy đủ ngữ liệu / đề dẫn chung (`[\u003cNHOM\u003e]`) trên mọi câu hỏi thuộc cùng chùm bài đọc hoặc sơ đồ cơ sở dữ liệu ngay trên màn hình làm bài và xem lại.\n- Tích hợp chấm bài Tự luận thông minh bằng Gemini AI (hỗ trợ cả văn bản và ảnh chụp bài viết tay) kèm quy trình duyệt điểm giáo viên.\n- Chuẩn hóa tên tệp và thư mục xuất báo cáo, bảng điểm, danh sách thí sinh, hồ sơ thi theo tiền tố gọn `VT_*` và chuẩn quy chế Bộ GD\u0026ĐT.",
     "isMandatory":  false
 }

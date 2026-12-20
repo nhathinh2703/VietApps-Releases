@@ -1,10 +1,10 @@
 {
   "notifications": [
     {
-      "id": "notif-20261115-vietapps-v300",
-      "title": "Phát hành chính thức Hệ sinh thái VietApps 3.0.0",
-      "content": "Phát hành đồng bộ phiên bản 3.0.0 cho VietMix, VietTest và VietLab: Giao diện chuẩn hóa hiện đại, tối ưu hạ tầng mạng LAN học đường, chấm thi AI thông minh và giám sát phòng máy mượt mà.",
-      "date": "2026-11-15",
+      "id": "notif-20261220-vietapps-v100",
+      "title": "Phát hành chính thức Hệ sinh thái VietApps v1.0.0",
+      "content": "Phát hành đồng bộ phiên bản chuẩn v1.0.0 cho VietMix, VietTest và VietLab: Chuẩn hóa & trộn đề đa môn (kể cả Tiếng Anh), tổ chức thi phòng máy LAN trực tuyến tích hợp chấm tự luận AI, và quản lý phòng máy LAN mượt mà.",
+      "date": "2026-12-20",
       "type": "update",
       "targetApp": "all",
       "actionUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases",
