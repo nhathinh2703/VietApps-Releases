@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "notif-20261220-vietmix-v101",
+      "title": "VietMix v1.0.1 - Tối ưu bộ lọc tách phương án",
+      "content": "Khắc phục triệt để lỗi tách nhầm ký hiệu trong ngoặc như (A, T, G, C). hoặc chữ cái cuối câu thành đáp án thứ 5; hỗ trợ cập nhật trực tuyến ngay trong ứng dụng.",
+      "date": "2026-12-20",
+      "type": "update",
+      "targetApp": "vietmix",
+      "actionUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/tag/vietmix-v1.0.1",
+      "actionText": "Xem chi tiết v1.0.1"
+    },
+    {
       "id": "notif-20261220-vietapps-v100",
       "title": "Phát hành chính thức Hệ sinh thái VietApps v1.0.0",
       "content": "Phát hành đồng bộ phiên bản chuẩn v1.0.0 cho VietMix, VietTest và VietLab: Chuẩn hóa & trộn đề đa môn (kể cả Tiếng Anh), tổ chức thi phòng máy LAN trực tuyến tích hợp chấm tự luận AI, và quản lý phòng máy LAN mượt mà.",

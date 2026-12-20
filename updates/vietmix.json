@@ -1,11 +1,11 @@
 {
     "appId":  "VietMix",
     "appName":  "VietMix",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-20",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.0/VietMix_v1.0.0.zip",
-    "sha256":  "72E579AE1D462D11761D790657F903D536F79CD98E55895917F1EDF4315C38F4",
-    "changelog":  "### VietMix v1.0.0 - Chuẩn hóa \u0026 Trộn đề thi GDPT 2018 (Bản phát hành chuẩn)\n\n- Chuẩn hóa cấu trúc đề thi nhiều môn theo GDPT 2018 (Nhiều lựa chọn, Đúng/Sai, Trả lời ngắn, Tự luận) và đề Tiếng Anh theo cấu trúc `SECTION -\u003e Task -\u003e Câu hỏi`.\n- Nhận diện chính xác đáp án tô đỏ / gạch chân ngay ký hiệu nhãn (tránh nhầm gạch chân phát âm từ vựng), hỗ trợ câu 2 lựa chọn `True/False` và tự động chia điểm theo Section/Task.\n- Xuất trực tiếp Đề chuẩn hóa, Đề gốc 000, Đề cương ôn tập và bộ đề trộn theo quy ước tên file chuẩn hệ sinh thái (`VM_\u003cKyThi\u003e_\u003cMon\u003e_\u003cKhoi\u003e_\u003cNamHoc\u003e_*.docx`).\n- Bảo toàn trọn vẹn công thức Toán (OMML, MathType), hình ảnh và đồng bộ CSDL liên thông sang VietTest.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.1/VietMix_v1.0.1.zip",
+    "sha256":  "5F226E8440CF9C2DA514D835FC780803BE1BA2ACDB17C3AFFD84F2165B8991B8",
+    "changelog":  "### VietMix v1.0.1 - Tối ưu bộ lọc tách phương án \u0026 nhận diện đề thi\n\n- Siết chặt bộ lọc tách nhiều phương án trên cùng một dòng: không cắt nhầm ký hiệu nằm trong cặp ngoặc đơn/ngoặc vuông chưa đóng như `(A, T, G, C).`, `(a, b).`, không cắt nhầm các chữ cái cuối câu (`vitamin C.`, `nhóm B.`) tạo thành phương án rỗng, và chặn đổi dấu phân cách nhãn đột ngột khi không có Tab/xuống dòng.\n- Bảo toàn chính xác số lượng phương án `A, B, C, D` và dấu hiệu gạch chân / tô đỏ đáp án đúng cho các đề Sinh học, Hóa học, Vật lí, Tiếng Anh và GDPT 2018.",
     "isMandatory":  false
 }
