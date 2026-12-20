@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-20",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.0/VietTest_v1.0.0.zip",
-    "sha256":  "3F9EECEC3C7AC404123EE7BE88025D6ADAC4E29796C8CEA7C96860D81DB3BB69",
-    "changelog":  "### VietTest v1.0.0 - Hệ thống Khảo thí \u0026 Thi trực tuyến LAN (Bản phát hành chuẩn)\n\n- Tổ chức thi phòng máy LAN trực tuyến ổn định với 4 dạng câu hỏi chuẩn GDPT 2018 (Nhiều lựa chọn, Đúng/Sai, Trả lời ngắn, Tự luận) và đồng bộ đề chuẩn hóa trực tiếp từ VietMix.\n- Hiển thị đầy đủ ngữ liệu / đề dẫn chung (`[\u003cNHOM\u003e]`) trên mọi câu hỏi thuộc cùng chùm bài đọc hoặc sơ đồ cơ sở dữ liệu ngay trên màn hình làm bài và xem lại.\n- Tích hợp chấm bài Tự luận thông minh bằng Gemini AI (hỗ trợ cả văn bản và ảnh chụp bài viết tay) kèm quy trình duyệt điểm giáo viên.\n- Chuẩn hóa tên tệp và thư mục xuất báo cáo, bảng điểm, danh sách thí sinh, hồ sơ thi theo tiền tố gọn `VT_*` và chuẩn quy chế Bộ GD\u0026ĐT.",
+    "releaseDate":  "2026-12-21",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.1/VietTest_v1.0.1.zip",
+    "sha256":  "ABACB26DD104E7EB721C8A5249D4F6283FF806396681ADA55B7FECDAD742A69F",
+    "changelog":  "### VietTest v1.0.1 - Khởi tạo CSDL trên máy mới \u0026 tối ưu Kiểm tra sẵn sàng\n\n- Tự động khởi tạo và migrate CSDL danh mục dùng chung (`vietapps_shared.db`) ngay khi mở VietTest lần đầu trên máy mới (sửa triệt để lỗi `no such table: SchoolYears`).\n- Tinh chỉnh bộ kiểm tra sẵn sàng trước giờ thi (`ExamPreflightService`): không báo nhầm `(trống nội dung)` đối với các câu hỏi trắc nghiệm con thuộc chùm bài đọc điền từ (`Cloze`) hoặc nhóm trọng âm/phát âm Tiếng Anh đã có ngữ liệu chung, đồng thời vẫn bắt chặt các câu độc lập trống nội dung, câu tự luận/trả lời ngắn thiếu đề hoặc phương án bị rỗng, và giữ nguyên cảnh báo kiểm soát thang điểm (ví dụ đề `8đ/10đ`).",
     "isMandatory":  false
 }

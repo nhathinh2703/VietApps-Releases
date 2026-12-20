@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "notif-20261221-viettest-v101",
+      "title": "VietTest v1.0.1 - Khởi tạo CSDL máy mới & chuẩn hóa Kiểm tra sẵn sàng",
+      "content": "Tự động khởi tạo CSDL dùng chung trên máy mới và loại bỏ cảnh báo trống nội dung giả cho câu hỏi chùm Cloze/trọng âm Tiếng Anh đã có ngữ liệu chung.",
+      "date": "2026-12-21",
+      "type": "update",
+      "targetApp": "viettest",
+      "actionUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/tag/viettest-v1.0.1",
+      "actionText": "Xem chi tiết v1.0.1"
+    },
+    {
       "id": "notif-20261221-vietmix-v102",
       "title": "VietMix v1.0.2 - Chuẩn hóa tỉ lệ % điểm Ma trận đề",
       "content": "Khắc phục lỗi cột Tỉ lệ % điểm của từng bài học khi xuất Ma trận & Bản đặc tả ra Word bị lệch theo tổng điểm cộng dồn tạm thời thay vì tổng điểm toàn đề.",
