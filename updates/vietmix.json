@@ -1,11 +1,11 @@
 {
     "appId":  "VietMix",
     "appName":  "VietMix",
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-20",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.1/VietMix_v1.0.1.zip",
-    "sha256":  "5F226E8440CF9C2DA514D835FC780803BE1BA2ACDB17C3AFFD84F2165B8991B8",
-    "changelog":  "### VietMix v1.0.1 - Tối ưu bộ lọc tách phương án \u0026 nhận diện đề thi\n\n- Siết chặt bộ lọc tách nhiều phương án trên cùng một dòng: không cắt nhầm ký hiệu nằm trong cặp ngoặc đơn/ngoặc vuông chưa đóng như `(A, T, G, C).`, `(a, b).`, không cắt nhầm các chữ cái cuối câu (`vitamin C.`, `nhóm B.`) tạo thành phương án rỗng, và chặn đổi dấu phân cách nhãn đột ngột khi không có Tab/xuống dòng.\n- Bảo toàn chính xác số lượng phương án `A, B, C, D` và dấu hiệu gạch chân / tô đỏ đáp án đúng cho các đề Sinh học, Hóa học, Vật lí, Tiếng Anh và GDPT 2018.",
+    "releaseDate":  "2026-12-21",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.2/VietMix_v1.0.2.zip",
+    "sha256":  "8400E0A53FB6E4E03FC5ADB7D09EF2F36E1FF0E1270D7FE79202222F4C3378D6",
+    "changelog":  "### VietMix v1.0.2 - Sửa lỗi tính tỉ lệ % điểm khi xuất Ma trận \u0026 Đặc tả\n\n- Sửa lỗi cột `Tỉ lệ % điểm` của từng bài học trong file Word Ma trận đề bị chia theo tổng điểm cộng dồn từng hàng (làm tăng sai tỉ lệ % của các bài đứng đầu bảng) thay vì tổng điểm toàn đề.\n- Tính điểm trung bình mỗi câu với độ chính xác đầy đủ khi cộng tổng điểm theo bài học và theo mức độ nhận thức (Biết, Hiểu, Vận dụng), đảm bảo tổng điểm và tỉ lệ % khớp 100% với cấu hình đề thi.",
     "isMandatory":  false
 }

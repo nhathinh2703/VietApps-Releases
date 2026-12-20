@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "notif-20261221-vietmix-v102",
+      "title": "VietMix v1.0.2 - Chuẩn hóa tỉ lệ % điểm Ma trận đề",
+      "content": "Khắc phục lỗi cột Tỉ lệ % điểm của từng bài học khi xuất Ma trận & Bản đặc tả ra Word bị lệch theo tổng điểm cộng dồn tạm thời thay vì tổng điểm toàn đề.",
+      "date": "2026-12-21",
+      "type": "update",
+      "targetApp": "vietmix",
+      "actionUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/tag/vietmix-v1.0.2",
+      "actionText": "Xem chi tiết v1.0.2"
+    },
+    {
       "id": "notif-20261220-vietmix-v101",
       "title": "VietMix v1.0.1 - Tối ưu bộ lọc tách phương án",
       "content": "Khắc phục triệt để lỗi tách nhầm ký hiệu trong ngoặc như (A, T, G, C). hoặc chữ cái cuối câu thành đáp án thứ 5; hỗ trợ cập nhật trực tuyến ngay trong ứng dụng.",
