@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.3",
+    "version":  "1.0.4",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-21",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.3/VietTest_v1.0.3.zip",
-    "sha256":  "E967E1B498F03AF7BA9E57F7A3E8815E13E3956B4232524E6FCA71771AA12162",
-    "changelog":  "### VietTest v1.0.3 - Xuất Excel gọn chấm tự luận bài viết giấy \u0026 tổng hợp điểm\n\n- **Xuất bảng Excel gọn 2 sheet phục vụ chấm tự luận viết giấy (`ExportPaperEssayGradingToExcel`):**\n  - Sheet **`NhapDiemTuLuan`**: hiển thị gọn SBD (hoặc Số phách), Họ tên, Ngày sinh, Lớp, Mã đề, Câu, Điểm tối đa, điểm các phần trắc nghiệm chấm tự động (`P.I / P.II / P.III`, `Tổng TN (tự động)`), ô vàng **`Điểm GV duyệt`** và công thức tự cộng **`Tổng điểm`**.\n  - Sheet **`BangDiemTongHop`**: tự động tổng hợp 1 dòng / thí sinh bằng công thức `SUMIFS` nối điểm Trắc nghiệm + Tự luận (kể cả đề có nhiều câu tự luận).\n  - Giữ nguyên hoàn toàn chức năng xuất Word (`.docx`) cho bài chụp ảnh/gõ máy và quy trình chấm AI.\n- **Nhập ngược 1 chạm (`Nhập điểm TL`):** tự động nhận diện cả định dạng Excel gọn mới (`NhapDiemTuLuan`) lẫn bảng chi tiết (`DuyetTuLuan`) và Word (`.docx`), cập nhật `ScorePart4` và tổng điểm toàn ca thi ngay lập tức.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.4/VietTest_v1.0.4.zip",
+    "sha256":  "13D4807E63CEBFF6004E7AF571DD2D7EC86DA410E9C924549C54C5137358C88C",
+    "changelog":  "### VietTest v1.0.4 - Cô lập hoàn toàn đề riêng và thang điểm riêng cho từng ca thi\n\n- **Tách độc lập 100% thang điểm (`Rubric`) \u0026 đề thi cho ca dùng đề riêng:**\n  - Khi nạp đề riêng cho một ca thi (`SelectExamFileForShift`), hệ thống lưu cấu trúc câu hỏi và thang điểm (`ScorePerMultipleChoice`, `TrueFalse1..4`, `ScorePerShortAnswer`, `ScorePerEssay`) vào bản sao độc lập của riêng ca đó (`shift.Rubric`), không làm thay đổi thang điểm đề chung của môn hay các ca khác.\n  - Khi mở xem/sửa và lưu lại đề riêng của ca (`SaveViewingExamRubricAsync`), hệ thống chỉ cập nhật cho riêng ca đó và chỉ gợi ý chấm lại bài thuộc ca đề riêng, không ghi đè đề chung của môn.\n  - Khi chỉnh cấu hình thang điểm hoặc sửa thông tin môn thi (`SaveSubjectRubricAsync`, `SaveEditedSubject`), các ca thi đang dùng đề riêng (`HasCustomExam = true`) được giữ nguyên thang điểm độc lập; khi hủy đề riêng mới tự động khôi phục thang điểm đề chung của môn.\n- **Hiển thị trực quan trên bảng ca thi:** badge **Đề riêng** hiển thị kèm tổng số câu và tổng điểm riêng của ca để giáo viên dễ kiểm tra đối chiếu.",
     "isMandatory":  false
 }
