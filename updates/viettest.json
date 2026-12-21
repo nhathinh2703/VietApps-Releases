@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-21",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.2/VietTest_v1.0.2.zip",
-    "sha256":  "F2887C195AA187AD82E548A31E866FCDEEAC3E73B4EFC27814100ED60ABA20C4",
-    "changelog":  "### VietTest v1.0.2 - Hiển thị cụm câu hỏi, cấu trúc Tiếng Anh \u0026 phóng to hình ảnh\n\n- **Phóng to hình ảnh khi làm bài (Image Lightbox):** Học sinh có thể chạm/bấm trực tiếp vào hình minh họa trong đề thi để xem phóng to toàn màn hình (hỗ trợ zoom 50%–350%, nền trắng rõ nét cho cả đồ thị/hình vẽ PNG trong suốt).\n- **Hiển thị câu nhóm (chùm) đồng bộ cho GV \u0026 HS:** Gom khung theo từng cụm câu hỏi với màu tách ranh giới rõ ràng ngay trên bảng câu hỏi của thí sinh và cột **Bản đồ câu hỏi** trong màn hình xem/kiểm dò đề (`ExamViewerModal`).\n- **Tối ưu đề Tiếng Anh theo chuẩn `SECTION` -\u003e `Part` / `Task`:** Giữ nguyên cấu trúc `SECTION` trên danh sách câu phía học sinh, tự động nhận diện các nhóm `Part 1`, `Part 2` bên dưới `SECTION` mà không làm xáo trộn cấu trúc 4 phần GDPT 2018 của các môn khác, đồng thời giữ trọn khối `[\u003cG\u003e]` khi bên trong có tiêu đề `Part 1:`.\n- **Giao diện \u0026 quản lý CSDL rõ ràng hơn:** Hiển thị đầy đủ cả đường dẫn CSDL chính lẫn CSDL dùng chung (`Shared:`) ngay trên thanh trạng thái dưới cùng, và cập nhật mô tả Header tập trung vào thi trực tuyến mạng LAN.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.3/VietTest_v1.0.3.zip",
+    "sha256":  "E967E1B498F03AF7BA9E57F7A3E8815E13E3956B4232524E6FCA71771AA12162",
+    "changelog":  "### VietTest v1.0.3 - Xuất Excel gọn chấm tự luận bài viết giấy \u0026 tổng hợp điểm\n\n- **Xuất bảng Excel gọn 2 sheet phục vụ chấm tự luận viết giấy (`ExportPaperEssayGradingToExcel`):**\n  - Sheet **`NhapDiemTuLuan`**: hiển thị gọn SBD (hoặc Số phách), Họ tên, Ngày sinh, Lớp, Mã đề, Câu, Điểm tối đa, điểm các phần trắc nghiệm chấm tự động (`P.I / P.II / P.III`, `Tổng TN (tự động)`), ô vàng **`Điểm GV duyệt`** và công thức tự cộng **`Tổng điểm`**.\n  - Sheet **`BangDiemTongHop`**: tự động tổng hợp 1 dòng / thí sinh bằng công thức `SUMIFS` nối điểm Trắc nghiệm + Tự luận (kể cả đề có nhiều câu tự luận).\n  - Giữ nguyên hoàn toàn chức năng xuất Word (`.docx`) cho bài chụp ảnh/gõ máy và quy trình chấm AI.\n- **Nhập ngược 1 chạm (`Nhập điểm TL`):** tự động nhận diện cả định dạng Excel gọn mới (`NhapDiemTuLuan`) lẫn bảng chi tiết (`DuyetTuLuan`) và Word (`.docx`), cập nhật `ScorePart4` và tổng điểm toàn ca thi ngay lập tức.",
     "isMandatory":  false
 }
