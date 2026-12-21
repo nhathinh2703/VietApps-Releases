@@ -1,11 +1,11 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.5",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-21",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.5/VietTest_v1.0.5.zip",
-    "sha256":  "0984BFADAB0DD5CE180FF76D587BCF0B1802E01E607D3432FA5C0D0D48BDB837",
-    "changelog":  "### VietTest v1.0.5 - Cô lập bộ nhớ tạm theo mã ca thi, rà soát gói nộp bù \u0026 tối ưu SQLite\n\n- **Cô lập 100% bộ nhớ tạm trình duyệt theo mã ca thi (`examSessionId`):**\n  - Đổi khóa lưu bài nháp trình duyệt thành `viettest_answers_\u003cexamSessionId\u003e_\u003cSBD\u003e` kèm siêu dữ liệu kiểm tra khớp đúng ca thi và mã đề trước khi khôi phục, tự động dọn các bản nháp cũ không gắn mã ca thi để bài tự luận/trắc nghiệm của ca trước tuyệt đối không bị nạp chéo khi đăng nhập ca mới.\n  - Sửa triệt để lỗi vòng lặp đồng bộ lại (`retrySyncPendingExam`) chưa xóa bản nháp `viettest_answers_*` sau khi gửi bù thành công và dọn đồng bộ ngay khi Cổng thí sinh xác nhận ca đã nộp.\n- **Rà soát chặt mã ca thi (`ExamSessionId`) khi đồng bộ \u0026 nộp bài:**\n  - Gắn `examSessionId` vào gói đồng bộ từng câu (`save-answer`) và gói nộp bù (`submit-final`, `submit-offline-bundle`).\n  - Khi máy chủ nhận gói bài thuộc ca/kỳ thi khác không khớp (trường hợp HS sang ca mới vẫn còn gói treo của ca cũ), máy chủ từ chối ghi đè (`409 sessionMismatch`), tuyệt đối không nạp hay nộp nhầm sang ca đang thi; trình duyệt vẫn giữ nguyên gói dữ liệu an toàn và cho phép tải file `.json` dự phòng.\n  - Hỗ trợ tìm và chốt nộp bù vào đúng bài của ca trước trong SQLite nếu ca trước đã đóng (`GetStudentExamBySessionAndCodeAsync`).\n- **Hiển thị rõ trạng thái bộ nhớ tạm trên giao diện Client:**\n  - Bổ sung dải thông báo trạng thái bộ nhớ tạm tại màn hình Đăng nhập và Cổng thí sinh (chỉ hiện khi trình duyệt đang giữ gói chờ nộp hoặc bản nháp cục bộ), cho phép Giám thị/Thí sinh biết rõ SBD, ca thi đang giữ, tải `.json` dự phòng hoặc xóa bản tạm chủ động.\n- **Giảm treo máy chủ khi nộp bài đồng loạt trên CSDL lớn:**\n  - Bổ sung khóa tuần tự ghi `_writeLock` cho `SaveExamPeriodsAsync` và `SaveStudentExamAsync`, thiết lập `DefaultTimeout = 30` giây và `PRAGMA busy_timeout = 10000` để tránh nghẽn khóa SQLite WAL.",
-    "isMandatory":  false
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.6",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-22",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.6/VietTest_v1.0.6.zip",
+  "sha256": "02B32A6B2A69D7DA8237672D74319F2F71510DF04B345F2AFE88E77EDA30752A",
+  "changelog": "### VietTest v1.0.6 - Tối ưu dữ liệu phòng thi\n\n- Tùy chọn sao lưu, đối chiếu và nén CSDL khi mở phần mềm. Thực hiện ngoài giờ thi. Sau khi nén cần dùng VietTest 1.0.6 trở lên.\n- Gộp thử theo kỳ thi trên bản sao và xuất báo cáo đối chiếu Excel.\n- Hỗ trợ bảng điểm tự luận trên giấy.",
+  "isMandatory": false
 }
