@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-22",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.6/VietTest_v1.0.6.zip",
-  "sha256": "02B32A6B2A69D7DA8237672D74319F2F71510DF04B345F2AFE88E77EDA30752A",
-  "changelog": "### VietTest v1.0.6 - Tối ưu dữ liệu phòng thi\n\n- Tùy chọn sao lưu, đối chiếu và nén CSDL khi mở phần mềm. Thực hiện ngoài giờ thi. Sau khi nén cần dùng VietTest 1.0.6 trở lên.\n- Gộp thử theo kỳ thi trên bản sao và xuất báo cáo đối chiếu Excel.\n- Hỗ trợ bảng điểm tự luận trên giấy.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.7/VietTest_v1.0.7.zip",
+  "sha256": "4BE599BD2F4F04EEF93947A965E490C31F325330E1BC50944B9FE90909D927A8",
+  "changelog": "### VietTest 1.0.7 – Thu bài, quản lý ca và chấm tự luận\n\n- Thu bài theo ca, chờ máy học sinh gửi bài, đối chiếu với CSDL và sao lưu trước khi đóng ca. Nếu thiếu bài, kiểm tra máy học sinh và file dự phòng trước khi chấp nhận bản máy chủ.\n- Lọc ca theo trạng thái, ngày, phòng máy và từ khóa. Nhóm môn theo mã và khối. Làm nổi bật hàng đang chọn.\n- Chọn hình thức tự luận theo môn hoặc ca. Xuất Word theo phách, nhập điểm giấy từ cột J trong mẫu Excel.\n- Hướng dẫn AI theo môn học, cảnh báo thiếu barem. Giáo viên cần kiểm tra điểm AI trước khi duyệt.\n\nChỉ cập nhật khi đã đóng các ca và sao lưu CSDL. Nếu nâng từ 1.0.5, sau khi nén CSDL cần dùng 1.0.6 trở lên. Mở lại trang thi trên máy học sinh trước ca mới.",
   "isMandatory": false
 }
