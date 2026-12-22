@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.7",
+  "version": "1.0.9",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-22",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.7/VietTest_v1.0.7.zip",
-  "sha256": "4BE599BD2F4F04EEF93947A965E490C31F325330E1BC50944B9FE90909D927A8",
-  "changelog": "### VietTest 1.0.7 – Thu bài, quản lý ca và chấm tự luận\n\n- Thu bài theo ca, chờ máy học sinh gửi bài, đối chiếu với CSDL và sao lưu trước khi đóng ca. Nếu thiếu bài, kiểm tra máy học sinh và file dự phòng trước khi chấp nhận bản máy chủ.\n- Lọc ca theo trạng thái, ngày, phòng máy và từ khóa. Nhóm môn theo mã và khối. Làm nổi bật hàng đang chọn.\n- Chọn hình thức tự luận theo môn hoặc ca. Xuất Word theo phách, nhập điểm giấy từ cột J trong mẫu Excel.\n- Hướng dẫn AI theo môn học, cảnh báo thiếu barem. Giáo viên cần kiểm tra điểm AI trước khi duyệt.\n\nChỉ cập nhật khi đã đóng các ca và sao lưu CSDL. Nếu nâng từ 1.0.5, sau khi nén CSDL cần dùng 1.0.6 trở lên. Mở lại trang thi trên máy học sinh trước ca mới.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.9/VietTest_v1.0.9.zip",
+  "sha256": "62645860401D67576CC8EF9D067DDC4F3EDF44246881E3879EF711B76D325658",
+  "changelog": "### VietTest 1.0.9 – Giám sát, phúc khảo và phân tích toàn kỳ\n\n- Ghim cảnh báo Alt+Tab và Win+D khi trình duyệt ghi nhận tổ hợp phím trong chế độ Kiosk. Giám thị xác nhận từng cảnh báo. Mất tiêu điểm vẫn dùng cảnh báo thông thường.\n- Chặn dán nội dung vào ô trả lời. Đưa học sinh về đăng nhập khi phiên hiện tại không mở được đề. Giám thị cần kiểm tra thời gian làm bài nếu gặp lỗi này.\n- Rà phương án trùng trước và sau khi thi. Sao lưu trước khi chấm lại trắc nghiệm. Dừng đặt lại nếu không lưu được bài cũ.\n- Cải tiến quy trình nhập điểm tự luận bằng Excel và Word. Phúc khảo từng bài có lý do, nhật ký và hoàn tác. Bài gốc và điểm thành phần được giữ riêng.\n- Xuất bảng điểm sau phúc khảo và phân tích toàn kỳ theo môn, khối, ca. Mẫu nhập điểm và báo cáo từng ca giữ điểm gốc.\n\nCập nhật tự chọn. Đóng hết ca, đối chiếu bài đã thu và sao lưu CSDL từng phòng trước khi nâng cấp. Mở lại trang thi trên máy học sinh trước ca mới. Nếu dự kiến hợp nhất các phòng, nên phúc khảo trên bản hợp nhất vì nhật ký phúc khảo chưa được kiểm chứng khi ghép phòng.",
   "isMandatory": false
 }
