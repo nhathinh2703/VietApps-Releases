@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-23",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.11/VietTest_v1.0.11.zip",
-  "sha256": "AA838A84ECC53F8DC98F95E794DC42F381B2E77C49FA2B3477B5B0B7FAC054FD",
-  "changelog": "### VietTest 1.0.11 – Bảo vệ ca thi và giao diện gọn hơn\r\n- Chuẩn hóa bảng, nút thao tác, ô nhập và danh sách chọn ca trên giao diện giáo viên.\r\n- Kiểm tra đề và sao lưu khi mở ca, bảo vệ đề đã thi.\r\n- Xem trước chấm lại, quản lý gợi ý AI và đối chiếu khi ghép phòng.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.12/VietTest_v1.0.12.zip",
+  "sha256": "A701DECB09E479DED3192DCAFF49EC212F51383F9E942ED4A727CF63CBF6EBD8",
+  "changelog": "### VietTest 1.0.12 – Hợp nhất trang Cài đặt\r\n- Mở Cài đặt từ menu tài khoản. Cài đặt chung ở trên, cài đặt riêng của VietTest ở dưới, có nút chuyển nhanh giữa hai phần.\r\n- Lưu hồ sơ chung riêng biệt với cấu hình đơn vị, phòng thi và chấm tự luận của VietTest.\r\n- Đồng bộ ô nhập, danh sách chọn, các nút thao tác và thẻ quản lý cơ sở dữ liệu.",
   "isMandatory": false
 }
