@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-22",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.9/VietTest_v1.0.9.zip",
-  "sha256": "62645860401D67576CC8EF9D067DDC4F3EDF44246881E3879EF711B76D325658",
-  "changelog": "### VietTest 1.0.9 – Giám sát, phúc khảo và phân tích toàn kỳ\n\n- Ghim cảnh báo Alt+Tab và Win+D khi trình duyệt ghi nhận tổ hợp phím trong chế độ Kiosk. Giám thị xác nhận từng cảnh báo. Mất tiêu điểm vẫn dùng cảnh báo thông thường.\n- Chặn dán nội dung vào ô trả lời. Đưa học sinh về đăng nhập khi phiên hiện tại không mở được đề. Giám thị cần kiểm tra thời gian làm bài nếu gặp lỗi này.\n- Rà phương án trùng trước và sau khi thi. Sao lưu trước khi chấm lại trắc nghiệm. Dừng đặt lại nếu không lưu được bài cũ.\n- Cải tiến quy trình nhập điểm tự luận bằng Excel và Word. Phúc khảo từng bài có lý do, nhật ký và hoàn tác. Bài gốc và điểm thành phần được giữ riêng.\n- Xuất bảng điểm sau phúc khảo và phân tích toàn kỳ theo môn, khối, ca. Mẫu nhập điểm và báo cáo từng ca giữ điểm gốc.\n\nCập nhật tự chọn. Đóng hết ca, đối chiếu bài đã thu và sao lưu CSDL từng phòng trước khi nâng cấp. Mở lại trang thi trên máy học sinh trước ca mới. Nếu dự kiến hợp nhất các phòng, nên phúc khảo trên bản hợp nhất vì nhật ký phúc khảo chưa được kiểm chứng khi ghép phòng.",
+  "releaseDate": "2026-12-23",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.10/VietTest_v1.0.10.zip",
+  "sha256": "3AF2BA2BFE31C93FA01BC6308A0A85EB086B0894900D080395CC7B284C878B5E",
+  "changelog": "### VietTest 1.0.10 – Ghép câu tự luận, phúc khảo và phân tích theo môn\n\n- Ghép hai ô văn bản khi học sinh gõ đảo câu. Giữ nguyên bài gốc, lưu lý do và cho phép hủy ghép trước khi chốt điểm. Chấm lại và xuất lại phiếu Word sau khi ghép.\n- Thiết lập PIN phúc khảo riêng trong Cài đặt. Xem trước danh sách bài được cộng điểm khi chấp nhận thêm phương án trắc nghiệm. Phần mềm bỏ qua bài chưa đủ điểm hoặc cần đối chiếu riêng.\n- Bổ sung nhật ký biến động điểm và phân tích câu trắc nghiệm qua nhiều ca. Kiểm tra lịch sử phúc khảo khi gộp dữ liệu, dừng nếu hai phòng có lịch sử phúc khảo mâu thuẫn trên cùng bài.\n- Bù tối đa 15 giây khi máy chủ nhận xác nhận mở đề lần đầu.\n\nCập nhật tự chọn. Đóng các ca, đối chiếu số bài và sao lưu riêng từng phòng trước khi cập nhật. Tải lại trang thi trước ca tiếp theo. Nên thử gộp trên bản sao và đối chiếu kết quả trước khi sử dụng.",
   "isMandatory": false
 }
