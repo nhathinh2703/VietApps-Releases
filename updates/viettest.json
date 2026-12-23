@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-23",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.10/VietTest_v1.0.10.zip",
-  "sha256": "3AF2BA2BFE31C93FA01BC6308A0A85EB086B0894900D080395CC7B284C878B5E",
-  "changelog": "### VietTest 1.0.10 – Ghép câu tự luận, phúc khảo và phân tích theo môn\n\n- Ghép hai ô văn bản khi học sinh gõ đảo câu. Giữ nguyên bài gốc, lưu lý do và cho phép hủy ghép trước khi chốt điểm. Chấm lại và xuất lại phiếu Word sau khi ghép.\n- Thiết lập PIN phúc khảo riêng trong Cài đặt. Xem trước danh sách bài được cộng điểm khi chấp nhận thêm phương án trắc nghiệm. Phần mềm bỏ qua bài chưa đủ điểm hoặc cần đối chiếu riêng.\n- Bổ sung nhật ký biến động điểm và phân tích câu trắc nghiệm qua nhiều ca. Kiểm tra lịch sử phúc khảo khi gộp dữ liệu, dừng nếu hai phòng có lịch sử phúc khảo mâu thuẫn trên cùng bài.\n- Bù tối đa 15 giây khi máy chủ nhận xác nhận mở đề lần đầu.\n\nCập nhật tự chọn. Đóng các ca, đối chiếu số bài và sao lưu riêng từng phòng trước khi cập nhật. Tải lại trang thi trước ca tiếp theo. Nên thử gộp trên bản sao và đối chiếu kết quả trước khi sử dụng.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.11/VietTest_v1.0.11.zip",
+  "sha256": "AA838A84ECC53F8DC98F95E794DC42F381B2E77C49FA2B3477B5B0B7FAC054FD",
+  "changelog": "### VietTest 1.0.11 – Bảo vệ ca thi và giao diện gọn hơn\r\n- Chuẩn hóa bảng, nút thao tác, ô nhập và danh sách chọn ca trên giao diện giáo viên.\r\n- Kiểm tra đề và sao lưu khi mở ca, bảo vệ đề đã thi.\r\n- Xem trước chấm lại, quản lý gợi ý AI và đối chiếu khi ghép phòng.",
   "isMandatory": false
 }
