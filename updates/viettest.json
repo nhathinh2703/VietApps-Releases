@@ -1,11 +1,11 @@
 {
-  "appId": "VietTest",
-  "appName": "VietTest",
-  "version": "1.0.13",
-  "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-23",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.13/VietTest_v1.0.13.zip",
-  "sha256": "483973D4BC42A3647FF0598892434373B3322213F6CBEBD997A1450715943C37",
-  "changelog": "### VietTest 1.0.13 – Bố cục Kỳ thi và Chấm thi\r\n- Khi đủ chiều rộng, danh sách môn nằm bên trái bảng ca thi. Khi cửa sổ hẹp, danh sách môn nằm phía trên.\r\n- Thống nhất kiểu chữ và các nút thao tác trên trang Kỳ thi và Chấm thi.\r\n- Phân biệt trường hợp chưa chọn ca với ca chưa có bài làm.",
-  "isMandatory": false
+    "appId":  "VietTest",
+    "appName":  "VietTest",
+    "version":  "1.0.14",
+    "minRequiredVersion":  "1.0.0",
+    "releaseDate":  "2026-12-24",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.14/VietTest_v1.0.14.zip",
+    "sha256":  "B517E7BC8AC89A9FAAE73826927C7CEFCA97A24A5E57A52EB259FF124DC662B6",
+    "changelog":  "### VietTest 1.0.14 – Trạng thái chấm điểm, Rà soát TL ngắn \u0026 Điểm thành phần ngoài\n- Trang Kỳ thi \u0026 Chấm thi: hiển thị rõ trạng thái chấm từng môn và từng ca (Xong TN, Đã chấm, Chờ TL X/Y, 0 bài), thêm bộ lọc Chờ chấm TL và tách riêng cột Chấm thi.\n- Bảng ca thi gọn hơn: cột Nộp bài (35/35), số câu/điểm rút gọn (21c/10đ), nhãn Khối đứng trước mã môn, thay chữ hình thức tự luận bằng icon (Giấy màu cam, bấm mở cấu hình ca).\n- Đồng bộ nhãn số câu (P.I, P.IV) theo loại câu hỏi GDPT 2018 ở cả môn Tiếng Anh 10–12.\n- Hỗ trợ Điểm thành phần ngoài (ví dụ Phần Nói 2đ môn Tiếng Anh 10–11): cấu hình riêng, xuất/nhập Excel tách khỏi Tự luận, tự động cộng vào Tổng điểm và bảng điểm xuất ra.\n- Rà soát Trả lời ngắn bất thường: cho phép Hội đồng chọn bài điều chỉnh, tự sao lưu CSDL, lưu giữ câu trả lời gốc và xuất biên bản Excel; giới hạn ô nhập Phần III phía học sinh chỉ nhận số tối đa 4 ký tự.\n- Modal Kiểm tra sẵn sàng: sửa thống kê cảnh báo cấp môn/kỳ thi, chống chồng lấn cột, sắp xếp theo môn/khối, gỡ cảnh báo bắt từ khóa thiếu ảnh dễ báo giả.\n- Modal Danh sách vắng: sắp xếp theo SBD, thêm thống kê Theo học sinh (đếm đúng số HS vắng) và sheet Excel Theo học sinh.\n- Trang Giám sát (F2): thêm nhãn nhắc phát file nghe MP3 khi đề thi có phần Listening.\n- Toast xuất tệp Word/Excel kèm nút Mở ngay.\n- Chuẩn hóa IconTone cho VietAppsIconButton và sửa các class nút bị thiếu CSS trên hệ sinh thái VietApps.",
+    "isMandatory":  false
 }
