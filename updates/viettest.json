@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-23",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.12/VietTest_v1.0.12.zip",
-  "sha256": "A701DECB09E479DED3192DCAFF49EC212F51383F9E942ED4A727CF63CBF6EBD8",
-  "changelog": "### VietTest 1.0.12 – Hợp nhất trang Cài đặt\r\n- Mở Cài đặt từ menu tài khoản. Cài đặt chung ở trên, cài đặt riêng của VietTest ở dưới, có nút chuyển nhanh giữa hai phần.\r\n- Lưu hồ sơ chung riêng biệt với cấu hình đơn vị, phòng thi và chấm tự luận của VietTest.\r\n- Đồng bộ ô nhập, danh sách chọn, các nút thao tác và thẻ quản lý cơ sở dữ liệu.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.13/VietTest_v1.0.13.zip",
+  "sha256": "483973D4BC42A3647FF0598892434373B3322213F6CBEBD997A1450715943C37",
+  "changelog": "### VietTest 1.0.13 – Bố cục Kỳ thi và Chấm thi\r\n- Khi đủ chiều rộng, danh sách môn nằm bên trái bảng ca thi. Khi cửa sổ hẹp, danh sách môn nằm phía trên.\r\n- Thống nhất kiểu chữ và các nút thao tác trên trang Kỳ thi và Chấm thi.\r\n- Phân biệt trường hợp chưa chọn ca với ca chưa có bài làm.",
   "isMandatory": false
 }
