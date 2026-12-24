@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.17",
+    "version":  "1.0.18",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-24",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.17/VietTest_v1.0.17.zip",
-    "sha256":  "F361AEFD73B7CC0808EF8CA297A8C712C76C12B60DCCCAEACDA80739F2B9050D",
-    "changelog":  "### VietTest 1.0.17 – Khắc phục lỗi khóa bảng SQLite \u0026 Chống treo khi mở ca thi\n- Chuyển SQLite sang chế độ `SqliteCacheMode.Private` chuẩn khuyến nghị cho WAL, khắc phục triệt để lỗi `SQLite Error 6: database table is locked: ExamPeriods` khi đọc/ghi đồng thời.\n- Đẩy `SaveExamPeriodsAsync` (tuần tự hóa JSON, nén ảnh `PackedExamJson` và ghi SQLite) sang luồng nền kèm `PRAGMA busy_timeout = 5000` và tự động retry tối đa 5 lần khi CSDL bận tạm thời, giúp không đóng băng giao diện.\n- Thêm hộp thoại tiến trình \"Đang mở ca thi\" hiển thị rõ từng bước (sao lưu CSDL → trộn mã đề \u0026 mở LAN → lưu trạng thái ca thi).\n- Bọc an toàn thao tác lưu trạng thái sau khi ca đã mở trên LAN: nếu CSDL bận tạm thời chỉ hiện cảnh báo và tự thử lưu lại nền, không văng hộp thoại crash.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.18/VietTest_v1.0.18.zip",
+    "sha256":  "07EE3B8297F3D8B11F53AA887DD035EA33A039E67FB620DA95EA4DC873DB3495",
+    "changelog":  "### VietTest 1.0.18 – Khôi phục \u0026 đặt lại ca thi bị kẹt nửa mở\n- Xử lý triệt để tình trạng ca thi bị kẹt trạng thái đã mở (`StartTime` đã ghi, `EndTime` trống, `IsActive = false`) khiến nút `Mở ca` báo đã mở nhưng tab Giám sát không hiển thị.\n- Khi ca bị kẹt nhưng CHƯA có thí sinh nào bắt đầu làm bài (kiểm tra cả RAM lẫn SQLite): hiển thị xác nhận đặt lại trạng thái, sao lưu an toàn 1 lần và mở ca mới ngay lập tức.\n- Khi ca ĐÃ có thí sinh làm bài/nộp bài: hiện nút `Mở lại ca` để khôi phục giữ nguyên toàn bộ bài làm.",
     "isMandatory":  false
 }
