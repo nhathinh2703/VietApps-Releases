@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.16",
+    "version":  "1.0.17",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-24",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.16/VietTest_v1.0.16.zip",
-    "sha256":  "C7FF0C5115E28BD16B6964EF0689C809BE04FF52132CC1C90590B8CDCD4A5937",
-    "changelog":  "### VietTest 1.0.16 – Tự dò lại máy chủ khi đổi IP \u0026 Tối ưu Modal QR/IP\n- Client học sinh tự động dò lại máy chủ LAN khi modem khởi động lại và đổi IP (kiểm tra khớp `sessionId` ca thi để không nối nhầm phòng thi khác, giữ nguyên toàn bộ `localStorage` bài làm và tự đồng bộ/nộp lại mà không cần tải lại trang).\n- Mở rộng endpoint `/ping` trả thêm `machineName` và `activeSessionIds` (giữ nguyên các trường cũ và an toàn đa luồng).\n- Siết bảo vệ nút xóa bài lưu tạm trên trình duyệt: bắt buộc gõ chính xác `XOA` khi còn gói bài thi chưa nộp để tránh thí sinh bấm nhầm.\n- Modal \u0026 Bong bóng nổi IP/QR: canh trái rõ ràng theo thiết bị (icon Máy tính: `Tên máy:5050`, icon Điện thoại: `IP:5050`) và sửa lỗi nút `Đổi tên` chồng lấn lên chữ tên máy.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.17/VietTest_v1.0.17.zip",
+    "sha256":  "F361AEFD73B7CC0808EF8CA297A8C712C76C12B60DCCCAEACDA80739F2B9050D",
+    "changelog":  "### VietTest 1.0.17 – Khắc phục lỗi khóa bảng SQLite \u0026 Chống treo khi mở ca thi\n- Chuyển SQLite sang chế độ `SqliteCacheMode.Private` chuẩn khuyến nghị cho WAL, khắc phục triệt để lỗi `SQLite Error 6: database table is locked: ExamPeriods` khi đọc/ghi đồng thời.\n- Đẩy `SaveExamPeriodsAsync` (tuần tự hóa JSON, nén ảnh `PackedExamJson` và ghi SQLite) sang luồng nền kèm `PRAGMA busy_timeout = 5000` và tự động retry tối đa 5 lần khi CSDL bận tạm thời, giúp không đóng băng giao diện.\n- Thêm hộp thoại tiến trình \"Đang mở ca thi\" hiển thị rõ từng bước (sao lưu CSDL → trộn mã đề \u0026 mở LAN → lưu trạng thái ca thi).\n- Bọc an toàn thao tác lưu trạng thái sau khi ca đã mở trên LAN: nếu CSDL bận tạm thời chỉ hiện cảnh báo và tự thử lưu lại nền, không văng hộp thoại crash.",
     "isMandatory":  false
 }
