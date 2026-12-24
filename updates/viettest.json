@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.15",
+    "version":  "1.0.16",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-24",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.15/VietTest_v1.0.15.zip",
-    "sha256":  "AA21CEE2E68FB11687F8AADCA601BCC042C531FD2F72F979C04FF5FD929FA206",
-    "changelog":  "### VietTest 1.0.15 – Mẫu Word hành chính, Duyệt AI an toàn \u0026 Chấm gộp theo môn\n- Trang Chấm thi: thêm tùy chọn \"Tất cả ca\" khi chọn môn có nhiều ca thi, hiển thị tổng hợp kèm cột Ca thi (nhãn Đề riêng/Giấy) và chạy Gợi ý AI tuần tự từng ca đủ điều kiện (tự bỏ qua ca đang mở và ca làm giấy; giữ nguyên đề và barem riêng từng ca).\n- Đổi tên nút lọc \"Chưa chốt (N)\" thành \"Lọc chưa chốt (N)\" kèm chú thích rõ đây là nút lọc hiển thị, không khóa điểm.\n- Xuất Word chấm tự luận theo chuẩn văn bản hành chính: Times New Roman cỡ 12pt, không tô nền màu, đường kẻ bảng nét đơn đen đầy đủ, nội dung bài làm canh đều 2 bên và giữ nguyên văn bản gốc học sinh.\n- Khi bật \"Kèm điểm AI\": tách riêng cột \"AI gợi ý\" chữ màu đỏ (#C00000) trước cột \"Điểm GV\", hỗ trợ gõ \"OK\" để duyệt nhanh theo điểm AI và chặn tự động nếu điểm AI trong CSDL đã thay đổi sau khi xuất.\n- Nhập điểm từ Word (`VT107_`): thêm hộp thoại xem trước thống kê (GV nhập điểm, Duyệt OK, Để trống có điểm AI) cùng checkbox tùy chọn mặc định tắt để duyệt ô trống theo AI an toàn.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.16/VietTest_v1.0.16.zip",
+    "sha256":  "C7FF0C5115E28BD16B6964EF0689C809BE04FF52132CC1C90590B8CDCD4A5937",
+    "changelog":  "### VietTest 1.0.16 – Tự dò lại máy chủ khi đổi IP \u0026 Tối ưu Modal QR/IP\n- Client học sinh tự động dò lại máy chủ LAN khi modem khởi động lại và đổi IP (kiểm tra khớp `sessionId` ca thi để không nối nhầm phòng thi khác, giữ nguyên toàn bộ `localStorage` bài làm và tự đồng bộ/nộp lại mà không cần tải lại trang).\n- Mở rộng endpoint `/ping` trả thêm `machineName` và `activeSessionIds` (giữ nguyên các trường cũ và an toàn đa luồng).\n- Siết bảo vệ nút xóa bài lưu tạm trên trình duyệt: bắt buộc gõ chính xác `XOA` khi còn gói bài thi chưa nộp để tránh thí sinh bấm nhầm.\n- Modal \u0026 Bong bóng nổi IP/QR: canh trái rõ ràng theo thiết bị (icon Máy tính: `Tên máy:5050`, icon Điện thoại: `IP:5050`) và sửa lỗi nút `Đổi tên` chồng lấn lên chữ tên máy.",
     "isMandatory":  false
 }
