@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-25",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.22/VietTest_v1.0.22.zip",
-  "sha256": "F4E9F0BF2EE756708C0B2F57A88FBDEF1C7D7CC4ACBF7E8CD7725BE8415EAC81",
-  "changelog": "### VietTest 1.0.22 – Đồng bộ Gõ/Giấy theo cấu hình chấm\r\n- Hiển thị biểu tượng và nhãn Gõ/Giấy đúng với cấu hình hiện tại của ca thi.\r\n- Với bài làm giấy, ẩn gợi ý AI cũ và hiển thị Chờ nhập điểm giấy đến khi giáo viên nhập điểm qua Excel.\r\n- Giữ nguyên bài làm, điểm và lịch sử đã lưu.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.23/VietTest_v1.0.23.zip",
+  "sha256": "A118373662A251022B88C2057B5C5D29839EC53A71B268179B7A7D70E74F9B35",
+  "changelog": "### VietTest 1.0.23 – Phân công cán bộ và thu gọn danh sách ca\r\n- Mở ngay bảng Phân công, chọn cán bộ theo tên hoặc nhập tay.\r\n- Phân công giám thị theo ca và giám khảo theo môn, nhập và xuất Excel theo từng thẻ.\r\n- Tên ca trên một dòng, nhãn GT và GK cạnh nhau, hiển thị gọn khối và sĩ số.",
   "isMandatory": false
 }
