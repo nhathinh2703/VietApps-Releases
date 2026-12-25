@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.25",
+    "version":  "1.0.26",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-25",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.25/VietTest_v1.0.25.zip",
-    "sha256":  "F73A6F0419897C476742ACD448AF85BFC655088A57C529E39C1FAE09FC5A5143",
-    "changelog":  "### VietTest 1.0.25 – Xuất gửi GV \u0026 Nhập điểm GV hàng loạt\n- Trang Chấm thi: bố trí thanh thao tác gồm `Tổng quan`, `Xuất gửi GV`, `Nhập điểm GV` và `Xuất điểm kỳ thi`.\n- Modal `Xuất gửi GV`: tự nhận diện môn tự luận giấy (`Excel`) và gõ máy (`Word`), loại môn không có tự luận, tự tách 2 file khi môn có cả ca giấy và ca gõ, mặc định không đánh phách (ghi nhớ theo từng môn trong kỳ), Word mặc định kèm gợi ý AI và cảnh báo môn chưa phân công giám khảo hoặc còn thiếu gợi ý AI.\n- Tổ chức thư mục xuất chuẩn: `01_GuiGV/\u003cGiámKhảo\u003e/\u003cMãMôn\u003e_\u003cGiámKhảo\u003e.xlsx|.docx`, `02_NoiBo/TheoDoiChamThi.xlsx`, `02_NoiBo/KhoaPhach/` (tách riêng, tuyệt đối không đưa vào `03_ZIP_GuiGV/`).\n- Modal `Nhập điểm GV` hàng loạt: chọn nhiều file Excel/Word hoặc cả thư mục con, tự nhận diện bằng mã bên trong tài liệu (không phụ thuộc tên file), chặn trùng/sai thang điểm, ô trống giữ nguyên, điểm 0 ghi nhận, cảnh báo bài đã có điểm, sao lưu trước khi ghi và rollback an toàn nếu có lỗi.\n- Đồng bộ mặc định `BlindEssayGrading = false` và chuẩn hóa tên tệp giám khảo gọn không dư dấu gạch dưới (`TI11_NguyenVanAn_LeBinh.docx`).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.26/VietTest_v1.0.26.zip",
+    "sha256":  "44BBE767638100DBD87B2F9E1ED674144A9A8034347731304888364231A43654",
+    "changelog":  "### VietTest 1.0.26 – Xuất điểm kỳ thi theo lớp \u0026 chọn môn nhanh\n- Nút `Xuất điểm kỳ thi` trên trang Chấm thi mở modal chọn môn và bố cục xuất Excel.\n- Lọc chọn nhanh: `Đã chốt đủ điểm`, `Chỉ không tự luận`, `Tất cả môn`, `Bỏ chọn`, hoặc tick chọn từng môn (hiển thị rõ khối, hình thức trắc nghiệm/tự luận, trạng thái chấm, số ca và số bài đã nộp).\n- Bổ sung kiểu xuất **Theo lớp**: mỗi lớp 1 sheet (kèm `TongQuan`), sắp xếp thí sinh theo tên tiếng Việt chuẩn nhập vnEdu/SMAS, tùy chọn làm tròn 1 chữ số (`0,1`) hoặc giữ điểm gốc (`0,01`), bỏ qua môn tự chọn lớp không thi và ghi rõ \"Vắng\" / \"Chờ TL\".\n- Giữ nguyên tùy chọn xuất **Theo môn / ca** theo mẫu gốc trên danh sách môn đã chọn.",
     "isMandatory":  false
 }
