@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-25",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.23/VietTest_v1.0.23.zip",
-  "sha256": "A118373662A251022B88C2057B5C5D29839EC53A71B268179B7A7D70E74F9B35",
-  "changelog": "### VietTest 1.0.23 – Phân công cán bộ và thu gọn danh sách ca\r\n- Mở ngay bảng Phân công, chọn cán bộ theo tên hoặc nhập tay.\r\n- Phân công giám thị theo ca và giám khảo theo môn, nhập và xuất Excel theo từng thẻ.\r\n- Tên ca trên một dòng, nhãn GT và GK cạnh nhau, hiển thị gọn khối và sĩ số.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.24/VietTest_v1.0.24.zip",
+  "sha256": "26437542F4127B1E92C3FC9DD2F544BB5FED776A0958BF3A5F63B3C74816FE18",
+  "changelog": "### VietTest 1.0.24 – Chấm AI toàn kỳ trong nền\r\n- Giữ chiều cao Tổng quan ổn định trước và sau khi chọn kỳ thi.\r\n- Ẩn bảng để tiếp tục làm việc trong VietTest. Mở lại tiến độ từ thanh điều hướng.\r\n- Xếp lượt lưu khi thêm hoặc chia ca trong lúc chấm AI.",
   "isMandatory": false
 }
