@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-25",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.19/VietTest_v1.0.19.zip",
-  "sha256": "92DEFE20F7D9F927FDEE3BD0A4A01480B15BE361EDD377FD1791A761C5A04C64",
-  "changelog": "### VietTest 1.0.19 – Giám sát phòng thi và nhập tiếng Việt\n- Theo dõi gián đoạn LAN và cảnh báo theo bài. Xuất nhật ký CSV theo ca.\n- Yêu cầu giám thị mở khóa khi phát hiện Internet ngoài trong lúc làm bài có bật kiểm soát.\n- Thử gõ tiếng Việt trước khi thi. Hỗ trợ bàn phím thiết bị.\n- Đọc kỳ thi trên luồng nền, ghi chỉ số hiệu năng.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.20/VietTest_v1.0.20.zip",
+  "sha256": "5DDD4CE3F8DEF3145A10FB67AF12F9F03E34F6256AD21600264FDBC13CF301A8",
+  "changelog": "### VietTest 1.0.20 – Chấm theo môn và phân công theo ca\r\n- Chọn môn để xem tất cả ca, lọc theo lớp, tên, SBD và trạng thái. Giữ tùy chọn xem từng ca.\r\n- Chấm thử nhiều ca và chạy AI lần lượt từng ca, giữ điểm giáo viên.\r\n- Xuất và nhập Word toàn môn bằng mã bài, phách Word riêng. Không thay phách cũ.\r\n- Phân giám thị theo ca, nhập và xuất Excel, lưu bản sao trước khi cập nhật. Giám khảo theo môn.\r\n- Xem hướng dẫn và chấm thử AI không ghi điểm. Ghi nhận phần trả lời đúng.\r\n- Thay hộp thoại trình duyệt. Chặn sao chép, cắt, dán ở ô trả lời và yêu cầu giám thị kiểm tra khi dán tự luận lặp lại.\r\n- Giữ ca đang thi khi điều chỉnh trả lời ngắn hoặc nhập điểm thành phần môn khác.\r\n- Kiểm tra đúng ca và bảo toàn bài đã nộp khi đóng ca.\r\n- Đối chiếu bài lưu riêng khi khôi phục ca còn mở.",
   "isMandatory": false
 }
