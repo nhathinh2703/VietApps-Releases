@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.45",
+    "version":  "1.0.46",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-26",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.45/VietTest_v1.0.45.zip",
-    "sha256":  "4BABF205BA7DF77BE8A9A71BF085FE636DFA6F8F49F5E1988F07CD8AB9892705",
-    "changelog":  "### VietTest 1.0.45 – Sửa lỗi đối chiếu phương án \u0026 ngữ liệu khi `Chấm lại TN`\n- **Khắc phục lỗi `không khớp đề hoặc trùng nội dung` khi chấm lại trắc nghiệm:**\n  - Khi phát đề cho thí sinh, hệ thống tự động tẩy màu đỏ/gạch chân lộ đáp án khỏi phương án (`ExamChoiceSanitizer.SanitizeChoiceHtmlList`) và chép ngữ liệu chung (`GroupStimulusHtml`) cho các câu trong cùng chùm.\n  - Trước đây, `ScorePlan.Grade` so sánh HTML thô nên đề gốc còn `\u003cspan style=\"color:#FF0000;\"\u003e` không khớp bài học sinh đã tẩy màu (gặp trên môn Lịch sử 12 và các đề Word tô đỏ đáp án đúng).\n  - Nay `ScorePlan.Grade` chuẩn hóa cả đề gốc lẫn bài học sinh bằng cùng `ExamChoiceSanitizer.SanitizeChoiceHtmlList(...)` và đồng bộ `GroupStimulusHtml` giống lúc phát đề — vẫn giữ nguyên kiểm tra chặt nội dung, ảnh, công thức, tự động sao lưu CSDL và không đụng tới bài tự luận / điểm AI / điểm GV.\n- **Kiểm thử bổ sung:** thêm unit test `RegradeMatchesSanitizedChoicesAndSharedGroupStimulus` trong `Safety111Tests`.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.46/VietTest_v1.0.46.zip",
+    "sha256":  "30EB9F2D5607AE8DC1D0D75A849A2284A23837B796C04D8B61CA3C74905F4DC8",
+    "changelog":  "### VietTest 1.0.46 – Hoàn thiện hỗ trợ tách lưu trữ `StudentExams` (tăng tốc lưu kỳ thi ~11x)\n- **Hoàn thiện tương thích chế độ tách `SplitStudentExams`** cho toàn bộ 6 thao tác ghi/điều chỉnh điểm trong tầng lưu trữ (vẫn giữ nguyên tương thích ngược 100% với CSDL cũ chưa tách):\n  - `CommitScoresAsync` (Chấm lại TN / xóa gợi ý AI)\n  - `SavePaperScoresAsync` / `SaveTeacherBatchAsync` (Nhập điểm tự luận giấy \u0026 đợt trả bài GV)\n  - `SaveExternalScoresAsync` (Nhập điểm thành phần ngoài)\n  - `SaveEssayPolicyAsync` (Đổi hình thức tự luận)\n  - `ApplyShortAnswerAdjustmentsAsync` (Điều chỉnh trả lời ngắn)\n  - `SaveEssaySwapAsync` (Ghép câu tự luận)\n- **Hiệu quả đã kiểm chứng trên bản sao CSDL thật (`2.326` bài, `Mismatches = 0`):**\n  - `ExamPeriods.DataJson`: `46,44 MiB` → **`4,57 MiB`** (-90,2%).\n  - Dung lượng tệp `.db` (kèm `VACUUM`): `171,88 MiB` → **`88,52 MiB`** (-48,5%).\n  - Thời gian `SaveExistingPeriodAsync`: `3.063 ms` → **`263 ms`** (nhanh hơn **11,6×**).\n- **Kiểm thử:** bổ sung test end-to-end `AllStorageWriters_WorkInSplitMode` trong `SplitStudentExamsTests` (`50/50 passed`).\n- **Lưu ý nâng cấp:** cần cập nhật lên **v1.0.46** trước khi chạy tách lưu trữ (`SplitStudentExams`) trên CSDL chính.",
     "isMandatory":  false
 }
