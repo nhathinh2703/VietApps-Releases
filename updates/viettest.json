@@ -1,11 +1,11 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.49",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-26",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.49/VietTest_v1.0.49.zip",
-    "sha256":  "4D93487E68D5841C47E669CFA727BAF8D2D217FA49A8CFCAB3DCCEBE8DE14EB7",
-    "changelog":  "### VietTest 1.0.49 – Quy hoạch lại thanh Sub-Nav theo quy trình chuẩn 6 bước\n- **Sắp xếp lại điều hướng một chiều chuẩn quy chế** (Thông tư 22/2021 \u0026 Thông tư 24/2024):\n  1. **Chuẩn bị** *(dropdown: Thiết lập kỳ thi, Thí sinh, Năm học, Môn học, Khối lớp, Cán bộ)*\n  2. **Coi thi** *(giám sát phòng máy LAN, cảnh báo \u0026 biên bản vi phạm)*\n  3. **Chấm thi** *(tổng quan, xuất gửi GV, nhập điểm GV, chấm lại TN)*\n  4. **Công bố** *(màn hình mới `PublishResultsView`: kiểm tra kết quả, chốt điểm `ScoreSeal`, xuất tổng kết \u0026 công bố lần 1)*\n  5. **Phúc khảo** *(màn hình mới `AppealReviewView`: lọc bài đã phúc khảo/đổi điểm, mở `ScoreReviewPanel`, xuất bảng sau PK \u0026 công bố kết quả sau phúc khảo ngay tại đây)*\n  6. **Hồ sơ** *(màn hình mới `ExamArchiveView`: xuất trọn bộ hồ sơ, đề gốc `.docx`, DS tất cả ca, vắng thi/thi bù, kiểm tra sẵn sàng, truy vết đề lộ \u0026 ghép CSDL phòng máy)*\n- **An toàn \u0026 tương thích:** không đổi lược đồ CSDL, giữ nguyên mọi lối tắt chuyển trang nội bộ (`Mở ca → Coi thi`, `Xem kết quả → Chấm thi`, `Cài đặt`).",
-    "isMandatory":  false
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.50",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-26",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.50/VietTest_v1.0.50.zip",
+  "sha256": "0186431352EE5074DDCF45F9F28543F8B88191A5CDC307C045942E45FF020DD0",
+  "changelog": "### VietTest 1.0.50 – Sắp xếp chức năng theo quy trình thi\n- Kỳ thi tập trung vào chuẩn bị, phân công và kiểm tra sẵn sàng. Vào Coi thi để giám sát và thu bài.\n- Giữ lựa chọn kỳ thi khi chuyển trang trong phiên làm việc.\n- Chấm thi bổ sung nhập và xuất Excel điểm ngoài, rà soát câu trả lời ngắn bất thường.\n- Công bố hiển thị tiến độ ca, bài chờ điểm tự luận và điểm ngoài. Kiểm tra, chốt và mở khóa điểm có lý do tại đây.\n- Hồ sơ tập trung các báo cáo, xem trước danh sách vắng và ghép CSDL phòng máy.",
+  "isMandatory": false
 }
