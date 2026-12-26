@@ -1,11 +1,11 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.41",
+    "version": "1.0.42",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.41/VietTest_v1.0.41.zip",
-    "sha256": "140337A17AD4FDFBDE907C89279540E71EE65E11447723EB899F76091CC8449A",
-    "changelog": "### VietTest 1.0.41 – Xuất kèm môn chỉ trắc nghiệm & đặt tên `CanCham_` / `BangDiem_` rõ ràng\n- **Tùy chọn `Kèm môn chỉ TN (đã có điểm)` trong modal Xuất gửi GV**: cho phép xuất chung bảng điểm các môn không có tự luận vào cùng thư mục và cùng tệp ZIP của từng giáo viên để công bố/nhập điểm ngay 1 lượt.\n- **Đặt tên tệp tách bạch chống nhầm lẫn**:\n  - Bài tự luận cần chấm & gửi lại: **`CanCham_<MaMon>_<GiangKhao>[_Phach].xlsx/.docx`**.\n  - Môn chỉ trắc nghiệm (đã có điểm, không cần gửi lại): **`BangDiem_<MaMon>_<GiangKhao>.xlsx`**.\n- **An toàn khi `Nhập điểm GV`**: tệp `BangDiem_...xlsx` không gắn thẻ `VT.GV.1` và được `TeacherExchange.Preview` tự động bỏ qua nếu giáo viên gửi nhầm kèm lại.\n- **Cảnh báo điểm thành phần ngoài**: môn có cấu hình phần ngoài (như phần Nói Tiếng Anh) mà chưa nhập đủ điểm sẽ gắn badge cảnh báo **`Thiếu điểm ngoài`** rõ ràng.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.42/VietTest_v1.0.42.zip",
+    "sha256": "71B97AA425B81DF0B558204488879F96747BF16B1F3A4DF8A713F0BD25420C20",
+    "changelog": "### VietTest 1.0.42 – Tự động lưu trữ hồ sơ giao/nhận bài chấm GV vào thư mục kỳ thi\n- **Tự động lưu mặc định khi `Xuất gửi GV`**: lưu thẳng vào `D:\\VietApps\\VietTest\\HoSoThi\\<NamHoc>\\<KyThi>\\06_ChamThi_GV\\01_GuiGV\\` (không phải chọn thư mục thủ công mỗi lần, hiện sẵn nút **Mở thư mục**).\n- **Tự động lưu bản gốc file GV nộp khi `Nhập điểm GV`**: mỗi lần xác nhận lưu điểm, phần mềm chép nguyên trạng mọi file Excel/Word giáo viên đã gửi vào `06_ChamThi_GV\\02_GVTralai\\<yyyyMMdd_HHmmss_fff>\\` kèm biên nhận **`BienNhanNhapDiem.csv`** (UTF-8 BOM, ghi mã **SHA256**, thời điểm nhập, số bài cập nhật và số ô trống).\n- **Tự gom vào `Xuất toàn bộ kỳ thi`**: tự động chép kèm toàn bộ thư mục `06_ChamThi_GV\\` (cả lượt gửi đi và file gốc GV nộp lại) vào gói hồ sơ kỳ thi.",
     "isMandatory": false
 }
