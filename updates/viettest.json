@@ -1,11 +1,11 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.39",
+    "version": "1.0.40",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.39/VietTest_v1.0.39.zip",
-    "sha256": "02DC84C88BC1634DBA45AA221FF7EECCCF07DDD6D64D207D10D1BDB79903A320",
-    "changelog": "### VietTest 1.0.39 – Bổ sung tóm tắt điểm trắc nghiệm vào phiếu Word Xuất gửi GV\n- **Hiển thị điểm trắc nghiệm ngay trong file Word gửi GV (bài tự luận gõ máy)**: bổ sung dòng tóm tắt `Trắc nghiệm: P.I ... · P.II ... · P.III ... | Tổng TN: ... | Tự luận tối đa: ...` ngay dưới tiêu đề mỗi thí sinh (tự ẩn phần môn không có câu hỏi).\n- Giữ nguyên 100% cơ chế import lại file Word: chỉ đọc điểm ở cột **`Điểm GV`** của câu tự luận, không ảnh hưởng điểm trắc nghiệm đã chấm tự động.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.40/VietTest_v1.0.40.zip",
+    "sha256": "B8A7E39706C80A89C12DCB7498FEC1112C20259A1246C635F969CD037E533F26",
+    "changelog": "### VietTest 1.0.40 – Chuẩn hóa phách `<MaMon>-001`, ẩn điểm TN khi đánh phách & nút Phách tất cả\n- **Ẩn điểm trắc nghiệm khi đánh phách (`blind = true`)**: phiếu Word gửi GV chỉ giữ `Số phách` và `Tự luận tối đa` để đảm bảo chấm hoàn toàn khách quan; khi không đánh phách vẫn hiện đầy đủ `P.I / P.II / P.III / Tổng TN`.\n- **Chuẩn hóa mã phách Word ngắn gọn `<MaMon>-001`**: thay mã hex dài `M-...` bằng số phách dễ đọc theo môn (xáo trộn ngẫu nhiên tất định bằng `SHA256(subject.Id, exam.Id)`, luôn ổn định khi xuất lại hoặc nhập lại). Vẫn tương thích đọc ngược các file Word phách cũ `M-...`.\n- **Nút tiện ích `Phách tất cả` / `Bỏ phách tất cả`**: bổ sung ngay trên thanh công cụ modal **Xuất gửi GV** (vẫn lưu nhớ lựa chọn phách theo từng môn trong kỳ thi).",
     "isMandatory": false
 }
