@@ -1,11 +1,11 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.26",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-25",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.26/VietTest_v1.0.26.zip",
-    "sha256":  "44BBE767638100DBD87B2F9E1ED674144A9A8034347731304888364231A43654",
-    "changelog":  "### VietTest 1.0.26 – Xuất điểm kỳ thi theo lớp \u0026 chọn môn nhanh\n- Nút `Xuất điểm kỳ thi` trên trang Chấm thi mở modal chọn môn và bố cục xuất Excel.\n- Lọc chọn nhanh: `Đã chốt đủ điểm`, `Chỉ không tự luận`, `Tất cả môn`, `Bỏ chọn`, hoặc tick chọn từng môn (hiển thị rõ khối, hình thức trắc nghiệm/tự luận, trạng thái chấm, số ca và số bài đã nộp).\n- Bổ sung kiểu xuất **Theo lớp**: mỗi lớp 1 sheet (kèm `TongQuan`), sắp xếp thí sinh theo tên tiếng Việt chuẩn nhập vnEdu/SMAS, tùy chọn làm tròn 1 chữ số (`0,1`) hoặc giữ điểm gốc (`0,01`), bỏ qua môn tự chọn lớp không thi và ghi rõ \"Vắng\" / \"Chờ TL\".\n- Giữ nguyên tùy chọn xuất **Theo môn / ca** theo mẫu gốc trên danh sách môn đã chọn.",
-    "isMandatory":  false
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.27",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-26",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.27/VietTest_v1.0.27.zip",
+  "sha256": "AED3E77BE3EAD81B5D0CA032D01930337D6C4A8FE631F9C59CED8F602F0D0E30",
+  "changelog": "### VietTest 1.0.27 – Giảm tải bộ nhớ khi làm việc với kỳ thi lớn\n- Đọc và ghi dữ liệu kỳ thi đã tối ưu theo luồng, dùng chung nội dung đề trùng nhau trong RAM. Giữ định dạng dữ liệu hiện có.\n- Hạn chế ghi lại các kỳ thi không thay đổi. Bổ sung thông số bộ nhớ trong nhật ký VietTestMonitor.\n- Khi xem lịch sử, chỉ lấy thông tin cần để xác định quyền xem điểm và bài làm. Các yêu cầu đồng thời có thể dùng chung lượt tra cứu.\n- Sửa bảng Xóa gợi ý AI, phân trang 30 bài, giảm sao chép khi xem trước. Gỡ thanh cuộn lồng nhau ở Tổng quan chấm thi.",
+  "isMandatory": false
 }
