@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.53/VietTest_v1.0.53.zip",
-  "sha256": "B9542D08ECBF0F54632BD38FFFFBFF0686236FB7F4BB45AE09B3D75002125556",
-  "changelog": "### VietTest 1.0.53 – Hồ sơ phúc khảo\n- Tiếp nhận từng bài hoặc nhập danh sách Excel theo mẫu của kỳ thi, đối chiếu SBD, môn và ca. Chỉ điền cột Nội dung đề nghị.\n- Phân công giám khảo, theo dõi chờ xử lý, hủy có lý do và xuất danh sách Excel.\n- Chấm lại bằng PIN sau khi mở khóa. Ghi nhận giữ điểm hoặc điều chỉnh, hoàn tác đưa hồ sơ về chờ chấm. Giữ nguyên bài làm và điểm gốc.\n- Chặn chốt và công bố lại khi còn hồ sơ chờ xử lý. Tự sao lưu trước khi ghi hồ sơ.\n- Nên dùng cùng phiên bản trên các máy quản lý cùng dữ liệu.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.54/VietTest_v1.0.54.zip",
+  "sha256": "01F889A7E79891AE788096986552D00B75C76DECA0EDF7F9166A89570D893CBA",
+  "changelog": "### VietTest 1.0.54 – Tiếp nhận phúc khảo và bộ chọn dùng chung\n- Tiếp nhận theo SBD hoặc họ tên có dấu / không dấu, chọn đúng thí sinh rồi chọn môn và ca. Không tải toàn bộ bài thi khi vào trang.\n- Bảng hồ sơ tự giãn theo nội dung và tách các nhóm thông tin.\n- Bộ chọn VietAppsSelect nổi trên modal, tự mở lên hoặc xuống và giữ thao tác cuộn trong danh sách. Hỗ trợ tìm giám khảo không dấu.",
   "isMandatory": false
 }
