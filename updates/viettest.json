@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-26",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.50/VietTest_v1.0.50.zip",
-  "sha256": "0186431352EE5074DDCF45F9F28543F8B88191A5CDC307C045942E45FF020DD0",
-  "changelog": "### VietTest 1.0.50 – Sắp xếp chức năng theo quy trình thi\n- Kỳ thi tập trung vào chuẩn bị, phân công và kiểm tra sẵn sàng. Vào Coi thi để giám sát và thu bài.\n- Giữ lựa chọn kỳ thi khi chuyển trang trong phiên làm việc.\n- Chấm thi bổ sung nhập và xuất Excel điểm ngoài, rà soát câu trả lời ngắn bất thường.\n- Công bố hiển thị tiến độ ca, bài chờ điểm tự luận và điểm ngoài. Kiểm tra, chốt và mở khóa điểm có lý do tại đây.\n- Hồ sơ tập trung các báo cáo, xem trước danh sách vắng và ghép CSDL phòng máy.",
+  "releaseDate": "2026-12-27",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.51/VietTest_v1.0.51.zip",
+  "sha256": "18E0B51CE5C687AF0F46D9901562C5D3FE745C9BCE435AE6D73BFD55B62359CD",
+  "changelog": "VietTest 1.0.51 — Duyệt gợi ý AI theo ca, lớp hoặc nhiều môn. Giữ điểm giáo viên đã chấm, bỏ qua bài thiếu gợi ý. Kiểm tra điểm ngoài và đối chiếu bản chốt trước khi công bố.",
   "isMandatory": false
 }
