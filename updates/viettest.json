@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.51",
+  "version": "1.0.52",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.51/VietTest_v1.0.51.zip",
-  "sha256": "18E0B51CE5C687AF0F46D9901562C5D3FE745C9BCE435AE6D73BFD55B62359CD",
-  "changelog": "VietTest 1.0.51 — Duyệt gợi ý AI theo ca, lớp hoặc nhiều môn. Giữ điểm giáo viên đã chấm, bỏ qua bài thiếu gợi ý. Kiểm tra điểm ngoài và đối chiếu bản chốt trước khi công bố.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.52/VietTest_v1.0.52.zip",
+  "sha256": "0A3F5B8A7C277E17392F59C1CE12462B1071F073D7738AB3AB86976B570010EE",
+  "changelog": "### VietTest 1.0.52 – Quản lý công bố và bảng điểm\n- Chấm thi chỉ hiện Duyệt gợi ý AI khi có bài tự luận gõ máy đã nộp trong phạm vi đang xem.\n- Công bố tập trung theo kỳ. Thu hồi có lý do, giữ khóa điểm và công bố lại. Chỉ áp dụng với các ca do GV công bố.\n- Tự sao lưu trước khi công bố hoặc thu hồi. Lưu bảng điểm từng lần công bố từ 1.0.52. Không dựng lại điểm lịch sử của phiên bản cũ.\n- Công bố → Bảng điểm để xuất Excel theo lớp, khối hoặc môn, xem lịch sử và xuất lại từng lần.\n- Nên cập nhật đồng bộ các máy sử dụng cùng dữ liệu trước khi thao tác công bố.",
   "isMandatory": false
 }
