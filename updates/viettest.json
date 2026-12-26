@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-26",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.27/VietTest_v1.0.27.zip",
-  "sha256": "AED3E77BE3EAD81B5D0CA032D01930337D6C4A8FE631F9C59CED8F602F0D0E30",
-  "changelog": "### VietTest 1.0.27 – Giảm tải bộ nhớ khi làm việc với kỳ thi lớn\n- Đọc và ghi dữ liệu kỳ thi đã tối ưu theo luồng, dùng chung nội dung đề trùng nhau trong RAM. Giữ định dạng dữ liệu hiện có.\n- Hạn chế ghi lại các kỳ thi không thay đổi. Bổ sung thông số bộ nhớ trong nhật ký VietTestMonitor.\n- Khi xem lịch sử, chỉ lấy thông tin cần để xác định quyền xem điểm và bài làm. Các yêu cầu đồng thời có thể dùng chung lượt tra cứu.\n- Sửa bảng Xóa gợi ý AI, phân trang 30 bài, giảm sao chép khi xem trước. Gỡ thanh cuộn lồng nhau ở Tổng quan chấm thi.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.28/VietTest_v1.0.28.zip",
+  "sha256": "E1CE21419D1DF0951266C923316216DD0A01B5838E86CBF9E5B5E2877E962D7A",
+  "changelog": "### VietTest 1.0.28 – Chấm AI và phục hồi giao diện\n- Xử lý dấu gạch chéo ngược sai định dạng trong phản hồi Gemini, tự thử lại một lần nếu JSON không đọc được hoặc điểm không hợp lệ. Yêu cầu thử lại có thể tính thêm hạn mức API.\n- Giảm tần suất cập nhật tiến độ khi chấm nhiều câu. Giữ nguyên điểm giáo viên đã chấm.\n- Ghi nhật ký bộ nhớ và sự cố WebView2 trong VietTestMonitor. Thử dựng lại giao diện khi tiến trình trình duyệt hoặc kết xuất thoát, giữ dịch vụ LAN đang chạy. Thay đổi giao diện chưa lưu có thể mất khi phục hồi.",
   "isMandatory": false
 }
