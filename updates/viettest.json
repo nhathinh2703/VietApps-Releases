@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.52",
+  "version": "1.0.53",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.52/VietTest_v1.0.52.zip",
-  "sha256": "0A3F5B8A7C277E17392F59C1CE12462B1071F073D7738AB3AB86976B570010EE",
-  "changelog": "### VietTest 1.0.52 – Quản lý công bố và bảng điểm\n- Chấm thi chỉ hiện Duyệt gợi ý AI khi có bài tự luận gõ máy đã nộp trong phạm vi đang xem.\n- Công bố tập trung theo kỳ. Thu hồi có lý do, giữ khóa điểm và công bố lại. Chỉ áp dụng với các ca do GV công bố.\n- Tự sao lưu trước khi công bố hoặc thu hồi. Lưu bảng điểm từng lần công bố từ 1.0.52. Không dựng lại điểm lịch sử của phiên bản cũ.\n- Công bố → Bảng điểm để xuất Excel theo lớp, khối hoặc môn, xem lịch sử và xuất lại từng lần.\n- Nên cập nhật đồng bộ các máy sử dụng cùng dữ liệu trước khi thao tác công bố.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.53/VietTest_v1.0.53.zip",
+  "sha256": "B9542D08ECBF0F54632BD38FFFFBFF0686236FB7F4BB45AE09B3D75002125556",
+  "changelog": "### VietTest 1.0.53 – Hồ sơ phúc khảo\n- Tiếp nhận từng bài hoặc nhập danh sách Excel theo mẫu của kỳ thi, đối chiếu SBD, môn và ca. Chỉ điền cột Nội dung đề nghị.\n- Phân công giám khảo, theo dõi chờ xử lý, hủy có lý do và xuất danh sách Excel.\n- Chấm lại bằng PIN sau khi mở khóa. Ghi nhận giữ điểm hoặc điều chỉnh, hoàn tác đưa hồ sơ về chờ chấm. Giữ nguyên bài làm và điểm gốc.\n- Chặn chốt và công bố lại khi còn hồ sơ chờ xử lý. Tự sao lưu trước khi ghi hồ sơ.\n- Nên dùng cùng phiên bản trên các máy quản lý cùng dữ liệu.",
   "isMandatory": false
 }
