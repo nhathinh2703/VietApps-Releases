@@ -1,11 +1,11 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.42",
+    "version": "1.0.43",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.42/VietTest_v1.0.42.zip",
-    "sha256": "71B97AA425B81DF0B558204488879F96747BF16B1F3A4DF8A713F0BD25420C20",
-    "changelog": "### VietTest 1.0.42 – Tự động lưu trữ hồ sơ giao/nhận bài chấm GV vào thư mục kỳ thi\n- **Tự động lưu mặc định khi `Xuất gửi GV`**: lưu thẳng vào `D:\\VietApps\\VietTest\\HoSoThi\\<NamHoc>\\<KyThi>\\06_ChamThi_GV\\01_GuiGV\\` (không phải chọn thư mục thủ công mỗi lần, hiện sẵn nút **Mở thư mục**).\n- **Tự động lưu bản gốc file GV nộp khi `Nhập điểm GV`**: mỗi lần xác nhận lưu điểm, phần mềm chép nguyên trạng mọi file Excel/Word giáo viên đã gửi vào `06_ChamThi_GV\\02_GVTralai\\<yyyyMMdd_HHmmss_fff>\\` kèm biên nhận **`BienNhanNhapDiem.csv`** (UTF-8 BOM, ghi mã **SHA256**, thời điểm nhập, số bài cập nhật và số ô trống).\n- **Tự gom vào `Xuất toàn bộ kỳ thi`**: tự động chép kèm toàn bộ thư mục `06_ChamThi_GV\\` (cả lượt gửi đi và file gốc GV nộp lại) vào gói hồ sơ kỳ thi.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.43/VietTest_v1.0.43.zip",
+    "sha256": "AF47678708B0338D529D63435FFBFBC9499DA797924ECE1DD3083F1DA4672DB6",
+    "changelog": "### VietTest 1.0.43 – Mặc định hiển thị môn chỉ trắc nghiệm trong Xuất gửi GV\n- **Mặc định tích sẵn `Kèm môn chỉ TN (đã có điểm)`** khi mở cửa sổ **Xuất gửi GV** để các môn không có tự luận (`BangDiem_...xlsx`) hiện ngay lập tức.\n- Luôn hiển thị tùy chọn `Kèm môn chỉ TN (đã có điểm)` và `Nén ZIP theo giám khảo` kể cả với kỳ thi chỉ gồm môn trắc nghiệm; bấm **`Còn chờ GV`** vẫn chỉ lọc riêng các môn tự luận chưa xong.",
     "isMandatory": false
 }
