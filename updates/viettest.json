@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.46",
+    "version":  "1.0.47",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-26",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.46/VietTest_v1.0.46.zip",
-    "sha256":  "30EB9F2D5607AE8DC1D0D75A849A2284A23837B796C04D8B61CA3C74905F4DC8",
-    "changelog":  "### VietTest 1.0.46 – Hoàn thiện hỗ trợ tách lưu trữ `StudentExams` (tăng tốc lưu kỳ thi ~11x)\n- **Hoàn thiện tương thích chế độ tách `SplitStudentExams`** cho toàn bộ 6 thao tác ghi/điều chỉnh điểm trong tầng lưu trữ (vẫn giữ nguyên tương thích ngược 100% với CSDL cũ chưa tách):\n  - `CommitScoresAsync` (Chấm lại TN / xóa gợi ý AI)\n  - `SavePaperScoresAsync` / `SaveTeacherBatchAsync` (Nhập điểm tự luận giấy \u0026 đợt trả bài GV)\n  - `SaveExternalScoresAsync` (Nhập điểm thành phần ngoài)\n  - `SaveEssayPolicyAsync` (Đổi hình thức tự luận)\n  - `ApplyShortAnswerAdjustmentsAsync` (Điều chỉnh trả lời ngắn)\n  - `SaveEssaySwapAsync` (Ghép câu tự luận)\n- **Hiệu quả đã kiểm chứng trên bản sao CSDL thật (`2.326` bài, `Mismatches = 0`):**\n  - `ExamPeriods.DataJson`: `46,44 MiB` → **`4,57 MiB`** (-90,2%).\n  - Dung lượng tệp `.db` (kèm `VACUUM`): `171,88 MiB` → **`88,52 MiB`** (-48,5%).\n  - Thời gian `SaveExistingPeriodAsync`: `3.063 ms` → **`263 ms`** (nhanh hơn **11,6×**).\n- **Kiểm thử:** bổ sung test end-to-end `AllStorageWriters_WorkInSplitMode` trong `SplitStudentExamsTests` (`50/50 passed`).\n- **Lưu ý nâng cấp:** cần cập nhật lên **v1.0.46** trước khi chạy tách lưu trữ (`SplitStudentExams`) trên CSDL chính.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.47/VietTest_v1.0.47.zip",
+    "sha256":  "85D74869FB2A7DC90158C25322EBA178D439BD636C61D3F469A7B7D67F83DF18",
+    "changelog":  "### VietTest 1.0.47 – Hoàn thiện giao diện Chấm thi, Phân công, Thêm/Sửa môn \u0026 Chi tiết bài thi\n- **Modal Chi tiết bài thi (`StudentExamReviewModal`):**\n  - Sửa lỗi cắt cụt nội dung phương án trắc nghiệm dài (`truncate` → `break-words leading-relaxed`).\n  - Sửa tô màu đúng/sai câu Trả lời ngắn theo điểm thực tế (`q.ScoreEarned \u003e 0`).\n  - Tách rõ nhãn **`Nhận xét GV:`** và **`Gợi ý AI (tham khảo):`**.\n  - Thay gradient/badge tự chế bằng `bg-brand` và **`VietAppsBadge`** dùng chung.\n- **Trang Chấm thi (`GradingAndReportsView`):** ẩn nút **Xem bài**, **Chấm**, **In** đối với thí sinh **Vắng thi** (`NotStarted`).\n- **Modal Phân công kỳ thi:**\n  - Dùng thanh tìm kiếm \u0026 phân trang tích hợp của **`VietAppsDataTable`**, hết dính/trùng ô tìm với bảng.\n  - Thêm checkbox chọn tất cả trên trang, đổi tên cột **`Gán nhanh`**, tự khóa nút **`Chép`** khi chưa chọn dòng và hiển thị rõ **`Chép → N`**.\n- **Modal Thêm / Sửa môn thi \u0026 Giám khảo:**\n  - Ghép cùng dòng (cao đồng bộ `32px`): **Tên môn ↔ Danh mục**, **Khối ↔ Thời gian**, **Tên GK ↔ Chọn từ danh sách**.\n  - Mặc định chọn **Giáo viên công bố (Bảo mật)** khi thêm môn mới.\n  - Dùng **`VietAppsButtonGroup`** thay cụm chọn `1 GK / 2 GK / 3 GK` tự chế.",
     "isMandatory":  false
 }
