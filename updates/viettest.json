@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.47",
+    "version":  "1.0.48",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-26",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.47/VietTest_v1.0.47.zip",
-    "sha256":  "85D74869FB2A7DC90158C25322EBA178D439BD636C61D3F469A7B7D67F83DF18",
-    "changelog":  "### VietTest 1.0.47 – Hoàn thiện giao diện Chấm thi, Phân công, Thêm/Sửa môn \u0026 Chi tiết bài thi\n- **Modal Chi tiết bài thi (`StudentExamReviewModal`):**\n  - Sửa lỗi cắt cụt nội dung phương án trắc nghiệm dài (`truncate` → `break-words leading-relaxed`).\n  - Sửa tô màu đúng/sai câu Trả lời ngắn theo điểm thực tế (`q.ScoreEarned \u003e 0`).\n  - Tách rõ nhãn **`Nhận xét GV:`** và **`Gợi ý AI (tham khảo):`**.\n  - Thay gradient/badge tự chế bằng `bg-brand` và **`VietAppsBadge`** dùng chung.\n- **Trang Chấm thi (`GradingAndReportsView`):** ẩn nút **Xem bài**, **Chấm**, **In** đối với thí sinh **Vắng thi** (`NotStarted`).\n- **Modal Phân công kỳ thi:**\n  - Dùng thanh tìm kiếm \u0026 phân trang tích hợp của **`VietAppsDataTable`**, hết dính/trùng ô tìm với bảng.\n  - Thêm checkbox chọn tất cả trên trang, đổi tên cột **`Gán nhanh`**, tự khóa nút **`Chép`** khi chưa chọn dòng và hiển thị rõ **`Chép → N`**.\n- **Modal Thêm / Sửa môn thi \u0026 Giám khảo:**\n  - Ghép cùng dòng (cao đồng bộ `32px`): **Tên môn ↔ Danh mục**, **Khối ↔ Thời gian**, **Tên GK ↔ Chọn từ danh sách**.\n  - Mặc định chọn **Giáo viên công bố (Bảo mật)** khi thêm môn mới.\n  - Dùng **`VietAppsButtonGroup`** thay cụm chọn `1 GK / 2 GK / 3 GK` tự chế.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.48/VietTest_v1.0.48.zip",
+    "sha256":  "1B9C11282701C06A296D17DCFA91E41CCA799453FAF2CF1F095211A796D10534",
+    "changelog":  "### VietTest 1.0.48 – Sửa lỗi mở modal Phân công kỳ thi\n- **Sửa lỗi `VietAppsPagination` không có `[Parameter] TotalPages`** khi mở modal **Phân công kỳ thi** (sửa tận gốc trong `VietAppsDataTable.razor` thuộc `VietApps-Shared`, truyền đúng `PageSize`, `TotalCount` và `ItemName` thay cho `TotalPages`, đồng thời bỏ dòng đếm trùng).",
     "isMandatory":  false
 }
