@@ -1,11 +1,11 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.38",
+    "version": "1.0.39",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.38/VietTest_v1.0.38.zip",
-    "sha256": "D73001878B81C04D4F3278C724BCDE2E39BFDEBCA4CF56AEF0CBB04A0BAB83D3",
-    "changelog": "### VietTest 1.0.38 – Chống 429 chấm AI, hợp nhất nhật ký cảnh báo & Biên bản vi phạm\n- **Chấm AI chống `429` thông minh hơn**:\n  - Tắt retry lồng nhau ở 2 tầng; đọc trực tiếp header `Retry-After` và JSON `retryDelay` từ Google.\n  - Thêm **Global Cooldown Gate dùng chung** (một luồng gặp `429` sẽ tạm nghỉ đồng bộ tất cả luồng) và tự động **hạ luồng động (AIMD)**; mặc định 1 key bắt đầu ở `2` luồng an toàn và tự lùi về `1` khi chạm hạn mức.\n- **Tự động hợp nhất nhật ký cảnh báo vào `viettest.db`**:\n  - Tạo bảng `ProctorAuditLogs` (chống trùng theo `Id` / SHA256 tất định, **giữ nguyên 100% tệp gốc** `.alerts.sqlite` và `VietTestMonitor\\*.jsonl`).\n  - Tự động nạp cảnh báo & nhật ký ca thi vào `viettest.db` ngay khi **Đóng ca** và tự động gộp đầy đủ khi **Ghép CSDL đa phòng máy**.\n- **Lập biên bản vi phạm & Màn hình khóa Đình chỉ thi**:\n  - Thêm nút **Lập biên bản vi phạm** ngay trên từng dòng thí sinh ở trang Giám sát (tự trích xuất bằng chứng từ cảnh báo phím tắt, nhật ký ca và `ProctorAuditLogs`).\n  - Hỗ trợ 3 mức theo quy chế: *Khiển trách (-25%)*, *Cảnh cáo (-50%)*, *Đình chỉ thi (0 điểm, cưỡng chế thu giữ nguyên trạng bài làm gốc)*.\n  - Xuất **Word biên bản hành chính** (Times New Roman 12pt, kẻ bảng nét đơn, chừa sẵn ô chữ ký Giám thị 1, Giám thị 2 và Thí sinh).\n  - Khi bị đình chỉ, máy chủ khóa cứng quyền xem đề/nộp bài/xem điểm (`HTTP 403`) và đẩy trực tiếp màn hình **`ĐÌNH CHỈ LÀM BÀI THI`** (chỉ có nút Đăng xuất) về máy trạm học sinh.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.39/VietTest_v1.0.39.zip",
+    "sha256": "02DC84C88BC1634DBA45AA221FF7EECCCF07DDD6D64D207D10D1BDB79903A320",
+    "changelog": "### VietTest 1.0.39 – Bổ sung tóm tắt điểm trắc nghiệm vào phiếu Word Xuất gửi GV\n- **Hiển thị điểm trắc nghiệm ngay trong file Word gửi GV (bài tự luận gõ máy)**: bổ sung dòng tóm tắt `Trắc nghiệm: P.I ... · P.II ... · P.III ... | Tổng TN: ... | Tự luận tối đa: ...` ngay dưới tiêu đề mỗi thí sinh (tự ẩn phần môn không có câu hỏi).\n- Giữ nguyên 100% cơ chế import lại file Word: chỉ đọc điểm ở cột **`Điểm GV`** của câu tự luận, không ảnh hưởng điểm trắc nghiệm đã chấm tự động.",
     "isMandatory": false
 }
