@@ -1,11 +1,11 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.43",
+    "version": "1.0.44",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-26",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.43/VietTest_v1.0.43.zip",
-    "sha256": "AF47678708B0338D529D63435FFBFBC9499DA797924ECE1DD3083F1DA4672DB6",
-    "changelog": "### VietTest 1.0.43 – Mặc định hiển thị môn chỉ trắc nghiệm trong Xuất gửi GV\n- **Mặc định tích sẵn `Kèm môn chỉ TN (đã có điểm)`** khi mở cửa sổ **Xuất gửi GV** để các môn không có tự luận (`BangDiem_...xlsx`) hiện ngay lập tức.\n- Luôn hiển thị tùy chọn `Kèm môn chỉ TN (đã có điểm)` và `Nén ZIP theo giám khảo` kể cả với kỳ thi chỉ gồm môn trắc nghiệm; bấm **`Còn chờ GV`** vẫn chỉ lọc riêng các môn tự luận chưa xong.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.44/VietTest_v1.0.44.zip",
+    "sha256": "E48BDE6A75F0A639B7E184B8B4A88FB63C3658A10823144D0DB26ABC31E90C8E",
+    "changelog": "### VietTest 1.0.44 – Bổ sung `Ngày sinh` vào bảng điểm & phiếu chấm gửi giáo viên\n- **Thêm cột `Ngày sinh` (`dd/MM/yyyy`)** giúp phân biệt chính xác học sinh trùng họ tên khi giáo viên nhập điểm lên SMAS / vnEdu / CSDL ngành:\n  - **`BangDiem_...xlsx` (môn chỉ trắc nghiệm):** thêm cột `Ngày sinh` ngay sau `Họ và tên`.\n  - **`CanCham_...xlsx` (Excel tự luận giấy không phách):** thêm cột `Ngày sinh` (giữ nguyên vị trí các cột `A–V`, tương thích đọc ngược 100% file cũ v1/v2).\n  - **`CanCham_...docx` (Word tự luận gõ máy không phách):** bổ sung `NS: dd/MM/yyyy` gọn cuối dòng tiêu đề thí sinh (tương thích đọc ngược file Word cũ).\n- **Bảo mật phách tuyệt đối:** khi bật **Phách (`blind = true`)**, `Ngày sinh` tự động bị ẩn cùng với Họ tên, SBD, Lớp và điểm trắc nghiệm.",
     "isMandatory": false
 }
