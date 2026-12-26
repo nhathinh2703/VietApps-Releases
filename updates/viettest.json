@@ -1,11 +1,11 @@
 {
-  "appId": "VietTest",
-  "appName": "VietTest",
-  "version": "1.0.28",
-  "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-26",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.28/VietTest_v1.0.28.zip",
-  "sha256": "E1CE21419D1DF0951266C923316216DD0A01B5838E86CBF9E5B5E2877E962D7A",
-  "changelog": "### VietTest 1.0.28 – Chấm AI và phục hồi giao diện\n- Xử lý dấu gạch chéo ngược sai định dạng trong phản hồi Gemini, tự thử lại một lần nếu JSON không đọc được hoặc điểm không hợp lệ. Yêu cầu thử lại có thể tính thêm hạn mức API.\n- Giảm tần suất cập nhật tiến độ khi chấm nhiều câu. Giữ nguyên điểm giáo viên đã chấm.\n- Ghi nhật ký bộ nhớ và sự cố WebView2 trong VietTestMonitor. Thử dựng lại giao diện khi tiến trình trình duyệt hoặc kết xuất thoát, giữ dịch vụ LAN đang chạy. Thay đổi giao diện chưa lưu có thể mất khi phục hồi.",
-  "isMandatory": false
+    "appId":  "VietTest",
+    "appName":  "VietTest",
+    "version":  "1.0.36",
+    "minRequiredVersion":  "1.0.0",
+    "releaseDate":  "2026-12-26",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.36/VietTest_v1.0.36.zip",
+    "sha256":  "2314A0DA5A5856F26C3A3611FB4DD1D2D1EC0A57E7385E66BCA5E8A4346FB2BE",
+    "changelog":  "### VietTest 1.0.36 – Nâng cấp ổn định, bảo mật chốt điểm \u0026 hiệu năng (1.0.29–1.0.36)\n- **Tối ưu hiệu năng \u0026 lưu riêng từng kỳ (`1.0.33`, `1.0.35`, `1.0.36`)**:\n  - Mở rộng bộ đệm ảnh VTPM2 trong `PackedExamJson` theo dung lượng (`64 MiB` thay cho 512 ảnh), tái sử dụng `SqliteCommand` và `stackalloc` SHA-256 — đo thực tế trên bản sao `viettest.db` giảm ~11% thời gian lưu toàn năm (2.816 ms → 2.511 ms), giữ nguyên 100% định dạng tệp và lược đồ CSDL.\n  - Chuyển các thao tác thường xuyên (mở ca, sửa ca, xóa ca, chia/thêm ca, đóng ca, mở lại ca, Kiosk, chặn Internet ngoài, xóa HS khỏi ca, chấm tự luận tay, phách) sang lưu đúng 1 kỳ thi đích (`SaveExistingPeriodAsync`).\n- **Củng cố khóa chốt điểm \u0026 chẩn đoán CSDL (`1.0.32`, `1.0.34`)**:\n  - `ScoreSeal` khóa bài/phúc khảo bằng SQLite trigger, mở khóa bắt buộc ghi lý do vào lịch sử `VtSealHistory`.\n  - Bổ sung trigger `VtSealPeriodDelete` chặn xóa kỳ thi đang chốt điểm (vẫn cho phép bật công bố điểm `IsScoresPublished`), chặn chấm AI lãng phí hạn mức Gemini trên kỳ đã chốt, thêm `busy_timeout = 5000`.\n  - `DatabaseHealth` hiển thị dung lượng trống có thể thu hồi (`freelist_count`) khi ≥ 10 MiB.\n- **An toàn sao lưu \u0026 chuyển phòng (`1.0.31`)**: bắt buộc sao lưu xác minh (`PRAGMA quick_check`) trước khi nhập gói phòng máy, sao lưu/phục hồi theo cặp DB/WAL bằng SQLite Online Backup API.\n- **Kiểm thử tải \u0026 telemetry (`1.0.30`)**: bổ sung `VietTest.Load` (đã xác nhận 40/80/120/200 máy giả lập = 440/440 bài, chống nộp trùng) và nhật ký `BrowserHealthLog`.\n- **Chấm AI tiếp tục \u0026 nộp bài offline (`1.0.29`)**: `GradingCheckpoint` theo phạm vi môn/ca, biên nhận nộp bài \u0026 `pending-submissions.js`, siết quyền hiển thị điểm khi không có ca mở.",
+    "isMandatory":  false
 }
