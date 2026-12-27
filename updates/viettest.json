@@ -1,11 +1,11 @@
 {
-  "appId": "VietTest",
-  "appName": "VietTest",
-  "version": "1.0.55",
-  "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.55/VietTest_v1.0.55.zip",
-  "sha256": "9CA6BC7479AD18566C8A8B39DA2714BBDCE7B2D5BC0DC3888BD91E5D82B78179",
-  "changelog": "### VietTest 1.0.55 – Bảng dữ liệu và hồ sơ cuối kỳ\n- VietAppsDataTable tự giãn theo nội dung, điều chỉnh cột Môn và Ca ở Tiếp nhận phúc khảo, tăng khoảng cách trên trang Công bố.\n- Hồ sơ → Vắng thi → Xếp ca để thêm học sinh vào ca chưa mở cùng môn và khối, giữ danh sách ca gốc.\n- Báo cáo Excel tổng hợp kết quả, theo dõi thi bù và lịch sử công bố. Nhật ký xếp thi bù bắt đầu từ bản này.\n- Đóng kỳ sau khi chốt, công bố và xử lý phúc khảo. Sao lưu và kiểm tra trước khi đóng hoặc mở lại có lý do. Mở lại kỳ không tự mở khóa điểm.\n- Cập nhật các máy cùng quản lý dữ liệu trước khi dùng chức năng đóng kỳ.",
-  "isMandatory": false
+    "appId":  "VietTest",
+    "appName":  "VietTest",
+    "version":  "1.0.56",
+    "minRequiredVersion":  "1.0.0",
+    "releaseDate":  "2026-12-27",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.56/VietTest_v1.0.56.zip",
+    "sha256":  "D10B27F10879744D2E918BE71F969A011DAF6FFD75BFC7B42023C804D218521F",
+    "changelog":  "### VietTest 1.0.56 – Ẩn hoàn toàn dấu vết AI trong hồ sơ chính thức \u0026 chốt mốc Git 1.0.50–1.0.56\n- **Ẩn dấu vết AI khỏi phiếu bài làm chi tiết (`04_BaiLam_ChiTiet/*.html`)** khi `includeAiHints = false`: không hiển thị `AI đề xuất`, ẩn khối `Nhận dạng chữ viết tay (AI OCR)`, và không lấy `GeminiFeedback` làm fallback cho mục **Nhận xét của Giám khảo**.\n- **Ẩn dấu vết AI khỏi `01b_Phieu_Duyet_TuLuan_GV.xlsx`** khi `includeAiHints = false`: đổi tiêu đề cột 9 thành `Bài làm HS` và ẩn dòng `OcrText`.\n- **Chốt toàn bộ mã nguồn `v1.0.50`–`v1.0.56` lên Git** (gồm bảng dữ liệu tự giãn, quy trình 6 bước, duyệt gợi ý AI, quản lý công bố/thu hồi, hồ sơ phúc khảo, xếp thi bù và đóng/mở lại kỳ).\n- **Kiểm thử:** bổ sung test `OfficialTranscriptAndEssayExcel_HideAllAiTracesWhenHintsDisabled` trong `Moet8709ComplianceTests`.",
+    "isMandatory":  false
 }
