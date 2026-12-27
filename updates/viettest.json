@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.57",
+    "version":  "1.0.58",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.57/VietTest_v1.0.57.zip",
-    "sha256":  "E5447F82B8BE0DA8DB0F49AB3B3653896C6BF97BBFB4A7CB40A7A1BBABC2C4FB",
-    "changelog":  "### VietTest 1.0.57 – Tối ưu sao lưu, lưu trữ nhật ký điểm \u0026 dọn kiến trúc\n- **Xoay vòng sao lưu tự động triệt để (`VietApps-Shared`):** xóa kèm tệp phụ `-wal`/`-shm` và dọn tệp phụ mồ côi khi xoay vòng `autobackup`; giảm giới hạn giữ mặc định từ `30 → 12` bản (`VietTest`) và `15 → 10` bản (`Shared`) để tránh phình dung lượng ổ `D:\\VietApps\\Backups`.\n- **Giao diện lưu trữ nhật ký điểm (`ScoreChanges`):** gắn card trong **Cài đặt → Cơ sở dữ liệu** để đếm số dòng hiện có và lưu trữ theo năm học sang tệp `.db` riêng (tự sao lưu \u0026 kiểm tra `PRAGMA quick_check` trước khi dọn).\n- **Dọn kiến trúc UI:**\n  - Tách inline modal **Phân công kỳ thi** từ `MainApp.razor` sang [StaffAssignmentsModal.razor](file:///D:/GitHub/VietTest/src/VietTest.App/Modals/StaffAssignmentsModal.razor).\n  - Gom 3 khối CBCT trùng lặp trong `ShiftSignaturesModal.razor` bằng vòng lặp gọn.\n- **Chất lượng mã:** dọn 3 cảnh báo analyzer cuối cùng trong `VietTest.Core.Tests` (`ClozeBlankNumberingTests`, `EssayPolicy107Tests`, `TeacherExchangeTests`).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.58/VietTest_v1.0.58.zip",
+    "sha256":  "777700361A5C5DA71BA79BBA8618820CBC8219F67D1C6B4AF6DDCDD045F359A0",
+    "changelog":  "### VietTest 1.0.58 – Tối ưu bất đồng bộ server LAN \u0026 tách gọn mã nguồn MainApp\n- **Giảm chặn luồng (sync-over-async) trên luồng nóng LAN / phân phối đề:**\n  - Bổ sung `CreateStudentExamAsync` trong `ExamDistributorService` (dùng trực tiếp `await` khi rút đề ma trận/ngẫu nhiên từ Ngân hàng SQLite) và chuyển `ExamSessionManager` sang gọi bất đồng bộ.\n  - Bổ sung `GetStudentExamAsync` trong `ExamSessionManager` và chuyển các endpoint `save-answer`, nộp/đọc bài trong `ExamApiController` sang `await` (giữ wrapper đồng bộ tương thích test cũ).\n- **Tách gọn 5 tệp code-behind lớn thành 13 partial file theo đúng nghiệp vụ (không đổi hành vi):**\n  - `MainApp.AiGrading.cs` → `AiGrading`, `Reports`, `System`.\n  - `MainApp.razor.cs` → `razor`, `Auth`, `Imports`.\n  - `MainApp.Hierarchy.cs` → `Hierarchy`, `ExamFiles`, `SharedBank`.\n  - `MainApp.Catalog.cs` → `Catalog`, `ShiftSetup`.\n  - `MainApp.Shifts.cs` → `Shifts`, `ShiftExports`.",
     "isMandatory":  false
 }
