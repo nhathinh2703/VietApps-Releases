@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.62",
+    "version":  "1.0.63",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.62/VietTest_v1.0.62.zip",
-    "sha256":  "76880C339ACBC1B25176156C3D0B142645C248A3F5000AA1AB44CC7FF41F13F8",
-    "changelog":  "### VietTest 1.0.62 – Cho phép sửa giờ kết thúc ca \u0026 tự đồng bộ thời lượng khi sửa môn\n- **Sửa ca thi (`EditShiftModal`):** bổ sung hai ô **Thời lượng (phút)** và **Giờ kết thúc (dự kiến)** tự động đồng bộ hai chiều với **Giờ bắt đầu**. Tự khóa chỉnh thời lượng trên ca đã mở/đã có bài thi kèm hướng dẫn dùng nút **Cộng giờ** ở màn hình **Coi thi**.\n- **Tự đồng bộ khi sửa môn thi (`SaveEditedSubject`):** khi cập nhật môn thi, hệ thống tự đồng bộ `DurationMinutes` (và giờ kết thúc dự kiến) sang toàn bộ **ca chưa thi** đang lệch thời lượng, giữ nguyên an toàn các ca đã mở hoặc đã có bài thi và báo rõ số ca đã cập nhật/giữ nguyên.\n- **Chuẩn hóa giao diện modal Sửa ca thi:** dùng `.va-modal-section` và `.va-input-native` từ `VietApps-Shared`.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.63/VietTest_v1.0.63.zip",
+    "sha256":  "B16DDD544548A421C1A9A96BA6B08199F0DB181CF68867C5EFE640F58E062B82",
+    "changelog":  "### VietTest 1.0.63 – Phân công Giám khảo theo từng ca thi\n- **Bổ sung tab `Giám khảo theo ca` trong modal `Phân công kỳ thi`:**\n  - Giữ nguyên tab **Giám khảo mặc định (môn)** để gán nhanh cho cả khối khi chấm chung.\n  - Thêm tab **Giám khảo theo ca** để gán riêng GK1–GK2–GK3 cho từng ca/lớp khác GV dạy, kèm nhãn **Riêng** đánh dấu ca đã khác mặc định, nút **Chép → N**, và **Xuất/Nhập Excel** (`PhanCongGiamKhaoTheoCa.xlsx`).\n- **Bảo vệ phân công riêng:** khi cập nhật **Giám khảo mặc định (môn)**, hệ thống tự bỏ qua các ca đã mở/đã kết thúc và các ca đã gán giám khảo riêng.",
     "isMandatory":  false
 }
