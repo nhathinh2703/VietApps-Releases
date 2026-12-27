@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.58",
+    "version":  "1.0.59",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.58/VietTest_v1.0.58.zip",
-    "sha256":  "777700361A5C5DA71BA79BBA8618820CBC8219F67D1C6B4AF6DDCDD045F359A0",
-    "changelog":  "### VietTest 1.0.58 – Tối ưu bất đồng bộ server LAN \u0026 tách gọn mã nguồn MainApp\n- **Giảm chặn luồng (sync-over-async) trên luồng nóng LAN / phân phối đề:**\n  - Bổ sung `CreateStudentExamAsync` trong `ExamDistributorService` (dùng trực tiếp `await` khi rút đề ma trận/ngẫu nhiên từ Ngân hàng SQLite) và chuyển `ExamSessionManager` sang gọi bất đồng bộ.\n  - Bổ sung `GetStudentExamAsync` trong `ExamSessionManager` và chuyển các endpoint `save-answer`, nộp/đọc bài trong `ExamApiController` sang `await` (giữ wrapper đồng bộ tương thích test cũ).\n- **Tách gọn 5 tệp code-behind lớn thành 13 partial file theo đúng nghiệp vụ (không đổi hành vi):**\n  - `MainApp.AiGrading.cs` → `AiGrading`, `Reports`, `System`.\n  - `MainApp.razor.cs` → `razor`, `Auth`, `Imports`.\n  - `MainApp.Hierarchy.cs` → `Hierarchy`, `ExamFiles`, `SharedBank`.\n  - `MainApp.Catalog.cs` → `Catalog`, `ShiftSetup`.\n  - `MainApp.Shifts.cs` → `Shifts`, `ShiftExports`.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.59/VietTest_v1.0.59.zip",
+    "sha256":  "731A2B05115FE2D6289C2FC56D9AF567B3084AA47AA1574616291957AE668F27",
+    "changelog":  "### VietTest 1.0.59 – Chuẩn hóa bảng dữ liệu dùng chung theo phong cách Bootstrap\n- **Sửa tận gốc CSS bảng trong `VietApps-Shared` (`vietapps-layout.css`):**\n  - Bỏ quy tắc ép cứng `height: 44px` và bỏ ép `width: 1%` mù quáng trên mọi cột cuối (`:last-child`) vốn làm bóp méo cột chữ như `Ghi nhận`, `Lý do`, `Chi tiết`.\n  - Chuẩn hóa hệ thống bảng `.va-table.va-data-grid` theo phong cách **Bootstrap 5**: tiêu đề `thead th` không gãy giữa chữ (`white-space: nowrap`, đậm `600`), ô dữ liệu `tbody td` tự giãn chiều cao, xuống dòng theo ranh giới từ (`overflow-wrap: break-word`).\n  - Bổ sung bộ lớp độ rộng cột chuẩn: `.va-col-check`, `.va-col-index`, `.va-col-compact`, `.va-col-code`, `.va-col-num`, `.va-col-date`, `.va-col-status`, `.va-col-name`, `.va-col-text`, `.va-col-actions` (và `.va-th-wrap`).\n- **Mở rộng `VietAppsDataTable.razor`:** thêm các thuộc tính tùy chọn theo kiểu Bootstrap (`Compact`, `Relaxed`, `Striped`, `Bordered`, `Hover`, `FixedLayout`).\n- **Áp dụng ngay trên `VietTest`:** tinh chỉnh độ rộng cột tại trang **Công bố**, **Phúc khảo** và modal **Tiếp nhận phúc khảo**.",
     "isMandatory":  false
 }
