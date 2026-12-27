@@ -1,11 +1,11 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.54/VietTest_v1.0.54.zip",
-  "sha256": "01F889A7E79891AE788096986552D00B75C76DECA0EDF7F9166A89570D893CBA",
-  "changelog": "### VietTest 1.0.54 – Tiếp nhận phúc khảo và bộ chọn dùng chung\n- Tiếp nhận theo SBD hoặc họ tên có dấu / không dấu, chọn đúng thí sinh rồi chọn môn và ca. Không tải toàn bộ bài thi khi vào trang.\n- Bảng hồ sơ tự giãn theo nội dung và tách các nhóm thông tin.\n- Bộ chọn VietAppsSelect nổi trên modal, tự mở lên hoặc xuống và giữ thao tác cuộn trong danh sách. Hỗ trợ tìm giám khảo không dấu.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.55/VietTest_v1.0.55.zip",
+  "sha256": "9CA6BC7479AD18566C8A8B39DA2714BBDCE7B2D5BC0DC3888BD91E5D82B78179",
+  "changelog": "### VietTest 1.0.55 – Bảng dữ liệu và hồ sơ cuối kỳ\n- VietAppsDataTable tự giãn theo nội dung, điều chỉnh cột Môn và Ca ở Tiếp nhận phúc khảo, tăng khoảng cách trên trang Công bố.\n- Hồ sơ → Vắng thi → Xếp ca để thêm học sinh vào ca chưa mở cùng môn và khối, giữ danh sách ca gốc.\n- Báo cáo Excel tổng hợp kết quả, theo dõi thi bù và lịch sử công bố. Nhật ký xếp thi bù bắt đầu từ bản này.\n- Đóng kỳ sau khi chốt, công bố và xử lý phúc khảo. Sao lưu và kiểm tra trước khi đóng hoặc mở lại có lý do. Mở lại kỳ không tự mở khóa điểm.\n- Cập nhật các máy cùng quản lý dữ liệu trước khi dùng chức năng đóng kỳ.",
   "isMandatory": false
 }
