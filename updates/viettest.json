@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.63",
+    "version":  "1.0.64",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.63/VietTest_v1.0.63.zip",
-    "sha256":  "B16DDD544548A421C1A9A96BA6B08199F0DB181CF68867C5EFE640F58E062B82",
-    "changelog":  "### VietTest 1.0.63 – Phân công Giám khảo theo từng ca thi\n- **Bổ sung tab `Giám khảo theo ca` trong modal `Phân công kỳ thi`:**\n  - Giữ nguyên tab **Giám khảo mặc định (môn)** để gán nhanh cho cả khối khi chấm chung.\n  - Thêm tab **Giám khảo theo ca** để gán riêng GK1–GK2–GK3 cho từng ca/lớp khác GV dạy, kèm nhãn **Riêng** đánh dấu ca đã khác mặc định, nút **Chép → N**, và **Xuất/Nhập Excel** (`PhanCongGiamKhaoTheoCa.xlsx`).\n- **Bảo vệ phân công riêng:** khi cập nhật **Giám khảo mặc định (môn)**, hệ thống tự bỏ qua các ca đã mở/đã kết thúc và các ca đã gán giám khảo riêng.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.64/VietTest_v1.0.64.zip",
+    "sha256":  "91C999E13E350420BBC75E762F798B702D997675A0DA43836F0266E9B002AEE3",
+    "changelog":  "### VietTest 1.0.64 – Sắp xếp lại bảng ca thi \u0026 bổ sung kiểm định sẵn sàng trước giờ thi\n- **Bảng danh sách ca (`ExamPeriodManagementView`):** chuyển cột **Thời gian thi** lên ngay trước cột **Hành động** (theo đúng luồng: *Ca → Giờ thi → Mở ca / Vào coi thi*).\n- **Sửa lỗi hiển thị nhãn `GK x/y` trên dòng ca:** đọc trực tiếp giám khảo theo từng ca (`Examiner1/2/3Name`), tự phân biệt màu cam nhẹ và tooltip `(Riêng cho ca này)` nếu khác mặc định của môn.\n- **Tăng cường Kiểm định sẵn sàng trước giờ thi (`ExamPreflightService`):** cảnh báo sớm khi **thời lượng ca khác thời lượng môn** (bắt ngay tình huống như ca 45 phút / môn 90 phút).",
     "isMandatory":  false
 }
