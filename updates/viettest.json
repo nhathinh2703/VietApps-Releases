@@ -1,11 +1,12 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.64",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.64/VietTest_v1.0.64.zip",
-    "sha256":  "91C999E13E350420BBC75E762F798B702D997675A0DA43836F0266E9B002AEE3",
-    "changelog":  "### VietTest 1.0.64 – Sắp xếp lại bảng ca thi \u0026 bổ sung kiểm định sẵn sàng trước giờ thi\n- **Bảng danh sách ca (`ExamPeriodManagementView`):** chuyển cột **Thời gian thi** lên ngay trước cột **Hành động** (theo đúng luồng: *Ca → Giờ thi → Mở ca / Vào coi thi*).\n- **Sửa lỗi hiển thị nhãn `GK x/y` trên dòng ca:** đọc trực tiếp giám khảo theo từng ca (`Examiner1/2/3Name`), tự phân biệt màu cam nhẹ và tooltip `(Riêng cho ca này)` nếu khác mặc định của môn.\n- **Tăng cường Kiểm định sẵn sàng trước giờ thi (`ExamPreflightService`):** cảnh báo sớm khi **thời lượng ca khác thời lượng môn** (bắt ngay tình huống như ca 45 phút / môn 90 phút).",
-    "isMandatory":  false
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.65",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-27",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.65/VietTest_v1.0.65.zip",
+  "sha256": "9D2459DAE32D19887360F138BDD1F99D3A969E193AD74AEE738F927FFA3825E7",
+  "changelog": "### VietTest 1.0.65 – Đối chiếu dữ liệu phòng thi\r\n- Màn hình thí sinh phóng đồng bộ câu hỏi, đáp án, bảng và công thức. Câu đúng/sai thiếu ý hiển thị màu cam. Khi nộp có thể trở lại từng câu còn thiếu. Tự luận giấy được nhắc riêng.\r\n- Chấm thi cho phép xuất theo giám khảo từng ca, gửi riêng hoặc gửi chung. Nhập nhiều tệp cùng môn, kiểm tra điểm trùng trước khi lưu.\r\n- Chọn giám thị, giám khảo và bài trùng theo từng trường hợp. Giữ các bài riêng của hai phòng.\r\n- Kiểm định bản ghép thử trước khi xuất GopThu.db. Xem lựa chọn và kết quả trong DoiChieu.xlsx. Thư mục TruocGhep lưu bản VietTest của máy chính.\r\n- Tái sử dụng ảnh đã kiểm tra trong từng giao dịch lưu bài và sửa trạng thái kết nối khi nhận số câu không hợp lệ.",
+  "isMandatory": false,
+  "fileSizeBytes": 18881012
 }
