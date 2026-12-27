@@ -1,11 +1,11 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.56",
+    "version":  "1.0.57",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-27",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.56/VietTest_v1.0.56.zip",
-    "sha256":  "D10B27F10879744D2E918BE71F969A011DAF6FFD75BFC7B42023C804D218521F",
-    "changelog":  "### VietTest 1.0.56 – Ẩn hoàn toàn dấu vết AI trong hồ sơ chính thức \u0026 chốt mốc Git 1.0.50–1.0.56\n- **Ẩn dấu vết AI khỏi phiếu bài làm chi tiết (`04_BaiLam_ChiTiet/*.html`)** khi `includeAiHints = false`: không hiển thị `AI đề xuất`, ẩn khối `Nhận dạng chữ viết tay (AI OCR)`, và không lấy `GeminiFeedback` làm fallback cho mục **Nhận xét của Giám khảo**.\n- **Ẩn dấu vết AI khỏi `01b_Phieu_Duyet_TuLuan_GV.xlsx`** khi `includeAiHints = false`: đổi tiêu đề cột 9 thành `Bài làm HS` và ẩn dòng `OcrText`.\n- **Chốt toàn bộ mã nguồn `v1.0.50`–`v1.0.56` lên Git** (gồm bảng dữ liệu tự giãn, quy trình 6 bước, duyệt gợi ý AI, quản lý công bố/thu hồi, hồ sơ phúc khảo, xếp thi bù và đóng/mở lại kỳ).\n- **Kiểm thử:** bổ sung test `OfficialTranscriptAndEssayExcel_HideAllAiTracesWhenHintsDisabled` trong `Moet8709ComplianceTests`.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.57/VietTest_v1.0.57.zip",
+    "sha256":  "E5447F82B8BE0DA8DB0F49AB3B3653896C6BF97BBFB4A7CB40A7A1BBABC2C4FB",
+    "changelog":  "### VietTest 1.0.57 – Tối ưu sao lưu, lưu trữ nhật ký điểm \u0026 dọn kiến trúc\n- **Xoay vòng sao lưu tự động triệt để (`VietApps-Shared`):** xóa kèm tệp phụ `-wal`/`-shm` và dọn tệp phụ mồ côi khi xoay vòng `autobackup`; giảm giới hạn giữ mặc định từ `30 → 12` bản (`VietTest`) và `15 → 10` bản (`Shared`) để tránh phình dung lượng ổ `D:\\VietApps\\Backups`.\n- **Giao diện lưu trữ nhật ký điểm (`ScoreChanges`):** gắn card trong **Cài đặt → Cơ sở dữ liệu** để đếm số dòng hiện có và lưu trữ theo năm học sang tệp `.db` riêng (tự sao lưu \u0026 kiểm tra `PRAGMA quick_check` trước khi dọn).\n- **Dọn kiến trúc UI:**\n  - Tách inline modal **Phân công kỳ thi** từ `MainApp.razor` sang [StaffAssignmentsModal.razor](file:///D:/GitHub/VietTest/src/VietTest.App/Modals/StaffAssignmentsModal.razor).\n  - Gom 3 khối CBCT trùng lặp trong `ShiftSignaturesModal.razor` bằng vòng lặp gọn.\n- **Chất lượng mã:** dọn 3 cảnh báo analyzer cuối cùng trong `VietTest.Core.Tests` (`ClozeBlankNumberingTests`, `EssayPolicy107Tests`, `TeacherExchangeTests`).",
     "isMandatory":  false
 }
