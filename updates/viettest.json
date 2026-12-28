@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.66",
+  "version": "1.0.67",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-28",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.66/VietTest_v1.0.66.zip",
-  "sha256": "320F40C4A86FCEBA63959211451D51A136791B506BDB81F31B39918CD94CBD21",
-  "changelog": "### VietTest 1.0.66 – Giảm tải khi tìm lại ca thi\r\n- Khi nhiều máy tìm cùng một ca ngoài bộ nhớ, máy chủ đọc chung một lần và chỉ tải bài của ca cần tìm.\r\n- Giới hạn lượt đọc toàn bộ kỳ thi đồng thời. Màn hình giám sát nhắc khi RAM hệ thống hoặc CPU VietTest ở mức cao.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.67/VietTest_v1.0.67.zip",
+  "sha256": "94A2F947C74465E7A98D6E1B3E9F667CECEBEFDE6A50C30DC82E12F19D51982C",
+  "changelog": "### VietTest 1.0.67 – Giám sát phòng thi và bảo vệ bài làm\r\n- Cảnh báo khi nhiều máy phát hiện Internet cùng lúc. Giám thị có thể xác nhận gỡ khóa Internet cả ca. Đồng bộ lại trạng thái thiết bị.\r\n- Tách bản nháp theo lượt làm bài, kiểm tra mã lượt khi lưu và nộp. Xem lịch sử ca đã đóng, thu gọn cột tiến độ.\r\n- Ghép phòng thi nhận diện đề chung dùng Word cấp môn và kiểm tra riêng đề tùy chỉnh.",
   "isMandatory": false,
-  "fileSizeBytes": 18883834
+  "fileSizeBytes": 18894544
 }
