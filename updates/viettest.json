@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.67",
+  "version": "1.0.68",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-28",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.67/VietTest_v1.0.67.zip",
-  "sha256": "94A2F947C74465E7A98D6E1B3E9F667CECEBEFDE6A50C30DC82E12F19D51982C",
-  "changelog": "### VietTest 1.0.67 – Giám sát phòng thi và bảo vệ bài làm\r\n- Cảnh báo khi nhiều máy phát hiện Internet cùng lúc. Giám thị có thể xác nhận gỡ khóa Internet cả ca. Đồng bộ lại trạng thái thiết bị.\r\n- Tách bản nháp theo lượt làm bài, kiểm tra mã lượt khi lưu và nộp. Xem lịch sử ca đã đóng, thu gọn cột tiến độ.\r\n- Ghép phòng thi nhận diện đề chung dùng Word cấp môn và kiểm tra riêng đề tùy chỉnh.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.68/VietTest_v1.0.68.zip",
+  "sha256": "38AFF71E429CF483A839D22A06792BDFFA13D0AA951A5426ADC84874B8E86F6F",
+  "changelog": "### VietTest 1.0.68 – Đề gốc và hướng dẫn chấm\n- Xuất hướng dẫn chấm ở trang riêng sau đề gốc. Biểu điểm đúng/sai theo cấu hình chấm của môn hoặc đề riêng.\n- Tùy chọn in mức độ nhận thức khi xuất từng đề, toàn kỳ hoặc trọn bộ hồ sơ. Mặc định ẩn.\n- Điều chỉnh số thí sinh ở cột Nộp bài sau khi loại khỏi danh sách ca. Giữ lại bài đã làm.\n- Lưu tệp giáo viên gửi khi nhập điểm và tinh chỉnh giao diện.",
   "isMandatory": false,
-  "fileSizeBytes": 18894544
+  "fileSizeBytes": 18909215
 }
