@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.79",
+    "version":  "1.0.80",
     "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.79/VietTest_v1.0.79.zip",
-    "sha256":  "0FDCBCD1D3FFCEE3F6E63C5051A07E6B7CBD12A59859EBE9F7356BEFC5F3A4FA",
-    "changelog":  "### VietTest 1.0.79 – Tinh gọn menu header, bố cục Cài đặt 3 cột \u0026 đồng bộ nút Trang Hồ sơ\n- **Menu header \u0026 Cài đặt chung (`VietApps-Shared`, áp dụng chung 4 app):**\n  - Rút gọn **`Thông tin tài khoản VietApps ID`** → **`Thông tin tài khoản`**.\n  - Rút gọn **`Cập nhật ứng dụng (VietUpdate)`** → **`Cập nhật ứng dụng`**.\n  - Chuyển bố cục trang **Cài đặt** sang **3 cột gọn gàng** trên màn hình máy tính (tự về 2 cột khi thu nhỏ, 1 cột trên màn hẹp).\n- **Trang Hồ sơ và lưu trữ (`ExamArchiveView`):**\n  - Sửa lỗi ký tự tiêu đề `Hồ sơ \u0026amp; lưu trữ` → **`Hồ sơ và lưu trữ`**.\n  - Đưa thêm **`Xuất gói (.zip)`** và **`Nạp gói (.zip)`** ra cùng thanh thao tác với **`Ghép bài thi phòng máy`** và **`Lịch sử ghép`** để quản lý dữ liệu phòng máy tập trung.",
+    "releaseDate":  "2026-12-30",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.80/VietTest_v1.0.80.zip",
+    "sha256":  "C1358E557D4B2E3FBC8ADA9811724178A307E5C23E6A8F630526422454E43653",
+    "changelog":  "### VietTest 1.0.80 – Sửa lỗi mất nội dung phương án chỉ chứa dấu `*` (Tin học)\n- **Bộ đọc đề Word (`VietApps-Shared` – `OpenXmlExamParser`):**\n  - Khắc phục lỗi phương án có nội dung là ký hiệu **`*`** (ví dụ `A. *`, `B. #`, `C. $`, `D. @` trong đề Tin học) bị xóa trắng và bị nhận nhầm là dấu đánh dấu đáp án đúng.\n  - Vẫn hỗ trợ đầy đủ cách đánh dấu đáp án đúng bằng dấu `*` trước/trên nhãn (`*A. *`, `A*. *`) hoặc sau chữ (`A. Hà Nội*`).",
     "isMandatory":  false,
-    "fileSizeBytes":  18490310
+    "fileSizeBytes":  18490423
 }
