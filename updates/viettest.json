@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.70/VietTest_v1.0.70.zip",
-  "sha256": "C9CC0109E8AA57C0B586911F0DD332F1F00BDA16C8B67AFA158B2B1B2F3102E3",
-  "changelog": "### VietTest 1.0.70 – Nhập điểm Word và giao diện chấm thi\n- Khôi phục mã bảng bị mất trong phiếu Word toàn môn khi thông tin thí sinh, mã câu và bài làm khớp dữ liệu đã lưu.\n- Cảnh báo khi khôi phục, tạm bỏ qua bài có điểm ghi 0k hoặc o trong phiếu cần khôi phục.\n- Giảm thanh cuộn lồng nhau và làm nhạt thông tin phụ trong danh sách nhập, xuất điểm giáo viên.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.71/VietTest_v1.0.71.zip",
+  "sha256": "B3959416FFE46A2E367A3327F396EEEFCD9C438ECF258F555EAAC7F8879AB3E3",
+  "changelog": "### VietTest 1.0.71 – Nhận dạng đề tiếng Anh và kiểm tra phương án\n- Nhận diện các mục La Mã, Part, bảng ngữ liệu, câu hỏi trong bảng và bảng từ chung trong đề tiếng Anh.\n- Giữ nhóm câu và thứ tự phần nghe, hỗ trợ nhãn chữ cái tự động trong bài sắp xếp câu.\n- Cảnh báo khi gặp điểm Writing không nhất quán hoặc số câu bất thường.\n- Kiểm tra nhãn trùng, thiếu và nội dung trùng kể cả trong câu đúng/sai. Giảm cảnh báo với câu tiếng Anh hai hoặc ba lựa chọn.",
   "isMandatory": false,
-  "fileSizeBytes": 18920419
+  "fileSizeBytes": 18932460
 }
