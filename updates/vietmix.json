@@ -1,11 +1,11 @@
 {
   "appId": "VietMix",
   "appName": "VietMix",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-24",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.3/VietMix_v1.0.3.zip",
-  "sha256": "D58261085BBDBB565005D951351C25F1EB1338366063E5E7626DF3EE37AB0974",
-  "changelog": "### VietMix v1.0.3 - Kiểm tra kết quả trộn đề\n\n- Mỗi lần trộn lưu riêng, kiểm tra mã đề, cấu trúc Word và đáp án Excel.\n- Xem báo cáo sau trộn và cảnh báo mã trùng thứ tự.\n- Chọn đúng môn trong VietGrade rồi nhập VM_DapAn.xlsx. Không tự đồng bộ đáp án sang ứng dụng khác.",
+  "releaseDate": "2026-12-29",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietmix-v1.0.4/VietMix_v1.0.4.zip",
+  "sha256": "EC45B6CB1C6124EB87702A84BAF8BBE129DAB933FC880844E87D70805B08B8E3",
+  "changelog": "### VietMix v1.0.4 - Đồng bộ giao diện VietApps\n\n- Thống nhất nút thao tác, ô nhập liệu, danh sách chọn và bảng dữ liệu.\n- Đồng bộ màu sắc, khoảng cách và trạng thái chọn trong danh mục, ngân hàng câu hỏi và quy trình trộn đề.",
   "isMandatory": false
 }
