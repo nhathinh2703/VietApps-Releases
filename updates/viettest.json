@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.74",
+    "version":  "1.0.75",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.74/VietTest_v1.0.74.zip",
-    "sha256":  "995A75AD7FC5F944265E6C3B839CE5F4FD4A0F02A46F965E8E971D84F722B279",
-    "changelog":  "### VietTest 1.0.74 – Tối ưu RAM khi ghép phòng máy \u0026 phân loại cảnh báo đề thi\n- **Tối ưu tốc độ \u0026 bộ nhớ ghép CSDL phòng máy:**\n  - Mở cửa sổ **Ghép bài thi phòng máy** ngay sau khi chọn tệp; chỉ đọc danh sách kỳ thi trước, sau đó mới sao lưu \u0026 đối chiếu riêng kỳ được chọn.\n  - Bỏ sắp xếp tạm (`ORDER BY`) trên toàn bộ `DataJson` trong `ResultRevision`, chuyển sang băm từng bảng theo khóa chính `Id` và dùng SQLite `ATTACH DATABASE` để kiểm tra dữ liệu ngoài phạm vi ghép (không nạp toàn bộ bài THPT vào RAM).\n- **Loại bỏ cảnh báo giả tiêu đề phần thi (Công nghệ 9A1):**\n  - Bỏ qua phần đuôi điểm hiển thị tự sinh ` (X,X điểm)` trên `HeaderTitle` khi so sánh đề (cả bước `InspectPapers` lẫn `CheckScope`), vẫn kiểm tra chặt điểm thực tế, đáp án và nội dung câu hỏi.\n- **Phân loại cảnh báo trực quan trong modal ghép:**\n  - Tách rõ mức **Cảnh báo (cam)** cho khác nội dung/hình ảnh/tiêu đề và **Quan trọng (đỏ)** cho khác thang điểm, đáp án đúng hoặc số câu.\n  - Bổ sung hộp trạng thái tiến độ kèm spinner ngay trong thân modal khi đang sao lưu \u0026 đối chiếu.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.75/VietTest_v1.0.75.zip",
+    "sha256":  "59E58EB7CA5CC6B4DEFF765BE3E33A4EC577820878481C15ABA65ACF487FB042",
+    "changelog":  "### VietTest 1.0.75 – Cảnh báo nội dung bị bỏ qua khi nạp đề \u0026 tải tệp Word gốc\n- **Cảnh báo dòng bị bỏ qua / nghi vấn khi nạp đề Word (`VietApps-Shared` + `ExamViewerModal`):**\n  - Tự ghi nhận mọi dòng tiêu đề/hướng dẫn đã bỏ qua tự động và **cảnh báo nổi màu cam** (tự mở sẵn) đối với các đoạn nghi ngờ mất nội dung đề thi (ví dụ đoạn rơi trước câu 1 hoặc dòng **`Bài 5: ...`** không có câu hỏi/đáp án bị nhận nhầm thành câu tự luận).\n  - Thêm mục **Kiểm tra nội dung đã bỏ qua** ngay trong popup xem trước đề trước khi bấm **Lưu**.\n- **Nút `Tải Word gốc` trong `ExamViewerModal`:** cho phép lưu/mở đúng tệp `.docx` gốc nguyên bản đã lưu trong CSDL (phân biệt rõ với nút **`Xuất đề chuẩn`** dùng đề đã nhận dạng để sinh lại file Word chuẩn GDPT 2018).",
     "isMandatory":  false,
-    "fileSizeBytes":  18479119
+    "fileSizeBytes":  18483362
 }
