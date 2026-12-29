@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.68",
+  "version": "1.0.69",
   "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-28",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.68/VietTest_v1.0.68.zip",
-  "sha256": "38AFF71E429CF483A839D22A06792BDFFA13D0AA951A5426ADC84874B8E86F6F",
-  "changelog": "### VietTest 1.0.68 – Đề gốc và hướng dẫn chấm\n- Xuất hướng dẫn chấm ở trang riêng sau đề gốc. Biểu điểm đúng/sai theo cấu hình chấm của môn hoặc đề riêng.\n- Tùy chọn in mức độ nhận thức khi xuất từng đề, toàn kỳ hoặc trọn bộ hồ sơ. Mặc định ẩn.\n- Điều chỉnh số thí sinh ở cột Nộp bài sau khi loại khỏi danh sách ca. Giữ lại bài đã làm.\n- Lưu tệp giáo viên gửi khi nhập điểm và tinh chỉnh giao diện.",
+  "releaseDate": "2026-12-29",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.69/VietTest_v1.0.69.zip",
+  "sha256": "0554E8A52C4EB5B84C33A29781DFF7DD8C882C5DF25C02FF537C9424D3CEE4D4",
+  "changelog": "### VietTest 1.0.69 – Nhập điểm giáo viên theo môn và khối\n- Nhập Word hoặc Excel ngay trên từng dòng môn, ca và nhóm giám khảo.\n- Lọc theo khối khi xuất và nhập. Theo dõi số bài đã có điểm, còn thiếu và lọc các dòng chưa đủ điểm.\n- Xem thông tin phách trong tệp trước khi ghi. Cảnh báo khi chọn nhầm môn hoặc nhóm giám khảo.\n- Nhập tiếp môn khác sau khi lưu, giữ nguyên khối đã chọn.",
   "isMandatory": false,
-  "fileSizeBytes": 18909215
+  "fileSizeBytes": 18915524
 }
