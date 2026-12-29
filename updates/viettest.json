@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.77",
+    "version":  "1.0.78",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.77/VietTest_v1.0.77.zip",
-    "sha256":  "AB868BF4D6E40E19BDF8F02F94E227740B4AD61A91374B1867F8987128398D98",
-    "changelog":  "### VietTest 1.0.77 – Hiển thị đầy đủ cảnh báo từ mọi phòng máy trong `Lịch sử ca thi`\n- **`Lịch sử ca thi` đọc trực tiếp từ `ProctorAuditLogs` trong `viettest.db`** (kết hợp nhật ký cục bộ nếu còn ca chưa đóng, khử trùng lặp): sau khi ghép dữ liệu từ phòng máy khác (như PM2), bạn xem được ngay mọi cảnh báo phím tắt (kèm người xác nhận), chuột phải/Kiosk, dán/nhập liệu, mất LAN và địa chỉ IP của từng thí sinh.\n- **Nút `Xuất nhật ký` xuất đủ dữ liệu hợp nhất từ CSDL \u0026 máy này** ra tệp CSV (UTF-8 BOM mở chuẩn tiếng Việt trong Excel).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.78/VietTest_v1.0.78.zip",
+    "sha256":  "EC38C104576B396F9FE93E4F86D281E5DA05027BBBB1948FA674F2CD1718ED56",
+    "changelog":  "### VietTest 1.0.78 – Điều chỉnh tiêu đề xuất đề chuẩn \u0026 bảng đáp án\n- **Tách `NĂM HỌC: ...` xuống hàng riêng** trên cả tiêu đề **Đề gốc chuẩn hóa** lẫn tiêu đề **Bảng đáp án \u0026 Hướng dẫn chấm** bên dưới (thay vì ghép cùng dòng `- NĂM ...`).\n- **Bỏ in nghiêng dòng `(ĐỀ GỐC KÈM ĐÁP ÁN)`** (chỉ giữ in đậm).",
     "isMandatory":  false,
-    "fileSizeBytes":  18489425
+    "fileSizeBytes":  18489377
 }
