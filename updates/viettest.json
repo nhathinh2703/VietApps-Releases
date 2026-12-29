@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.76",
+    "version":  "1.0.77",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.76/VietTest_v1.0.76.zip",
-    "sha256":  "87B72C0A96ADDAE1CE282E26BE773B9612F4DE3DF0402BB1A01E5BF4D87DBD16",
-    "changelog":  "### VietTest 1.0.76 – Dọn gọn thư mục ghép phòng máy, sửa lỗi mở `GopThu.db` \u0026 đơn giản hóa `DoiChieu.xlsx`\n- **Sửa lỗi mở trực tiếp `GopThu.db` không hiện kỳ thi:** chuyển toàn bộ tệp làm việc trung gian (`MayChinh.db`, `PhongNguon.db`, `KiemDinh-*.tmp`, `_autobackup_pre_merge_*` và `vietapps_shared.db` rỗng) vào thư mục con `_work` và tự xóa sạch sau khi kiểm định đạt `0` lỗi — thư mục ghép chỉ còn **4 mục**: `GopThu.db`, `DoiChieu.xlsx`, `LichSu.txt` và `TruocGhep\\viettest.db`.\n- **Đơn giản hóa `DoiChieu.xlsx` còn 3 sheet tiếng Việt dễ đọc:** **`Tổng hợp`** (tóm tắt \u0026 bảng theo môn/ca, không còn tên enum tiếng Anh hay GUID `ID ca`), **`Bài mới đã ghép`** (chỉ liệt kê bài mới thêm vào) và **`Cảnh báo \u0026 Kiểm định`**.\n- **Thêm nút `Áp dụng làm CSDL chính thức`** ngay ở bước cuối sau khi kiểm định `0` lỗi (có xác nhận, kiểm tra CSDL gốc chưa thay đổi, giữ nguyên `TruocGhep\\viettest.db` để quay về khi cần, và tự nạp lại dữ liệu trên giao diện).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.77/VietTest_v1.0.77.zip",
+    "sha256":  "AB868BF4D6E40E19BDF8F02F94E227740B4AD61A91374B1867F8987128398D98",
+    "changelog":  "### VietTest 1.0.77 – Hiển thị đầy đủ cảnh báo từ mọi phòng máy trong `Lịch sử ca thi`\n- **`Lịch sử ca thi` đọc trực tiếp từ `ProctorAuditLogs` trong `viettest.db`** (kết hợp nhật ký cục bộ nếu còn ca chưa đóng, khử trùng lặp): sau khi ghép dữ liệu từ phòng máy khác (như PM2), bạn xem được ngay mọi cảnh báo phím tắt (kèm người xác nhận), chuột phải/Kiosk, dán/nhập liệu, mất LAN và địa chỉ IP của từng thí sinh.\n- **Nút `Xuất nhật ký` xuất đủ dữ liệu hợp nhất từ CSDL \u0026 máy này** ra tệp CSV (UTF-8 BOM mở chuẩn tiếng Việt trong Excel).",
     "isMandatory":  false,
-    "fileSizeBytes":  18487200
+    "fileSizeBytes":  18489425
 }
