@@ -1,12 +1,12 @@
 {
-  "appId": "VietTest",
-  "appName": "VietTest",
-  "version": "1.0.81",
-  "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-30",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.81/VietTest_v1.0.81.zip",
-  "sha256": "8BAFC2705A924AF33CCD606EE28026ABB5297CAEF2BC23303EF49E6876D7640B",
-  "changelog": "### VietTest 1.0.81 – Miễn điểm ngoài theo ca và đính chính đúng/sai\n- Vào Kỳ thi → Sửa ca để miễn điểm ngoài cho ca chưa thi. Excel điểm ngoài, kiểm tra kết quả và công bố áp dụng theo ca.\n- Xem đề hiển thị nhóm cố định thứ tự hoặc có thể đảo trong nhóm.\n- Chấm thi toàn môn có đề lặp hai ý c giống nhau cho phép chọn Word đã sửa để tạo bản nháp đính chính, giữ bài gốc và xuất bảng đối chiếu. Không tự thay CSDL chính.\n- Thử lại có giới hạn khi SQLite tạm khóa lúc sao lưu.",
-  "isMandatory": false,
-  "fileSizeBytes": 18989615
+    "appId":  "VietTest",
+    "appName":  "VietTest",
+    "version":  "1.0.82",
+    "minRequiredVersion":  "1.0.0",
+    "releaseDate":  "2026-12-30",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.82/VietTest_v1.0.82.zip",
+    "sha256":  "0E2EF2C4F34B88F87C583FD0F18173E39C98820025CC387D7FAC9371007E5B1C",
+    "changelog":  "### VietTest 1.0.82 – Xuất chi tiết kỳ thi, chuẩn hóa mẫu Excel \u0026 lưu trữ hồ sơ\n- **Mở rộng `Xuất Excel` trên header \u0026 lưu kèm trong `Xuất hồ sơ kỳ thi`:**\n  - Bổ sung 3 sheet tham khảo: **`MonThi`**, **`CaThi`** (kèm giám thị, giám khảo, trạng thái, miễn điểm ngoài) và **`ThiSinhTheoCa`** (SBD, họ tên, ngày sinh, trạng thái thi). Khi nhập Excel đa sheet sẽ tự động bỏ qua an toàn.\n  - Khi **Xuất hồ sơ kỳ thi**, tự lưu kèm tệp **`00_DanhMuc_CaThi_ThiSinh.xlsx`** ngay trong thư mục gốc kỳ thi để lưu trữ đầy đủ.\n- **Chuẩn hóa tệp mẫu `VietApps_MauNhap.xlsx` (đồng bộ giữa `templates\\` và nút `Tải file mẫu`):**\n  - Tô nền **đỏ (`#DC2626`)** kèm ghi chú *\"Cột bắt buộc nhập.\"* cho các cột bắt buộc trên cả 5 sheet (`NamHoc`, `MonHoc`, `KhoiLop`, `HocSinh`, `CanBo`).\n  - Dùng danh mục thật (`4` năm học từ `2026-2027`, `19` môn GDPT 2018, `7` khối lớp 6–12) và chỉ giữ **`5` học sinh mẫu giả + `5` cán bộ mẫu giả** để an toàn khi chia sẻ bộ cài.\n- **Bao gồm toàn bộ cải tiến từ `1.0.81`:** miễn điểm ngoài theo ca, hiển thị nhóm cố định/đảo trong nhóm, bản nháp đính chính đúng/sai khi lặp ý `c`, và thử lại có giới hạn khi SQLite tạm khóa lúc sao lưu.",
+    "isMandatory":  false,
+    "fileSizeBytes":  18489650
 }
