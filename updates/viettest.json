@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.71",
+  "version": "1.0.72",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.71/VietTest_v1.0.71.zip",
-  "sha256": "B3959416FFE46A2E367A3327F396EEEFCD9C438ECF258F555EAAC7F8879AB3E3",
-  "changelog": "### VietTest 1.0.71 – Nhận dạng đề tiếng Anh và kiểm tra phương án\n- Nhận diện các mục La Mã, Part, bảng ngữ liệu, câu hỏi trong bảng và bảng từ chung trong đề tiếng Anh.\n- Giữ nhóm câu và thứ tự phần nghe, hỗ trợ nhãn chữ cái tự động trong bài sắp xếp câu.\n- Cảnh báo khi gặp điểm Writing không nhất quán hoặc số câu bất thường.\n- Kiểm tra nhãn trùng, thiếu và nội dung trùng kể cả trong câu đúng/sai. Giảm cảnh báo với câu tiếng Anh hai hoặc ba lựa chọn.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.72/VietTest_v1.0.72.zip",
+  "sha256": "658D60B79DF0515D28F57BD31698D94EBAC21B1B75648938357B01F7B0FA3A5D",
+  "changelog": "### VietTest 1.0.72 – Đảo ý đúng/sai theo ca\n- Bật Đảo đề rồi chọn Đảo ý Đ/S trước khi mở ca. Mặc định tắt.\n- Trộn thứ tự các ý a–d khi phát đề, giữ nguyên ý ghim và phương án True/False tiếng Anh.\n- Khóa tùy chọn khi ca đã mở hoặc có bài làm.",
   "isMandatory": false,
-  "fileSizeBytes": 18932460
+  "fileSizeBytes": 18934343
 }
