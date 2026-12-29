@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.75",
+    "version":  "1.0.76",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.75/VietTest_v1.0.75.zip",
-    "sha256":  "59E58EB7CA5CC6B4DEFF765BE3E33A4EC577820878481C15ABA65ACF487FB042",
-    "changelog":  "### VietTest 1.0.75 – Cảnh báo nội dung bị bỏ qua khi nạp đề \u0026 tải tệp Word gốc\n- **Cảnh báo dòng bị bỏ qua / nghi vấn khi nạp đề Word (`VietApps-Shared` + `ExamViewerModal`):**\n  - Tự ghi nhận mọi dòng tiêu đề/hướng dẫn đã bỏ qua tự động và **cảnh báo nổi màu cam** (tự mở sẵn) đối với các đoạn nghi ngờ mất nội dung đề thi (ví dụ đoạn rơi trước câu 1 hoặc dòng **`Bài 5: ...`** không có câu hỏi/đáp án bị nhận nhầm thành câu tự luận).\n  - Thêm mục **Kiểm tra nội dung đã bỏ qua** ngay trong popup xem trước đề trước khi bấm **Lưu**.\n- **Nút `Tải Word gốc` trong `ExamViewerModal`:** cho phép lưu/mở đúng tệp `.docx` gốc nguyên bản đã lưu trong CSDL (phân biệt rõ với nút **`Xuất đề chuẩn`** dùng đề đã nhận dạng để sinh lại file Word chuẩn GDPT 2018).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.76/VietTest_v1.0.76.zip",
+    "sha256":  "87B72C0A96ADDAE1CE282E26BE773B9612F4DE3DF0402BB1A01E5BF4D87DBD16",
+    "changelog":  "### VietTest 1.0.76 – Dọn gọn thư mục ghép phòng máy, sửa lỗi mở `GopThu.db` \u0026 đơn giản hóa `DoiChieu.xlsx`\n- **Sửa lỗi mở trực tiếp `GopThu.db` không hiện kỳ thi:** chuyển toàn bộ tệp làm việc trung gian (`MayChinh.db`, `PhongNguon.db`, `KiemDinh-*.tmp`, `_autobackup_pre_merge_*` và `vietapps_shared.db` rỗng) vào thư mục con `_work` và tự xóa sạch sau khi kiểm định đạt `0` lỗi — thư mục ghép chỉ còn **4 mục**: `GopThu.db`, `DoiChieu.xlsx`, `LichSu.txt` và `TruocGhep\\viettest.db`.\n- **Đơn giản hóa `DoiChieu.xlsx` còn 3 sheet tiếng Việt dễ đọc:** **`Tổng hợp`** (tóm tắt \u0026 bảng theo môn/ca, không còn tên enum tiếng Anh hay GUID `ID ca`), **`Bài mới đã ghép`** (chỉ liệt kê bài mới thêm vào) và **`Cảnh báo \u0026 Kiểm định`**.\n- **Thêm nút `Áp dụng làm CSDL chính thức`** ngay ở bước cuối sau khi kiểm định `0` lỗi (có xác nhận, kiểm tra CSDL gốc chưa thay đổi, giữ nguyên `TruocGhep\\viettest.db` để quay về khi cần, và tự nạp lại dữ liệu trên giao diện).",
     "isMandatory":  false,
-    "fileSizeBytes":  18483362
+    "fileSizeBytes":  18487200
 }
