@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.69",
+  "version": "1.0.70",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.69/VietTest_v1.0.69.zip",
-  "sha256": "0554E8A52C4EB5B84C33A29781DFF7DD8C882C5DF25C02FF537C9424D3CEE4D4",
-  "changelog": "### VietTest 1.0.69 – Nhập điểm giáo viên theo môn và khối\n- Nhập Word hoặc Excel ngay trên từng dòng môn, ca và nhóm giám khảo.\n- Lọc theo khối khi xuất và nhập. Theo dõi số bài đã có điểm, còn thiếu và lọc các dòng chưa đủ điểm.\n- Xem thông tin phách trong tệp trước khi ghi. Cảnh báo khi chọn nhầm môn hoặc nhóm giám khảo.\n- Nhập tiếp môn khác sau khi lưu, giữ nguyên khối đã chọn.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.70/VietTest_v1.0.70.zip",
+  "sha256": "C9CC0109E8AA57C0B586911F0DD332F1F00BDA16C8B67AFA158B2B1B2F3102E3",
+  "changelog": "### VietTest 1.0.70 – Nhập điểm Word và giao diện chấm thi\n- Khôi phục mã bảng bị mất trong phiếu Word toàn môn khi thông tin thí sinh, mã câu và bài làm khớp dữ liệu đã lưu.\n- Cảnh báo khi khôi phục, tạm bỏ qua bài có điểm ghi 0k hoặc o trong phiếu cần khôi phục.\n- Giảm thanh cuộn lồng nhau và làm nhạt thông tin phụ trong danh sách nhập, xuất điểm giáo viên.",
   "isMandatory": false,
-  "fileSizeBytes": 18915524
+  "fileSizeBytes": 18920419
 }
