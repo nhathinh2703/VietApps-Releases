@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.78",
+    "version":  "1.0.79",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-29",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.78/VietTest_v1.0.78.zip",
-    "sha256":  "EC38C104576B396F9FE93E4F86D281E5DA05027BBBB1948FA674F2CD1718ED56",
-    "changelog":  "### VietTest 1.0.78 – Điều chỉnh tiêu đề xuất đề chuẩn \u0026 bảng đáp án\n- **Tách `NĂM HỌC: ...` xuống hàng riêng** trên cả tiêu đề **Đề gốc chuẩn hóa** lẫn tiêu đề **Bảng đáp án \u0026 Hướng dẫn chấm** bên dưới (thay vì ghép cùng dòng `- NĂM ...`).\n- **Bỏ in nghiêng dòng `(ĐỀ GỐC KÈM ĐÁP ÁN)`** (chỉ giữ in đậm).",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.79/VietTest_v1.0.79.zip",
+    "sha256":  "0FDCBCD1D3FFCEE3F6E63C5051A07E6B7CBD12A59859EBE9F7356BEFC5F3A4FA",
+    "changelog":  "### VietTest 1.0.79 – Tinh gọn menu header, bố cục Cài đặt 3 cột \u0026 đồng bộ nút Trang Hồ sơ\n- **Menu header \u0026 Cài đặt chung (`VietApps-Shared`, áp dụng chung 4 app):**\n  - Rút gọn **`Thông tin tài khoản VietApps ID`** → **`Thông tin tài khoản`**.\n  - Rút gọn **`Cập nhật ứng dụng (VietUpdate)`** → **`Cập nhật ứng dụng`**.\n  - Chuyển bố cục trang **Cài đặt** sang **3 cột gọn gàng** trên màn hình máy tính (tự về 2 cột khi thu nhỏ, 1 cột trên màn hẹp).\n- **Trang Hồ sơ và lưu trữ (`ExamArchiveView`):**\n  - Sửa lỗi ký tự tiêu đề `Hồ sơ \u0026amp; lưu trữ` → **`Hồ sơ và lưu trữ`**.\n  - Đưa thêm **`Xuất gói (.zip)`** và **`Nạp gói (.zip)`** ra cùng thanh thao tác với **`Ghép bài thi phòng máy`** và **`Lịch sử ghép`** để quản lý dữ liệu phòng máy tập trung.",
     "isMandatory":  false,
-    "fileSizeBytes":  18489377
+    "fileSizeBytes":  18490310
 }
