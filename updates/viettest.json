@@ -1,12 +1,12 @@
 {
-  "appId": "VietTest",
-  "appName": "VietTest",
-  "version": "1.0.73",
-  "minRequiredVersion": "1.0.0",
-  "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.73/VietTest_v1.0.73.zip",
-  "sha256": "F87F0C7F28F23CE48E7B6BDE98FCEB5DA7CC6A920F2F1AAE70C29411B4DC32EB",
-  "changelog": "### VietTest 1.0.73 – Ghép bài thi phòng máy\n- Vào Hồ sơ, chọn Ghép bài thi phòng máy và chọn kỳ thi. Tự giữ phân công và đề cấp môn của máy chính.\n- Ghép bài theo học sinh, hỗ trợ ca phát sinh và ca thi chung hai phòng. Dừng khi có hai bài khác nhau của cùng học sinh trong môn.\n- Giữ điểm đã nộp, đối chiếu trước khi tạo GopThu.db, xuất DoiChieu.xlsx và mở thư mục lịch sử ghép. Không tự thay CSDL đang sử dụng.",
-  "isMandatory": false,
-  "fileSizeBytes": 18953579
+    "appId":  "VietTest",
+    "appName":  "VietTest",
+    "version":  "1.0.74",
+    "minRequiredVersion":  "1.0.0",
+    "releaseDate":  "2026-12-29",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.74/VietTest_v1.0.74.zip",
+    "sha256":  "995A75AD7FC5F944265E6C3B839CE5F4FD4A0F02A46F965E8E971D84F722B279",
+    "changelog":  "### VietTest 1.0.74 – Tối ưu RAM khi ghép phòng máy \u0026 phân loại cảnh báo đề thi\n- **Tối ưu tốc độ \u0026 bộ nhớ ghép CSDL phòng máy:**\n  - Mở cửa sổ **Ghép bài thi phòng máy** ngay sau khi chọn tệp; chỉ đọc danh sách kỳ thi trước, sau đó mới sao lưu \u0026 đối chiếu riêng kỳ được chọn.\n  - Bỏ sắp xếp tạm (`ORDER BY`) trên toàn bộ `DataJson` trong `ResultRevision`, chuyển sang băm từng bảng theo khóa chính `Id` và dùng SQLite `ATTACH DATABASE` để kiểm tra dữ liệu ngoài phạm vi ghép (không nạp toàn bộ bài THPT vào RAM).\n- **Loại bỏ cảnh báo giả tiêu đề phần thi (Công nghệ 9A1):**\n  - Bỏ qua phần đuôi điểm hiển thị tự sinh ` (X,X điểm)` trên `HeaderTitle` khi so sánh đề (cả bước `InspectPapers` lẫn `CheckScope`), vẫn kiểm tra chặt điểm thực tế, đáp án và nội dung câu hỏi.\n- **Phân loại cảnh báo trực quan trong modal ghép:**\n  - Tách rõ mức **Cảnh báo (cam)** cho khác nội dung/hình ảnh/tiêu đề và **Quan trọng (đỏ)** cho khác thang điểm, đáp án đúng hoặc số câu.\n  - Bổ sung hộp trạng thái tiến độ kèm spinner ngay trong thân modal khi đang sao lưu \u0026 đối chiếu.",
+    "isMandatory":  false,
+    "fileSizeBytes":  18479119
 }
