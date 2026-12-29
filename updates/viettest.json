@@ -1,12 +1,12 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.80",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-30",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.80/VietTest_v1.0.80.zip",
-    "sha256":  "C1358E557D4B2E3FBC8ADA9811724178A307E5C23E6A8F630526422454E43653",
-    "changelog":  "### VietTest 1.0.80 – Sửa lỗi mất nội dung phương án chỉ chứa dấu `*` (Tin học)\n- **Bộ đọc đề Word (`VietApps-Shared` – `OpenXmlExamParser`):**\n  - Khắc phục lỗi phương án có nội dung là ký hiệu **`*`** (ví dụ `A. *`, `B. #`, `C. $`, `D. @` trong đề Tin học) bị xóa trắng và bị nhận nhầm là dấu đánh dấu đáp án đúng.\n  - Vẫn hỗ trợ đầy đủ cách đánh dấu đáp án đúng bằng dấu `*` trước/trên nhãn (`*A. *`, `A*. *`) hoặc sau chữ (`A. Hà Nội*`).",
-    "isMandatory":  false,
-    "fileSizeBytes":  18490423
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.81",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-30",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.81/VietTest_v1.0.81.zip",
+  "sha256": "8BAFC2705A924AF33CCD606EE28026ABB5297CAEF2BC23303EF49E6876D7640B",
+  "changelog": "### VietTest 1.0.81 – Miễn điểm ngoài theo ca và đính chính đúng/sai\n- Vào Kỳ thi → Sửa ca để miễn điểm ngoài cho ca chưa thi. Excel điểm ngoài, kiểm tra kết quả và công bố áp dụng theo ca.\n- Xem đề hiển thị nhóm cố định thứ tự hoặc có thể đảo trong nhóm.\n- Chấm thi toàn môn có đề lặp hai ý c giống nhau cho phép chọn Word đã sửa để tạo bản nháp đính chính, giữ bài gốc và xuất bảng đối chiếu. Không tự thay CSDL chính.\n- Thử lại có giới hạn khi SQLite tạm khóa lúc sao lưu.",
+  "isMandatory": false,
+  "fileSizeBytes": 18989615
 }
