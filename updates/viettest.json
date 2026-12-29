@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.72",
+  "version": "1.0.73",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-29",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.72/VietTest_v1.0.72.zip",
-  "sha256": "658D60B79DF0515D28F57BD31698D94EBAC21B1B75648938357B01F7B0FA3A5D",
-  "changelog": "### VietTest 1.0.72 – Đảo ý đúng/sai theo ca\n- Bật Đảo đề rồi chọn Đảo ý Đ/S trước khi mở ca. Mặc định tắt.\n- Trộn thứ tự các ý a–d khi phát đề, giữ nguyên ý ghim và phương án True/False tiếng Anh.\n- Khóa tùy chọn khi ca đã mở hoặc có bài làm.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.73/VietTest_v1.0.73.zip",
+  "sha256": "F87F0C7F28F23CE48E7B6BDE98FCEB5DA7CC6A920F2F1AAE70C29411B4DC32EB",
+  "changelog": "### VietTest 1.0.73 – Ghép bài thi phòng máy\n- Vào Hồ sơ, chọn Ghép bài thi phòng máy và chọn kỳ thi. Tự giữ phân công và đề cấp môn của máy chính.\n- Ghép bài theo học sinh, hỗ trợ ca phát sinh và ca thi chung hai phòng. Dừng khi có hai bài khác nhau của cùng học sinh trong môn.\n- Giữ điểm đã nộp, đối chiếu trước khi tạo GopThu.db, xuất DoiChieu.xlsx và mở thư mục lịch sử ghép. Không tự thay CSDL đang sử dụng.",
   "isMandatory": false,
-  "fileSizeBytes": 18934343
+  "fileSizeBytes": 18953579
 }
