@@ -1,11 +1,12 @@
 {
-    "appId":  "VietLab",
-    "appName":  "VietLab",
-    "version":  "1.0.0",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-20",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietlab-v1.0.0/VietLab_v1.0.0.zip",
-    "sha256":  "EA2E54B65830AC08F1D6B3AC1D3D43D0CDCF2DC56ABAC38DAF376C5DD8880E22",
-    "changelog":  "### VietLab v1.0.0 - Hệ thống Quản lý \u0026 Giám sát Phòng máy LAN (Bản Dựng Chuẩn Mới)\n\n- **Theo dõi phản hồi từng máy trạm \u0026 Gửi lại 1-Click**: Thanh trạng thái thời gian thực (`✓ đã nhận / đang chờ / lỗi`), hiển thị theo tên User Windows và hỗ trợ nút gửi lại cho các máy chưa hoàn tất.\n- **Sắp xếp tự nhiên \u0026 Truyền lệnh song song**: Sắp xếp máy theo lưới/tên User tự nhiên (`May01..May30`), gửi lệnh đồng thời qua SignalR và phát tệp lớn (Cách 2) qua HTTP LAN tốc độ cao.\n- **Quản lý Điểm danh \u0026 Ca học mới chuẩn xác**: Nút \"Ca học mới (Xóa tên)\" xóa sạch tên ca cũ trên Server, file tạm và máy trạm mà không tự bật hộp thoại hỏi tên; tự động lưu bảng điểm danh tại `Documents\\VietLab\\Exports`.\n- **Quản lý cập nhật Windows (Tắt / Bật Windows Update)**: Hỗ trợ tắt an toàn Windows Update trên máy trạm (Group Policy + tạm hoãn UX + dừng/tắt service `wuauserv`) hoặc bật lại khi bảo trì.\n- **Cài đặt phần mềm LAN \u0026 Tối ưu máy trạm**: Bỏ qua máy đã cài sẵn, cài chuẩn UniKey ZIP kèm shortcut Desktop, đặt Microsoft Edge làm trình duyệt mặc định, xác nhận an toàn trước thao tác nhạy cảm.",
-    "isMandatory":  false
+  "appId": "VietLab",
+  "appName": "VietLab",
+  "version": "1.0.1",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-29",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/vietlab-v1.0.1/VietLab_v1.0.1.zip",
+  "sha256": "D8FF3570D4E04644D6EE8B582536B64C3B9AABB8DE84F3E6726928AF1F2202C2",
+  "changelog": "### VietLab 1.0.1\n- Cài máy trạm qua đường dẫn /cai hoặc USB.\n- Cải thiện kết nối lại và phát hiện máy giáo viên có nhiều card mạng.\n- Đồng bộ giao diện và cập nhật thư viện.",
+  "isMandatory": false,
+  "fileSizeBytes": 117360238
 }
