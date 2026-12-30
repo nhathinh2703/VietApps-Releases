@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.94",
+    "version": "1.0.95",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.94/VietTest_v1.0.94.zip",
-    "sha256": "75D97DF2FA033418288A43B660DF7B58E2FEB7D0DC10B153757D375223E74616",
-    "changelog": "### VietTest 1.0.94 – Sửa duyệt ô trống theo điểm AI cho tệp Word mất mã bảng (`RecoverCaptions`)\n- **Hỗ trợ tự duyệt ô trống bằng điểm AI ngay cả khi tệp Word bị mất `tblCaption`:** Các tệp như `CanCham_N110_VoHaPhuongNgan.docx` (bị WPS/Google Docs/Word Online làm rơi `tblCaption`) đi qua luồng khôi phục `RecoverCaptions` trước đây bị bỏ sót tham số `approveBlankRowsWithAi` và không trả về `HasAiColumn` / `BlankWithAiCount`. Nay đã nối đầy đủ như tệp gốc.\n- **Chặn tự duyệt nhầm dòng gõ lỗi (`0k` / `o`):** Các dòng bị tạm hoãn (`defer`) trong `RecoverCaptions` luôn bị đặt AI tạm về `--` trong bản sao bộ nhớ, đảm bảo không bao giờ tự duyệt nhầm điểm AI vào dòng GV gõ lỗi chính tả.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.95/VietTest_v1.0.95.zip",
+    "sha256": "07D71DE66EB2A4FE4D93764BB6F5490AF1892B2061AB9AB99660D13B08466580",
+    "changelog": "### VietTest 1.0.95 – Xuất/Nhập kèm Excel Điểm ngoài không dấu & gom 1 tầng thanh công cụ Chấm thi\n- **Tự động xuất kèm file Excel Điểm ngoài (`Diem<TenKhongDau>_<MaMon>_<GV>.xlsx`):** Khi bấm **`Xuất gửi GV`** với môn có điểm thành phần ngoài (ví dụ `\"Phần Nói\"` → `DiemPhanNoi_N110_VoHaPhuongNgan.xlsx`), phần mềm tự động đặt đúng file Excel đó ngay cạnh tệp chấm tự luận trong thư mục `01_GuiGV\\<TenGV>\\` và ghi nhận trong `TheoDoiChamThi.xlsx`.\n- **Hiển thị sẵn điểm đã chấm:** File Excel Điểm ngoài đã cộng sẵn điểm TN + tự luận đã nhập GV (nếu có) và điểm ngoài đã lưu trước đó, đổi tiêu đề cột F thành **`TN + Tự luận`** khi môn có câu tự luận để GV chỉ việc điền thêm phần điểm ngoài.\n- **Nhập gộp 1 lượt trong `Nhập điểm GV`:** Khi chọn thư mục/nhiều tệp trả lại, `TeacherExchange` tự nhận diện tệp `Diem*.xlsx` (`VT.ExtScore.1`), xem trước chung cùng tệp Word/Excel tự luận và lưu đồng bộ 1 lần.\n- **Gom tầng `PHÁCH` / `AI` và tầng `Gửi điểm` trên trang `Chấm thi` thành 1 tầng duy nhất:** Bố trí gọn hơn, bỏ dòng chữ nhắc thừa, chuyển bộ lọc **Lớp / Trạng thái / Tìm SBD** ở chế độ Toàn môn xuống ngay thanh tiêu đề bảng để xem được nhiều dòng bài thi hơn.",
     "isMandatory": false,
-    "fileSizeBytes": 18550274
+    "fileSizeBytes": 18554601
 }
