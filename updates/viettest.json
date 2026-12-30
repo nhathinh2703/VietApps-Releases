@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.89",
+    "version": "1.0.90",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.89/VietTest_v1.0.89.zip",
-    "sha256": "AF81720C37A183B5EEF569659AA25D91BA0B1FC77F589034600E6135DCA1CF87",
-    "changelog": "### VietTest 1.0.89 – Chuyển `Vẽ hình` sang nút bật/tắt inline ngay cạnh `∑ Ký hiệu`\n- **Chuyển nút `Vẽ hình` sang thanh công cụ** cạnh `Telex / VNI / Thiết bị` và **`∑ Ký hiệu`** (mặc định ẩn, bấm để bật/tắt đồng bộ với thanh ký hiệu).\n- **Mở khung vẽ trực tiếp (inline)** thay vì popup che màn hình để học sinh vừa đọc đề bài vừa vẽ hình.\n- **Tự giữ lại nét vẽ nháp** khi ẩn rồi mở lại trong cùng câu hỏi; chỉ xóa khi bấm `Xóa bảng`, `Lưu hình vào bài` hoặc chuyển sang câu khác.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.90/VietTest_v1.0.90.zip",
+    "sha256": "F5DAA902B6219719EC40CBFDBCD473CF9D58B4F50666F9A329888B11AB7AEE4C",
+    "changelog": "### VietTest 1.0.90 – Gộp 2 chế độ tự luận (bật `Vẽ hình` trên `Gõ trên máy`) & tinh gọn header trang Chấm thi\n- **Gộp lựa chọn hình thức tự luận trên giao diện còn đúng 2 chế độ:** **`Gõ trên máy`** và **`Làm trên giấy`** (giữ nguyên enum cũ `Legacy / Photo / Mixed` trong CSDL để tương thích ngược 100% với các ca cũ).\n- **Mở nút `Vẽ hình` ngay trong chế độ `Gõ trên máy`** (cả giao diện lẫn backend `AcceptImages`), trong khi vẫn ẩn nút chụp ảnh điện thoại / QR / nạp tệp ảnh ngoài.\n- **Thu gọn header trang `Chấm thi` theo cụm phân cách bằng `|`** (cả chế độ theo ca lẫn toàn môn).\n- **Thêm 2 công tắc `PHÁCH` và `AI` ở đầu thanh công cụ (mặc định tắt cả hai)**:\n  - Chỉ khi bật **`PHÁCH`** mới hiện nút `Khóa phách nội bộ` / `Khóa phách Word` / `Khóa phách giấy`.\n  - Chỉ khi bật **`AI`** mới hiện các công cụ gợi ý AI (`Chấm AI`, `Duyệt AI`, `Kèm AI (Word)`, `Cấu hình AI`, `Xóa gợi ý`); mặc định tắt để AI chỉ đóng vai trò công cụ hỗ trợ nội bộ khi xuất Word gửi GV.",
     "isMandatory": false,
-    "fileSizeBytes": 18537796
+    "fileSizeBytes": 18539589
 }
