@@ -1,7 +1,7 @@
 ﻿{
-    "updatedAt":  "2026-12-26T02:27:11Z",
+    "updatedAt":  "2026-12-30T02:10:28Z",
     "provider":  "google-gemini",
-    "cipher":  "jWyh53mgUIwitKWgW/cYdvJVpdnRSthzHB7VBbsvRiqasta3hAW6ZXlPXVUOrdLFmk7oaQ8hzq0V3IqG7EKpKw==",
-    "keyCount":  1,
+    "cipher":  "jWyh53mgUIwitKWgW/cYdvJVpdnRSthzHB7VBbsvRiqasta3hAW6ZXlPXVUOrdLFgChwsRUVl7crh2Hj5WHkGGA0LpFj85k4PUnANNJN16kgvNgDFw+qNSgUIAFb8AntlvuBJOBpPuo2Oen1IG/ONL9QtNc1YafKdH4kp/fdJ+8=",
+    "keyCount":  2,
     "note":  "Encrypted Gemini AI keys distributed automatically for VietApps ecosystem"
 }
