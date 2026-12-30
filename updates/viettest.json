@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.93",
+    "version": "1.0.94",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.93/VietTest_v1.0.93.zip",
-    "sha256": "A99F339E64AC563F6FE4220CC72FB3394300236DB77121E97A9BB35E282A1E31",
-    "changelog": "### VietTest 1.0.93 – Duyệt ô trống AI khi nhập nhiều file, thêm cột Điểm ngoài trực tiếp & thu gọn nút trùng\n- **Nối tự duyệt ô trống theo điểm AI vào luồng `Nhập điểm GV` nhiều file (`TeacherExchange`):** Khi chọn tệp Word có cột `AI gợi ý` và có câu để trống kèm điểm AI lúc xuất, cửa sổ `Nhập điểm GV` tự bật sẵn ô tích *\"Đồng ý lấy điểm AI cho N câu để trống\"* (cập nhật ngay số bài thay đổi khi bật/tắt; hiển thị rõ số câu `+N AI`). Tệp không có cột AI hoặc câu `--` vẫn luôn giữ nguyên trạng thái hiện tại.\n- **Sửa thông báo rõ nghĩa hơn:** Ghi rõ *\"Ô trống giữ nguyên trạng thái hiện tại trong CSDL (chưa chấm vẫn để chưa chấm)\"* khi không áp dụng duyệt AI, tránh hiểu nhầm thành giữ điểm AI.\n- **Thêm cột `Điểm ngoài` (ví dụ: Phần Nói Tiếng Anh) ngay trên bảng trang `Chấm thi`:** Hiện ở cả chế độ **Toàn môn** lẫn **Theo ca** khi môn có cấu hình `HasExternalScore`, cho phép nhập trực tiếp (hỗ trợ dấu phẩy/chấm, kiểm tra `0..MaxScore`) để cột **Tổng / Tổng gốc / Điểm làm tròn** tự cộng thành thang 10 ngay lập tức.\n- **Bổ sung cột `Điểm ngoài` (chỉ đọc) vào Excel `PaperScoreSheet`:** Cộng sẵn vào công thức `Tổng điểm` và `Điểm làm tròn` khi môn có điểm ngoài, không làm thay đổi cấu trúc cột nhập điểm hiện tại.\n- **Thu gọn các nút trùng trên thanh dưới trang `Chấm thi`:** Dùng cặp **`Xuất gửi GV` / `Gửi GV môn này` / `Nhập điểm GV`** ở thanh trên làm đầu mối chính cho cả Word và Excel giấy; thanh dưới giữ các thao tác nhanh (`Chấm lại TN`, `Chưa chốt`, `Xuất khóa phách`, `Chấm trực tiếp` và cụm `AI`).",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.94/VietTest_v1.0.94.zip",
+    "sha256": "75D97DF2FA033418288A43B660DF7B58E2FEB7D0DC10B153757D375223E74616",
+    "changelog": "### VietTest 1.0.94 – Sửa duyệt ô trống theo điểm AI cho tệp Word mất mã bảng (`RecoverCaptions`)\n- **Hỗ trợ tự duyệt ô trống bằng điểm AI ngay cả khi tệp Word bị mất `tblCaption`:** Các tệp như `CanCham_N110_VoHaPhuongNgan.docx` (bị WPS/Google Docs/Word Online làm rơi `tblCaption`) đi qua luồng khôi phục `RecoverCaptions` trước đây bị bỏ sót tham số `approveBlankRowsWithAi` và không trả về `HasAiColumn` / `BlankWithAiCount`. Nay đã nối đầy đủ như tệp gốc.\n- **Chặn tự duyệt nhầm dòng gõ lỗi (`0k` / `o`):** Các dòng bị tạm hoãn (`defer`) trong `RecoverCaptions` luôn bị đặt AI tạm về `--` trong bản sao bộ nhớ, đảm bảo không bao giờ tự duyệt nhầm điểm AI vào dòng GV gõ lỗi chính tả.",
     "isMandatory": false,
-    "fileSizeBytes": 18550338
+    "fileSizeBytes": 18550274
 }
