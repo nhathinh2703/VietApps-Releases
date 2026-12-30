@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.85",
+    "version": "1.0.86",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.85/VietTest_v1.0.85.zip",
-    "sha256": "6E08FE3C0BECAF0EDD9E354ADBB7889F899E974EAA12EEE2BE03FD309E712190",
-    "changelog": "### VietTest 1.0.85 – Thanh ký hiệu nhanh cho bài làm tự luận trên máy\n- **Thêm nút bật/tắt `∑ Ký hiệu`** ngay cạnh thanh kiểu gõ `Telex / VNI / Thiết bị` trong câu tự luận của học sinh (**mặc định ẩn** để gọn gàng với các môn không cần ký hiệu).\n- **4 tab ký hiệu Unicode chuẩn** (tự chọn tab phù hợp theo môn thi):\n  - **Toán (25 nút):** `²` `³` `⁴` `⁺` `⁻` `·` `×` `÷` `−` `±` `≤` `≥` `≠` `≈` `√( )` `π` `∞` `∈` `∉` `⊂` `∪` `∩` `⇒` `⇔` `a/b`.\n  - **Hình học (11 nút):** `△` `∠` `⊥` `∥` `°` `≅` `∼` `→` `↔` `⇒` `⇔`.\n  - **Hóa / KHTN (20 nút):** `₀`–`₉` `⁺` `⁻` `→` `⇌` `↑` `↓` `t°` `δ+` `δ−` `·`.\n  - **Vật lí / ĐV (21 nút):** `°C` `m²` `m³` `cm²` `cm³` `mm²` `Ω` `μ` `ρ` `λ` `Δ` `α` `β` `γ` `φ` `ω` `≈` `·` `×` `−` `⇒`.\n- **Nút chuyển nhanh `xⁿ Trên` và `xₙ Dưới`**: bôi đen số/dấu rồi bấm để chuyển sang chỉ số trên/dưới (VD: `Mg2+` → `Mg²⁺`, `H2O` → `H₂O`); bấm nút không mất focus, tự động lưu ngay và tương thích hoàn toàn với xuất Word/Excel, chấm AI, SEB và `VietTyping`.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.86/VietTest_v1.0.86.zip",
+    "sha256": "0FD9F4811D039B03D3D2D1925F8C4A7DB13C0B9935CAA97FA01CC115EE7E2C72",
+    "changelog": "### VietTest 1.0.86 – Mẫu công thức đẹp (KaTeX), xem trước trực tiếp & hướng dẫn học sinh\n- **Dòng “Công thức đẹp” trong thanh `∑ Ký hiệu`** (tab **Toán**, **Hình học**, **Vật lí / ĐV**): chèn nhanh **Phân số** (`$\\frac{a}{b}$` — bôi đen `3/7` tự đổi thành `$\\frac{3}{7}$`), **Căn** (`$\\sqrt{x}$`), **Căn phân số** (`$\\sqrt{\\frac{a}{b}}$`), **(Phân số)²** (`$\\left(\\frac{a}{b}\\right)^2$`), **Mũ** (`$x^{n}$`), **Chỉ số** (`$x_{n}$`).\n- **Khung xem trước công thức trực tiếp (`KaTeX`)** ngay dưới ô tự luận: tự ẩn khi bài làm chỉ có chữ thường hoặc ngày tháng; tự hiện khi học sinh nhập/chèn công thức và hiển thị đúng dạng sách giáo khoa (hoạt động offline và trong SEB, an toàn chống lỗi/XSS).\n- **Nút `? Hướng dẫn`** mở bảng ví dụ trực quan ngay trong thanh ký hiệu (gồm 2 mẹo gõ nhanh 1 giây, 7 ví dụ Toán/Hóa/Vật lí kèm kết quả render `KaTeX` thật và lưu ý tránh lỗi dấu `$` / `{ }`).",
     "isMandatory": false,
-    "fileSizeBytes": 18515203
+    "fileSizeBytes": 18524203
 }
