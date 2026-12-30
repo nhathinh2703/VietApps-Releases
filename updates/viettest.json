@@ -1,12 +1,12 @@
 {
     "appId":  "VietTest",
     "appName":  "VietTest",
-    "version":  "1.0.82",
+    "version":  "1.0.83",
     "minRequiredVersion":  "1.0.0",
     "releaseDate":  "2026-12-30",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.82/VietTest_v1.0.82.zip",
-    "sha256":  "0E2EF2C4F34B88F87C583FD0F18173E39C98820025CC387D7FAC9371007E5B1C",
-    "changelog":  "### VietTest 1.0.82 – Xuất chi tiết kỳ thi, chuẩn hóa mẫu Excel \u0026 lưu trữ hồ sơ\n- **Mở rộng `Xuất Excel` trên header \u0026 lưu kèm trong `Xuất hồ sơ kỳ thi`:**\n  - Bổ sung 3 sheet tham khảo: **`MonThi`**, **`CaThi`** (kèm giám thị, giám khảo, trạng thái, miễn điểm ngoài) và **`ThiSinhTheoCa`** (SBD, họ tên, ngày sinh, trạng thái thi). Khi nhập Excel đa sheet sẽ tự động bỏ qua an toàn.\n  - Khi **Xuất hồ sơ kỳ thi**, tự lưu kèm tệp **`00_DanhMuc_CaThi_ThiSinh.xlsx`** ngay trong thư mục gốc kỳ thi để lưu trữ đầy đủ.\n- **Chuẩn hóa tệp mẫu `VietApps_MauNhap.xlsx` (đồng bộ giữa `templates\\` và nút `Tải file mẫu`):**\n  - Tô nền **đỏ (`#DC2626`)** kèm ghi chú *\"Cột bắt buộc nhập.\"* cho các cột bắt buộc trên cả 5 sheet (`NamHoc`, `MonHoc`, `KhoiLop`, `HocSinh`, `CanBo`).\n  - Dùng danh mục thật (`4` năm học từ `2026-2027`, `19` môn GDPT 2018, `7` khối lớp 6–12) và chỉ giữ **`5` học sinh mẫu giả + `5` cán bộ mẫu giả** để an toàn khi chia sẻ bộ cài.\n- **Bao gồm toàn bộ cải tiến từ `1.0.81`:** miễn điểm ngoài theo ca, hiển thị nhóm cố định/đảo trong nhóm, bản nháp đính chính đúng/sai khi lặp ý `c`, và thử lại có giới hạn khi SQLite tạm khóa lúc sao lưu.",
+    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.83/VietTest_v1.0.83.zip",
+    "sha256":  "86BE0F224DBB5DEEB681996E40FFE32C67AF0C548BCF24C5EC4BF50D687C561E",
+    "changelog":  "### VietTest 1.0.83 – Tinh gọn định dạng tiêu đề tệp mẫu Excel (`VietApps_MauNhap.xlsx`)\n- **Bỏ tô màu nền dòng tiêu đề** trên cả 5 sheet (`NamHoc`, `MonHoc`, `KhoiLop`, `HocSinh`, `CanBo`), chỉ **in đậm** và kẻ viền dưới mảnh cho dễ nhìn, dễ in.\n- **Cột bắt buộc nhập hiển thị chữ đỏ (`#DC2626`)** kèm ghi chú *\"Cột bắt buộc nhập.\"*; cột tùy chọn dùng chữ đen.\n- Đồng bộ giữa nút **`Tải file mẫu`** và tệp **`templates\\VietApps_MauNhap.xlsx`** đi kèm bộ cài (4 năm học thật từ `2026-2027`, 19 môn GDPT 2018, 7 khối 6–12, 5 học sinh mẫu giả, 5 cán bộ mẫu giả).",
     "isMandatory":  false,
-    "fileSizeBytes":  18489650
+    "fileSizeBytes":  18489214
 }
