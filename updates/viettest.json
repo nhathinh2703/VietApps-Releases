@@ -1,12 +1,12 @@
 {
-    "appId":  "VietTest",
-    "appName":  "VietTest",
-    "version":  "1.0.83",
-    "minRequiredVersion":  "1.0.0",
-    "releaseDate":  "2026-12-30",
-    "downloadUrl":  "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.83/VietTest_v1.0.83.zip",
-    "sha256":  "86BE0F224DBB5DEEB681996E40FFE32C67AF0C548BCF24C5EC4BF50D687C561E",
-    "changelog":  "### VietTest 1.0.83 – Tinh gọn định dạng tiêu đề tệp mẫu Excel (`VietApps_MauNhap.xlsx`)\n- **Bỏ tô màu nền dòng tiêu đề** trên cả 5 sheet (`NamHoc`, `MonHoc`, `KhoiLop`, `HocSinh`, `CanBo`), chỉ **in đậm** và kẻ viền dưới mảnh cho dễ nhìn, dễ in.\n- **Cột bắt buộc nhập hiển thị chữ đỏ (`#DC2626`)** kèm ghi chú *\"Cột bắt buộc nhập.\"*; cột tùy chọn dùng chữ đen.\n- Đồng bộ giữa nút **`Tải file mẫu`** và tệp **`templates\\VietApps_MauNhap.xlsx`** đi kèm bộ cài (4 năm học thật từ `2026-2027`, 19 môn GDPT 2018, 7 khối 6–12, 5 học sinh mẫu giả, 5 cán bộ mẫu giả).",
-    "isMandatory":  false,
-    "fileSizeBytes":  18489214
+    "appId": "VietTest",
+    "appName": "VietTest",
+    "version": "1.0.84",
+    "minRequiredVersion": "1.0.0",
+    "releaseDate": "2026-12-30",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.84/VietTest_v1.0.84.zip",
+    "sha256": "CD10C47400E5A31300DBED92121DE0E02725B0D36C25CF2A91BD7A3B70B7F681",
+    "changelog": "### VietTest 1.0.84 – Thống nhất số phách khóa cứng trong CSDL & hướng dẫn mở SEB\n- **Thống nhất 1 chuẩn số phách duy nhất (`<MaMonKhoi>-001`)** cho mọi luồng (chấm/duyệt theo ca, xuất Word gõ máy toàn môn, xuất Excel tự luận giấy, xuất gửi GV). Xáo ngẫu nhiên mật mã (`RandomNumberGenerator`) để không lộ thứ tự A–Z / SBD / lớp / ca.\n- **Lưu cố định trong bảng SQLite `BlindCodes` (`UNIQUE(PeriodId, BlindCode)`)**: không thể trùng giữa mọi môn và mọi ca trong cùng kỳ thi; chỉ cấp bổ sung (**append-only**) khi có thí sinh thi bù, không bao giờ đánh lại số bài cũ.\n- **Tự động xuất sổ khóa phách tổng hợp** `06_ChamThi_GV\\02_NoiBo\\KhoaPhach\\KhoaPhach_KyThi.xlsx` khi xuất hồ sơ toàn kỳ thi (gồm sheet `TongHop` và từng sheet môn có ngày sinh, ca thi, thời điểm cấp phách).\n- **Tương thích ngược 100%** khi nhập lại các tệp Word/Excel phách cũ đã xuất trước đây (`P-<10>`, `P-<8>`, `M-<10>`, SHA-256 `<MaMon>-NNN`).\n- **Hướng dẫn sử dụng Safe Exam Browser (SEB)** ngay khi bấm **`Tải SEB (.seb)`**: có link tải SEB, hướng dẫn cài/mở, tùy chọn mật khẩu thoát (SHA-256) và tên tệp dùng lại theo IP/Port phòng máy (`VietTest_SEB_{ip}_{port}.seb`).",
+    "isMandatory": false,
+    "fileSizeBytes": 18507536
 }
