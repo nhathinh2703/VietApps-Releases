@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.92",
+    "version": "1.0.93",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.92/VietTest_v1.0.92.zip",
-    "sha256": "7AF74206BCC2043E3269FA07C973DACAE32E84C6BE2F2B801219C92AA2442F50",
-    "changelog": "### VietTest 1.0.92 – Tự bật duyệt ô trống theo điểm AI khi nhập Word (theo ca & toàn môn)\n- **Tự bật tùy chọn lấy điểm AI cho ô trống khi file Word có cột `AI gợi ý`:** Trong cửa sổ xem trước nhập điểm Tự luận từ Word (`EssayWordImportPreview`), ô tích *\"Đồng ý lấy điểm AI cho N câu để trống\"* sẽ tự động bật sẵn nếu file Word thực sự có cột `AI gợi ý` và có in điểm AI lúc xuất (có thể bỏ chọn 1 click nếu GV gửi nhầm bản chấm dở).\n- **Bảo vệ an toàn cho file không có AI:** Nếu file Word xuất không kèm cột `AI gợi ý` (hoặc ô AI in `--` lúc xuất rồi mới chấm AI sau), phần mềm **không** tự duyệt ô trống và luôn giữ nguyên trạng thái để trống.\n- **Đồng bộ sang nhập Word toàn môn:** Luồng **Nhập Word toàn môn** nay cũng mở cửa sổ xem trước `EssayWordImportPreview` giống hệt nhập theo ca, hỗ trợ chọn duyệt ô trống theo AI và giữ nguyên cảnh báo khi ghi đè bài đã chấm / SBD thi nhiều lần.\n- **Cập nhật hướng dẫn đầu file Word:** Khi xuất kèm cột `AI gợi ý`, hướng dẫn ghi rõ *\"Nhập điểm vào cột [Điểm GV] nếu cần điều chỉnh (nhập 0 nếu bài không đạt); để trống (hoặc gõ OK) nếu đồng ý với điểm [AI gợi ý].\"*",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.93/VietTest_v1.0.93.zip",
+    "sha256": "A99F339E64AC563F6FE4220CC72FB3394300236DB77121E97A9BB35E282A1E31",
+    "changelog": "### VietTest 1.0.93 – Duyệt ô trống AI khi nhập nhiều file, thêm cột Điểm ngoài trực tiếp & thu gọn nút trùng\n- **Nối tự duyệt ô trống theo điểm AI vào luồng `Nhập điểm GV` nhiều file (`TeacherExchange`):** Khi chọn tệp Word có cột `AI gợi ý` và có câu để trống kèm điểm AI lúc xuất, cửa sổ `Nhập điểm GV` tự bật sẵn ô tích *\"Đồng ý lấy điểm AI cho N câu để trống\"* (cập nhật ngay số bài thay đổi khi bật/tắt; hiển thị rõ số câu `+N AI`). Tệp không có cột AI hoặc câu `--` vẫn luôn giữ nguyên trạng thái hiện tại.\n- **Sửa thông báo rõ nghĩa hơn:** Ghi rõ *\"Ô trống giữ nguyên trạng thái hiện tại trong CSDL (chưa chấm vẫn để chưa chấm)\"* khi không áp dụng duyệt AI, tránh hiểu nhầm thành giữ điểm AI.\n- **Thêm cột `Điểm ngoài` (ví dụ: Phần Nói Tiếng Anh) ngay trên bảng trang `Chấm thi`:** Hiện ở cả chế độ **Toàn môn** lẫn **Theo ca** khi môn có cấu hình `HasExternalScore`, cho phép nhập trực tiếp (hỗ trợ dấu phẩy/chấm, kiểm tra `0..MaxScore`) để cột **Tổng / Tổng gốc / Điểm làm tròn** tự cộng thành thang 10 ngay lập tức.\n- **Bổ sung cột `Điểm ngoài` (chỉ đọc) vào Excel `PaperScoreSheet`:** Cộng sẵn vào công thức `Tổng điểm` và `Điểm làm tròn` khi môn có điểm ngoài, không làm thay đổi cấu trúc cột nhập điểm hiện tại.\n- **Thu gọn các nút trùng trên thanh dưới trang `Chấm thi`:** Dùng cặp **`Xuất gửi GV` / `Gửi GV môn này` / `Nhập điểm GV`** ở thanh trên làm đầu mối chính cho cả Word và Excel giấy; thanh dưới giữ các thao tác nhanh (`Chấm lại TN`, `Chưa chốt`, `Xuất khóa phách`, `Chấm trực tiếp` và cụm `AI`).",
     "isMandatory": false,
-    "fileSizeBytes": 18543779
+    "fileSizeBytes": 18550338
 }
