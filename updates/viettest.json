@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.88",
+    "version": "1.0.89",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.88/VietTest_v1.0.88.zip",
-    "sha256": "55C4C3B2B1CA9F7B0F32984D1DDDEF5354F6DA04C9624052A52346419CAD772A",
-    "changelog": "### VietTest 1.0.88 – Vẽ hình trực tiếp (Toán/Lí/Hóa), tắt gạch chân chính tả & cảnh báo thiếu dấu `$`\n- **Thêm nút `Vẽ hình` trực tiếp trên câu tự luận** (bảng vẽ `<canvas>` offline, dùng cả chuột lẫn cảm ứng, tương thích SEB):\n  - 10 công cụ gọn nhẹ: **Bút tự do**, **Đoạn thẳng**, **Mũi tên (vectơ/lực)**, **Tam giác**, **Tam giác vuông**, **Chữ nhật/Vuông**, **Hình tròn**, **Hệ trục tọa độ `Oxy`**, **Chữ / nhãn điểm** (`A, B, O, F₁...`), **Tẩy**.\n  - 3 màu (Đen / Xanh / Đỏ), 3 cỡ nét, bật/tắt **lưới ô vuông**, **Hoàn tác / Làm lại / Xóa bảng**.\n  - Lưu thành ảnh PNG sạch đính thẳng vào bài làm (`q.essayImages`) — tự động hiển thị trên màn hình chấm GV, AI chấm và xuất Word.\n- **Tắt kiểm tra chính tả & gợi ý ngữ pháp (gạch chân đỏ/xanh)** trên ô làm bài tự luận và ô ghi chú (`spellcheck=\"false\"`, `autocorrect=\"off\"`, `autocapitalize=\"off\"`, `writingsuggestions=\"false\"`).\n- **Cảnh báo thông minh dưới ô tự luận**: nhắc màu cam ngay khi học sinh lỡ thiếu dấu `$`, `$$` hoặc ngoặc `{ }` trong công thức LaTeX.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.89/VietTest_v1.0.89.zip",
+    "sha256": "AF81720C37A183B5EEF569659AA25D91BA0B1FC77F589034600E6135DCA1CF87",
+    "changelog": "### VietTest 1.0.89 – Chuyển `Vẽ hình` sang nút bật/tắt inline ngay cạnh `∑ Ký hiệu`\n- **Chuyển nút `Vẽ hình` sang thanh công cụ** cạnh `Telex / VNI / Thiết bị` và **`∑ Ký hiệu`** (mặc định ẩn, bấm để bật/tắt đồng bộ với thanh ký hiệu).\n- **Mở khung vẽ trực tiếp (inline)** thay vì popup che màn hình để học sinh vừa đọc đề bài vừa vẽ hình.\n- **Tự giữ lại nét vẽ nháp** khi ẩn rồi mở lại trong cùng câu hỏi; chỉ xóa khi bấm `Xóa bảng`, `Lưu hình vào bài` hoặc chuyển sang câu khác.",
     "isMandatory": false,
-    "fileSizeBytes": 18537282
+    "fileSizeBytes": 18537796
 }
