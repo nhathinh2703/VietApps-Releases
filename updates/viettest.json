@@ -1,12 +1,12 @@
 {
     "appId": "VietTest",
     "appName": "VietTest",
-    "version": "1.0.90",
+    "version": "1.0.91",
     "minRequiredVersion": "1.0.0",
     "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.90/VietTest_v1.0.90.zip",
-    "sha256": "F5DAA902B6219719EC40CBFDBCD473CF9D58B4F50666F9A329888B11AB7AEE4C",
-    "changelog": "### VietTest 1.0.90 – Gộp 2 chế độ tự luận (bật `Vẽ hình` trên `Gõ trên máy`) & tinh gọn header trang Chấm thi\n- **Gộp lựa chọn hình thức tự luận trên giao diện còn đúng 2 chế độ:** **`Gõ trên máy`** và **`Làm trên giấy`** (giữ nguyên enum cũ `Legacy / Photo / Mixed` trong CSDL để tương thích ngược 100% với các ca cũ).\n- **Mở nút `Vẽ hình` ngay trong chế độ `Gõ trên máy`** (cả giao diện lẫn backend `AcceptImages`), trong khi vẫn ẩn nút chụp ảnh điện thoại / QR / nạp tệp ảnh ngoài.\n- **Thu gọn header trang `Chấm thi` theo cụm phân cách bằng `|`** (cả chế độ theo ca lẫn toàn môn).\n- **Thêm 2 công tắc `PHÁCH` và `AI` ở đầu thanh công cụ (mặc định tắt cả hai)**:\n  - Chỉ khi bật **`PHÁCH`** mới hiện nút `Khóa phách nội bộ` / `Khóa phách Word` / `Khóa phách giấy`.\n  - Chỉ khi bật **`AI`** mới hiện các công cụ gợi ý AI (`Chấm AI`, `Duyệt AI`, `Kèm AI (Word)`, `Cấu hình AI`, `Xóa gợi ý`); mặc định tắt để AI chỉ đóng vai trò công cụ hỗ trợ nội bộ khi xuất Word gửi GV.",
+    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.91/VietTest_v1.0.91.zip",
+    "sha256": "F926FA03BEA43FDCC7E12E4D9C25F5BCC013D4093EE0F8B7AAF993D914BDA9F5",
+    "changelog": "### VietTest 1.0.91 – Theo dõi địa chỉ IP trong Coi thi, sửa cảnh báo nhầm đổi thiết bị & gộp nút Xuất khóa phách\n- **Hiển thị địa chỉ IP máy trạm trong trang `Coi thi`:** Bổ sung IP (đã chuẩn hóa bỏ tiền tố `::ffff:`) ở cả chế độ **Lưới máy** và cột **Địa chỉ IP** trong chế độ **Danh sách**; tự động gắn nhãn cảnh báo **`Trùng IP`** màu hổ phách khi nhiều thí sinh chưa nộp bài đang dùng chung cùng một địa chỉ IP trong ca.\n- **Ghi rõ `IP cũ → IP mới` khi đổi phiên đăng nhập:** Nhật ký giám sát và thông báo khóa phiên nay phân biệt rõ trường hợp **`Cùng IP đăng nhập lại`** (F5 / mở thêm tab / rớt mạng) với **`Đổi thiết bị (IP cũ → IP mới)`**, đồng thời lưu ngay `ClientIp` chuẩn hóa tại thời điểm đăng nhập (`ExamApiController` & `ExamHub`).\n- **Sửa lỗi báo nhầm \"đăng nhập ở máy khác\" trên máy thí sinh:** Chỉ kích hoạt màn hình khóa phiên `handleSessionReplaced` khi phản hồi HTTP `409` có cờ `sessionReplaced === true` (các xung đột trạng thái khác sẽ hiển thị cảnh báo phù hợp thay vì khóa nhầm).\n- **Chặn gửi trùng yêu cầu đăng nhập:** Thêm cờ `_loginInFlight` trong `doLogin` để bấm đúp hoặc nhấn Enter liên tiếp không tự tạo 2 lượt đăng nhập đè lên nhau.\n- **Gộp 3 nút khóa phách còn 1 nút `Xuất khóa phách`:** Hợp nhất `Khóa phách nội bộ`, `Khóa phách Word` và `Khóa phách giấy` trên trang `Chấm thi` (cả theo ca lẫn toàn môn) thành một nút duy nhất **`Xuất khóa phách`**.",
     "isMandatory": false,
-    "fileSizeBytes": 18539589
+    "fileSizeBytes": 18542298
 }
