@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.110",
+  "version": "1.0.111",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.110/VietTest_v1.0.110.zip",
-  "sha256": "E757A22C8AD73B516905D738B3F02171A65582D228576B4F4BE77721607C34EC",
-  "changelog": "### VietTest 1.0.110 – Gom gọn quản lý `Điểm ngoài` vào `Xuất gửi GV` / `Nhập điểm GV`\n- **Modal `Xuất gửi GV` / `Nhập điểm GV` (`TeacherExchangeModal`):**\n  - Hiển thị tiến độ **`Điểm ngoài`** ngay dưới tên môn (VD: `Nói: 28/30 (Thiếu 2)`) ở cả chế độ **Xuất** và **Nhập**.\n  - Thêm nút thao tác lẻ ngay trên dòng môn: **`Mẫu <Tên>`** (xuất riêng file Excel Điểm ngoài) và **`Excel <Tên>`** (nhập lẻ file Excel Điểm ngoài).\n  - Hiển thị cả **môn chỉ trắc nghiệm nhưng có cấu hình Điểm ngoài** trong `Nhập điểm GV` (`includeExternalOnly: true`) để không bỏ sót môn nào.\n  - Gộp **lưu trữ & `Lịch sử nhập điểm`**: cả Word, Excel tự luận giấy và Excel Điểm ngoài đều được sao lưu gốc + ghi biên nhận `BienNhanNhapDiem.csv` và `DoiChieuDiem.csv` chung một nơi (`PeriodArchivePaths.cs`).\n- **Trang `Chấm thi` (`GradingAndReportsView.razor`):**\n  - Gỡ nút **`Điểm ngoài`** trùng lặp trên thanh công cụ để gom toàn bộ giao/nhận file chấm của GV về đúng 2 nút **`Xuất gửi GV`** và **`Nhập điểm GV`**.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.111/VietTest_v1.0.111.zip",
+  "sha256": "8634BE4C6A1717F5BB214C2E6F3D15AB98D706AE4D43D283540B9DEEC31BCF2E",
+  "changelog": "### VietTest 1.0.111 – Tự động tách ca đề riêng (`HSKT`) khi phân câu chấm tự luận Word\n- **`TeacherExchange.ByTeam` (`TeacherExchange.cs`):** ngoài nhóm theo danh sách giám khảo, các gói Word tự luận giờ được tách thêm theo **cấu trúc câu tự luận thực tế** (`OriginalNumber`, `MaxScore`, mã băm `StemHtml`).\n- **Tác dụng:** các ca đề riêng như **`KHTN 6 · Ca HSKT`** tự tách thành 1 dòng độc lập trong `Xuất gửi GV` / `Nhập điểm GV`, không còn làm kẹt nút **`Phân câu`** của các ca đề chuẩn (`Ca 6A1, Ca 6A2...`).\n- **Kiểm thử:** bổ sung `CustomEssayShiftSplitsIntoSeparatePacketForDivision` (**412/412 đạt**).",
   "isMandatory": false,
-  "fileSizeBytes": 18619114
+  "fileSizeBytes": 18619457
 }
