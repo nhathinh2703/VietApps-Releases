@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.103",
+  "version": "1.0.104",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.103/VietTest_v1.0.103.zip",
-  "sha256": "9B4670E2A2AFD7338AA662D7E5541CF25C505933ED53EC3F05ADD035A37569AF",
-  "changelog": "### VietTest 1.0.103 – Mở khóa linh hoạt theo môn & kỳ thi khi đang chấm AI nền\n- **Khóa phạm vi theo môn / kỳ thi thay vì khóa toàn bộ giao diện:**\n  - Khi AI đang chạy chấm gợi ý ở một môn hoặc kỳ thi, thầy cô vẫn có thể chuyển bộ lọc `Kỳ thi` / `Môn` / `Ca`, xem điểm, mở `Tổng quan`, xuất gửi GV, nhập điểm GV, nhập `Điểm ngoài`, duyệt AI, rà soát `TL ngắn` hoặc chấm thủ công cho **các môn khác và các kỳ thi khác**.\n  - Hiển thị nhãn **`Đang chấm AI nền`** ở thanh công cụ `Chấm thi` và nút trạng thái **`AI đang chấm`** trên thanh điều hướng phụ để theo dõi tiến độ từ bất kỳ màn hình nào.\n  - **Trong cửa sổ `Xuất / Nhập điểm GV` (`TeacherExchangeModal`):** Các môn đang chạy AI được gắn nhãn **`Đang chấm AI`** và tạm khóa riêng từng dòng (chọn xuất, phân câu, phách, kèm AI, nhập điểm); các môn còn lại vẫn xuất/nhập bình thường.\n- **Giữ an toàn tuyệt đối cho dữ liệu đang chấm:**\n  - Vẫn khóa mọi thao tác ghi đè lên đúng môn đang chấm AI (`Chấm`, `Nhập điểm GV`, `Điểm ngoài`, `Duyệt AI`, `Xóa gợi ý`, `Đính chính Đ/S`, `Phúc khảo`, đổi cấu hình tự luận).\n  - Vẫn khóa thao tác chốt điểm, đóng/mở kỳ thi, xếp thi bù cho đúng kỳ đang chấm AI (`activeAiPeriodId`), cũng như đổi năm học / đổi CSDL / ghép phòng máy khi có tác vụ AI đang chạy.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.104/VietTest_v1.0.104.zip",
+  "sha256": "C15FDE94187F654BFBA77FF8EA641E573A6FE72097CDAA496F9C12785BA951BF",
+  "changelog": "### VietTest 1.0.104 – Chi tiết luồng AI, tách cooldown theo từng key, nâng cấp Hồ sơ & giao diện chọn kỳ thi\n- **Chấm AI thông minh & minh bạch hơn (`Tiến độ chấm toàn kỳ`):**\n  - Tách bộ điều tiết cooldown `429` và hạ tải AIMD **độc lập theo từng API key** (`keyCooldownUntilTicks[]`, `keyActiveLimits[]`): 1 key dính `429` không còn làm đứng các luồng của key còn lại.\n  - Bổ sung bảng **`Chi tiết luồng AI`** trong modal `Tiến độ chấm toàn kỳ`: hiển thị rõ trạng thái từng luồng (`Đang gọi AI`, `Tạm nghỉ 429`, `Hạ tải (chờ)`, `Nghỉ nhịp`, `Đã xong`, `Đã dừng`, `Lỗi gọi AI`), key tương ứng (đã che `••••XXXX`), câu đang chấm, bộ đếm `Xong / 429 / Lỗi`, hàng đợi và tốc độ **`câu/phút`**.\n- **Trang `Hồ sơ và lưu trữ`:**\n  - Tách trạng thái xoay (`Loading`) riêng theo từng nút thao tác (`Xem danh sách`, `Xuất Excel`, `Xuất Excel toàn kỳ`, `Báo cáo`, `Đóng kỳ`, `Xác nhận xếp ca`).\n  - Nâng cấp 6 thẻ KPI và bổ sung dải 4 ô thống kê tổng kết & đánh giá hiệu quả: số **học sinh vắng duy nhất** (kèm lượt vắng & thi bù), số môn/học sinh **tự luận trên máy**, **tự luận trên giấy**, **chỉ trắc nghiệm**, **bài thu tự động**, **Điểm ngoài**, **ĐTB** và tỷ lệ **≥ 5,0 / ≥ 8,0**.\n- **Trang `Chấm thi` & các combobox chọn kỳ thi:**\n  - Mở rộng ô chọn **Kỳ thi** trên trang `Chấm thi` (`165px → 290px`, dropdown `420px`) để đọc trọn tên kỳ thi.\n  - Bổ sung `Placeholder` cho các `VietAppsSelect` kiểu `Guid`, khắc phục triệt để lỗi hiển thị `00000000-0000-0000-0000-000000000000` thay bằng chữ **`Chọn kỳ thi`** / **`Chọn ca thi`**.",
   "isMandatory": false,
-  "fileSizeBytes": 18584651
+  "fileSizeBytes": 18600234
 }
