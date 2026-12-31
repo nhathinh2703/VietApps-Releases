@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.102",
+  "version": "1.0.103",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.102/VietTest_v1.0.102.zip",
-  "sha256": "1E67716A8CE10400CFB6D2B1C5C38446CB2693187344BFA0EB110D0EF903CB9B",
-  "changelog": "### VietTest 1.0.102 – Đổi tiêu đề cột `Gợi ý` & bổ sung cột điểm làm tròn 1 chữ số thập phân\n- **Trang `Chấm thi` (cả chế độ Toàn môn lẫn Theo ca):**\n  - Đổi tiêu đề cột **`Gợi ý AI`** / **`Gợi ý nháp`** thành **`Gợi ý`**.\n  - Bổ sung cột **`Làm tròn`** (`ScoreRounded`, định dạng **`0.0`** — luôn hiện 1 chữ số thập phân sau dấu phẩy) ngay cạnh cột `Tổng` ở chế độ Toàn môn.\n  - Chuẩn hóa định dạng cột **`Điểm làm tròn`** ở chế độ Theo ca từ `0.#` sang **`0.0`**.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.103/VietTest_v1.0.103.zip",
+  "sha256": "9B4670E2A2AFD7338AA662D7E5541CF25C505933ED53EC3F05ADD035A37569AF",
+  "changelog": "### VietTest 1.0.103 – Mở khóa linh hoạt theo môn & kỳ thi khi đang chấm AI nền\n- **Khóa phạm vi theo môn / kỳ thi thay vì khóa toàn bộ giao diện:**\n  - Khi AI đang chạy chấm gợi ý ở một môn hoặc kỳ thi, thầy cô vẫn có thể chuyển bộ lọc `Kỳ thi` / `Môn` / `Ca`, xem điểm, mở `Tổng quan`, xuất gửi GV, nhập điểm GV, nhập `Điểm ngoài`, duyệt AI, rà soát `TL ngắn` hoặc chấm thủ công cho **các môn khác và các kỳ thi khác**.\n  - Hiển thị nhãn **`Đang chấm AI nền`** ở thanh công cụ `Chấm thi` và nút trạng thái **`AI đang chấm`** trên thanh điều hướng phụ để theo dõi tiến độ từ bất kỳ màn hình nào.\n  - **Trong cửa sổ `Xuất / Nhập điểm GV` (`TeacherExchangeModal`):** Các môn đang chạy AI được gắn nhãn **`Đang chấm AI`** và tạm khóa riêng từng dòng (chọn xuất, phân câu, phách, kèm AI, nhập điểm); các môn còn lại vẫn xuất/nhập bình thường.\n- **Giữ an toàn tuyệt đối cho dữ liệu đang chấm:**\n  - Vẫn khóa mọi thao tác ghi đè lên đúng môn đang chấm AI (`Chấm`, `Nhập điểm GV`, `Điểm ngoài`, `Duyệt AI`, `Xóa gợi ý`, `Đính chính Đ/S`, `Phúc khảo`, đổi cấu hình tự luận).\n  - Vẫn khóa thao tác chốt điểm, đóng/mở kỳ thi, xếp thi bù cho đúng kỳ đang chấm AI (`activeAiPeriodId`), cũng như đổi năm học / đổi CSDL / ghép phòng máy khi có tác vụ AI đang chạy.",
   "isMandatory": false,
-  "fileSizeBytes": 18578815
+  "fileSizeBytes": 18584651
 }
