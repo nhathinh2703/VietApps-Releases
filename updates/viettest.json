@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.101",
+  "version": "1.0.102",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.101/VietTest_v1.0.101.zip",
-  "sha256": "ED044B198D19BC0199F24260DA988CF7A83E7F8A7D1CB642AB2F7CD277CAEDC0",
-  "changelog": "### VietTest 1.0.101 – Bỏ qua bản `InProgress` cũ từ phòng nguồn khi máy chính đã thu xong\n- **Sửa chặn nhầm khi ghép tệp nguồn còn bản chưa chốt cũ (`RoomDraft.cs`):** Nếu máy nguồn (`PM1`) vẫn giữ một bài ở trạng thái `InProgress` / `Disconnected` (bản sao CSDL cũ trước khi thu) **mà máy chính (`PM2`) đã có cùng mã bài (`ExamId`) ở trạng thái `Submitted` / `ForceSubmitted` với số câu đã làm bằng hoặc nhiều hơn**, phần mềm sẽ cảnh báo và giữ nguyên bản đã thu trên máy chính thay vì chặn cả lần ghép.\n- Vẫn **chặn cứng** mọi trường hợp máy chính chưa thu bài đó hoặc máy nguồn có nhiều câu trả lời hơn máy chính.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.102/VietTest_v1.0.102.zip",
+  "sha256": "1E67716A8CE10400CFB6D2B1C5C38446CB2693187344BFA0EB110D0EF903CB9B",
+  "changelog": "### VietTest 1.0.102 – Đổi tiêu đề cột `Gợi ý` & bổ sung cột điểm làm tròn 1 chữ số thập phân\n- **Trang `Chấm thi` (cả chế độ Toàn môn lẫn Theo ca):**\n  - Đổi tiêu đề cột **`Gợi ý AI`** / **`Gợi ý nháp`** thành **`Gợi ý`**.\n  - Bổ sung cột **`Làm tròn`** (`ScoreRounded`, định dạng **`0.0`** — luôn hiện 1 chữ số thập phân sau dấu phẩy) ngay cạnh cột `Tổng` ở chế độ Toàn môn.\n  - Chuẩn hóa định dạng cột **`Điểm làm tròn`** ở chế độ Theo ca từ `0.#` sang **`0.0`**.",
   "isMandatory": false,
-  "fileSizeBytes": 18578483
+  "fileSizeBytes": 18578815
 }
