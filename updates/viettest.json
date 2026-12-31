@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.109",
+  "version": "1.0.110",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.109/VietTest_v1.0.109.zip",
-  "sha256": "008A40D5BDEB5639CC949DF505B139682FA0CBC99A9BD62FEA4DDB8B7973F2F2",
-  "changelog": "### VietTest 1.0.109 – Làm rõ ghi chú đính chính PA1 (lặp ý `c`, công nhận ý `d`) ở cả 3 nơi xem lại bài\n- **Đồng bộ hiển thị trên 3 nơi xem lại bài làm (giữ nguyên bài gốc của học sinh):**\n  1. **Trong VietTest (`StudentExamReviewModal.razor`):** hiển thị rõ hộp thông báo *\"Đề phát lặp ý c (chỉ tính 1 lần). Công nhận ý d do lỗi đề. Điểm câu trước điều chỉnh: X → sau điều chỉnh: Y\"*; dòng thứ 4 gắn nhãn trung tính **`Lặp ý c (không chấm đúp) · Đã công nhận ý d`** thay vì hiện dấu `✓`/`✗`.\n  2. **Phiếu bài làm HTML/PDF (`ExamReportService.cs`):** bổ sung hộp giải thích PA1 và nhãn trung tính ở dòng thứ 4 tương tự.\n  3. **Trang HS xem lại bài qua LAN/Web (`ExamApiController.cs` + `index.html`):** trả `scoreBeforeDuplicateCredit` *(chỉ khi được phép xem điểm)* và hiển thị đầy đủ ghi chú + nhãn trung tính cho dòng thứ 4.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.110/VietTest_v1.0.110.zip",
+  "sha256": "E757A22C8AD73B516905D738B3F02171A65582D228576B4F4BE77721607C34EC",
+  "changelog": "### VietTest 1.0.110 – Gom gọn quản lý `Điểm ngoài` vào `Xuất gửi GV` / `Nhập điểm GV`\n- **Modal `Xuất gửi GV` / `Nhập điểm GV` (`TeacherExchangeModal`):**\n  - Hiển thị tiến độ **`Điểm ngoài`** ngay dưới tên môn (VD: `Nói: 28/30 (Thiếu 2)`) ở cả chế độ **Xuất** và **Nhập**.\n  - Thêm nút thao tác lẻ ngay trên dòng môn: **`Mẫu <Tên>`** (xuất riêng file Excel Điểm ngoài) và **`Excel <Tên>`** (nhập lẻ file Excel Điểm ngoài).\n  - Hiển thị cả **môn chỉ trắc nghiệm nhưng có cấu hình Điểm ngoài** trong `Nhập điểm GV` (`includeExternalOnly: true`) để không bỏ sót môn nào.\n  - Gộp **lưu trữ & `Lịch sử nhập điểm`**: cả Word, Excel tự luận giấy và Excel Điểm ngoài đều được sao lưu gốc + ghi biên nhận `BienNhanNhapDiem.csv` và `DoiChieuDiem.csv` chung một nơi (`PeriodArchivePaths.cs`).\n- **Trang `Chấm thi` (`GradingAndReportsView.razor`):**\n  - Gỡ nút **`Điểm ngoài`** trùng lặp trên thanh công cụ để gom toàn bộ giao/nhận file chấm của GV về đúng 2 nút **`Xuất gửi GV`** và **`Nhập điểm GV`**.",
   "isMandatory": false,
-  "fileSizeBytes": 18614193
+  "fileSizeBytes": 18619114
 }
