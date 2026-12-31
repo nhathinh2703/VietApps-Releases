@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.107",
+  "version": "1.0.108",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.107/VietTest_v1.0.107.zip",
-  "sha256": "23A5348252C637D86C0B818B42C6D05CA5CD6DC25DA638F49187995D49AB5297",
-  "changelog": "### VietTest 1.0.107 – Bỏ chữ `AI` trên toàn bộ phiếu chấm tự luận & báo cáo HTML (`Gợi ý` / `Nhận xét`)\n- **Đồng bộ ngôn ngữ trung lập trên phiếu chấm gửi GV & báo cáo:**\n  - **Word bảng gọn (`EssayReviewDocxService.Compact.cs`):** đổi tiêu đề cột `AI gợi ý` → **`Gợi ý`**, dòng `Nhận xét AI:` → **`Nhận xét:`**, cập nhật hướng dẫn đầu trang.\n  - **Word chi tiết (`EssayReviewDocxService.cs`):** đổi `Điểm AI` → **`Gợi ý`** (khi tắt gợi ý: `Ghi chú`), `Gợi ý AI tham khảo:` → **`Gợi ý tham khảo:`**.\n  - **Excel phiếu duyệt tự luận (`StudentExcelService.cs`):** đổi `Điểm AI` → **`Gợi ý`**, `Nhận xét AI` → **`Nhận xét`**.\n  - **Báo cáo HTML (`ExamReportService.cs`):** đổi `🤖 AI đề xuất:` → **`Gợi ý:`**, `🤖 Nhận xét AI:` → **`Nhận xét:`**.\n  - **Màn hình xem trước khi nhập (`EssayWordImportPreview.razor`, `TeacherExchangeModal.razor`):** đổi `AI gợi ý` → **`Gợi ý`**.\n- **Tương thích hoàn toàn mẫu cũ:**\n  - Hàm `IsHintColumnHeader` nhận diện cả cột cũ (`AI gợi ý` / `Điểm AI`) lẫn cột mới (`Gợi ý`) khi nhập lại tệp Word/Excel đã xuất trước đây.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.108/VietTest_v1.0.108.zip",
+  "sha256": "42D6AA1307A52A0EAC6C4EE3881473AD17B7DE192AAAC2CF0F8E27996132304F",
+  "changelog": "### VietTest 1.0.108 – Đưa cột `Ngày sinh` sau `Họ và tên`, cho phép nhập bảng Excel thiếu bài thi bù & tô đỏ `Chờ duyệt`\n- **Bảng Excel tự luận giấy (`PaperScoreSheet.cs`):**\n  - Xuất mẫu mới **`VT.P3`** đặt cột **`Ngày sinh`** ngay sau **`Họ và tên`** (`STT | SBD | Họ và tên | Ngày sinh | Lớp | ...`), vẫn hỗ trợ đọc nguyên vẹn các tệp cũ **`VT.P2`** (như file Toán 7 hiện tại) và **`v1`**.\n  - **Cho phép nhập từng phần khi phát sinh ca thi bù sau lúc xuất:** thay vì chặn cứng cả bảng khi `số dòng < tổng bài hiện tại`, hệ thống nhập an toàn toàn bộ bài khớp trong tệp và **hiển thị cảnh báo rõ danh sách các bài mới chưa có trong tệp** tại `PaperScorePreview` và `TeacherExchangeModal`.\n- **Trang `Chấm thi` (`GradingAndReportsView.razor`):**\n  - Đổi chữ **`Chờ duyệt`** sang màu **đỏ đậm** (`text-rose-600 font-semibold`) để dễ nhận biết ngay các bài còn sót.",
   "isMandatory": false,
-  "fileSizeBytes": 18610623
+  "fileSizeBytes": 18612317
 }
