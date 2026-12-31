@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.100",
+  "version": "1.0.101",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.100/VietTest_v1.0.100.zip",
-  "sha256": "44381187447FFAB4DE3C26ABA90B6EE093DC274ED7620AE3AD4676FA12E93EB4",
-  "changelog": "### VietTest 1.0.100 – Sửa chặn nhầm khi ghép ca đã chấm AI/GV & vá 3 lỗi bù giờ phòng thi\n- **Sửa lỗi báo nhầm *\"có hai bài khác nhau\"* khi ghép phòng (`RoomDraft.Papers`):** Trước đây khi máy 0 đã chạy gợi ý AI, gắn phách hoặc nhập điểm GV cho một ca cũ thì bản sao PM1/PM2 chưa có các trường đó bị chặn không cho ghép ca mới. Nay bổ sung `SubmissionFingerprint` chỉ đối chiếu bài làm gốc của học sinh (đáp án, hình ảnh, giờ nộp, điểm máy, chữ ký, vi phạm) — vẫn **chặn cứng** mọi khác biệt thực ở bài làm gốc, đồng thời giữ nguyên 100% kết quả AI & điểm GV trên máy 0.\n- **Vá lỗi đồng hồ thí sinh tự thu bài sớm dù đã bù giờ (`index.html`):** `startTimer` nay đọc/trừ trực tiếp `examData.remainingSeconds` thay vì biến cục bộ `rem`, nên khi giám thị bấm `Bù giờ`, thời gian cộng thêm có hiệu lực ngay lập tức mà không cần `F5`.\n- **Bỏ cộng đúp `ExtendedMinutes` hiển thị trên máy giám thị** (`MainApp.ShiftExports.cs`).\n- **Gửi `OnTimeExtended` đúng thí sinh của ca đang bù giờ** thay vì `Clients.All` (`LanServerService.cs`).",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.101/VietTest_v1.0.101.zip",
+  "sha256": "ED044B198D19BC0199F24260DA988CF7A83E7F8A7D1CB642AB2F7CD277CAEDC0",
+  "changelog": "### VietTest 1.0.101 – Bỏ qua bản `InProgress` cũ từ phòng nguồn khi máy chính đã thu xong\n- **Sửa chặn nhầm khi ghép tệp nguồn còn bản chưa chốt cũ (`RoomDraft.cs`):** Nếu máy nguồn (`PM1`) vẫn giữ một bài ở trạng thái `InProgress` / `Disconnected` (bản sao CSDL cũ trước khi thu) **mà máy chính (`PM2`) đã có cùng mã bài (`ExamId`) ở trạng thái `Submitted` / `ForceSubmitted` với số câu đã làm bằng hoặc nhiều hơn**, phần mềm sẽ cảnh báo và giữ nguyên bản đã thu trên máy chính thay vì chặn cả lần ghép.\n- Vẫn **chặn cứng** mọi trường hợp máy chính chưa thu bài đó hoặc máy nguồn có nhiều câu trả lời hơn máy chính.",
   "isMandatory": false,
-  "fileSizeBytes": 18578425
+  "fileSizeBytes": 18578483
 }
