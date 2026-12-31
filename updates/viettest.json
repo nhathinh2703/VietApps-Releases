@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.99",
+  "version": "1.0.100",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.99/VietTest_v1.0.99.zip",
-  "sha256": "12674B1FB61CFAF5393E98899D94995E27046274B7C2B63CB80AF105E81521F3",
-  "changelog": "VietTest 1.0.99 – Phân công giám khảo theo câu tự luận\n- Trong Chấm thi → Xuất gửi GV, chọn Phân câu để giao từng câu cho giám khảo. Có thể áp dụng cho các khối cùng môn, cùng nhóm giám khảo và cùng số câu gốc.\n- Xuất Word riêng cho từng giám khảo, chỉ gồm phần được giao. Hỗ trợ số phách và điểm AI gợi ý.\n- Nhập từng tệp hoặc nhiều tệp cùng lúc, theo dõi tiến độ từng giám khảo và lưu các tệp gốc.\n- Lưu phân công trên máy xuất và dùng máy đó để nhập điểm. Cập nhật sau khi đóng ca và kết thúc chấm AI.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.100/VietTest_v1.0.100.zip",
+  "sha256": "44381187447FFAB4DE3C26ABA90B6EE093DC274ED7620AE3AD4676FA12E93EB4",
+  "changelog": "### VietTest 1.0.100 – Sửa chặn nhầm khi ghép ca đã chấm AI/GV & vá 3 lỗi bù giờ phòng thi\n- **Sửa lỗi báo nhầm *\"có hai bài khác nhau\"* khi ghép phòng (`RoomDraft.Papers`):** Trước đây khi máy 0 đã chạy gợi ý AI, gắn phách hoặc nhập điểm GV cho một ca cũ thì bản sao PM1/PM2 chưa có các trường đó bị chặn không cho ghép ca mới. Nay bổ sung `SubmissionFingerprint` chỉ đối chiếu bài làm gốc của học sinh (đáp án, hình ảnh, giờ nộp, điểm máy, chữ ký, vi phạm) — vẫn **chặn cứng** mọi khác biệt thực ở bài làm gốc, đồng thời giữ nguyên 100% kết quả AI & điểm GV trên máy 0.\n- **Vá lỗi đồng hồ thí sinh tự thu bài sớm dù đã bù giờ (`index.html`):** `startTimer` nay đọc/trừ trực tiếp `examData.remainingSeconds` thay vì biến cục bộ `rem`, nên khi giám thị bấm `Bù giờ`, thời gian cộng thêm có hiệu lực ngay lập tức mà không cần `F5`.\n- **Bỏ cộng đúp `ExtendedMinutes` hiển thị trên máy giám thị** (`MainApp.ShiftExports.cs`).\n- **Gửi `OnTimeExtended` đúng thí sinh của ca đang bù giờ** thay vì `Clients.All` (`LanServerService.cs`).",
   "isMandatory": false,
-  "fileSizeBytes": 19063207
+  "fileSizeBytes": 18578425
 }
