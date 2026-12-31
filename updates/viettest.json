@@ -1,12 +1,12 @@
 {
-    "appId": "VietTest",
-    "appName": "VietTest",
-    "version": "1.0.95",
-    "minRequiredVersion": "1.0.0",
-    "releaseDate": "2026-12-30",
-    "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.95/VietTest_v1.0.95.zip",
-    "sha256": "07D71DE66EB2A4FE4D93764BB6F5490AF1892B2061AB9AB99660D13B08466580",
-    "changelog": "### VietTest 1.0.95 – Xuất/Nhập kèm Excel Điểm ngoài không dấu & gom 1 tầng thanh công cụ Chấm thi\n- **Tự động xuất kèm file Excel Điểm ngoài (`Diem<TenKhongDau>_<MaMon>_<GV>.xlsx`):** Khi bấm **`Xuất gửi GV`** với môn có điểm thành phần ngoài (ví dụ `\"Phần Nói\"` → `DiemPhanNoi_N110_VoHaPhuongNgan.xlsx`), phần mềm tự động đặt đúng file Excel đó ngay cạnh tệp chấm tự luận trong thư mục `01_GuiGV\\<TenGV>\\` và ghi nhận trong `TheoDoiChamThi.xlsx`.\n- **Hiển thị sẵn điểm đã chấm:** File Excel Điểm ngoài đã cộng sẵn điểm TN + tự luận đã nhập GV (nếu có) và điểm ngoài đã lưu trước đó, đổi tiêu đề cột F thành **`TN + Tự luận`** khi môn có câu tự luận để GV chỉ việc điền thêm phần điểm ngoài.\n- **Nhập gộp 1 lượt trong `Nhập điểm GV`:** Khi chọn thư mục/nhiều tệp trả lại, `TeacherExchange` tự nhận diện tệp `Diem*.xlsx` (`VT.ExtScore.1`), xem trước chung cùng tệp Word/Excel tự luận và lưu đồng bộ 1 lần.\n- **Gom tầng `PHÁCH` / `AI` và tầng `Gửi điểm` trên trang `Chấm thi` thành 1 tầng duy nhất:** Bố trí gọn hơn, bỏ dòng chữ nhắc thừa, chuyển bộ lọc **Lớp / Trạng thái / Tìm SBD** ở chế độ Toàn môn xuống ngay thanh tiêu đề bảng để xem được nhiều dòng bài thi hơn.",
-    "isMandatory": false,
-    "fileSizeBytes": 18554601
+  "appId": "VietTest",
+  "appName": "VietTest",
+  "version": "1.0.96",
+  "minRequiredVersion": "1.0.0",
+  "releaseDate": "2026-12-31",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.96/VietTest_v1.0.96.zip",
+  "sha256": "C4E8CEF41C3418904DCD7F14D33A79B3195D8EBB8C8055DF0EC04C66075336AE",
+  "changelog": "VietTest 1.0.96 – Mở ca và theo dõi lỗi\n- Chuẩn bị đủ bài trước khi đưa ca mới lên mạng LAN. Nếu tạo đề bị gián đoạn, giữ danh sách bài cũ để có thể thử lại.\n- Ghi các bước mở ca, lỗi khôi phục, lỗi hộp thoại hệ thống và kết quả lưu lại trong VietTestMonitor.\n- Cảnh báo giám thị khi lưu trạng thái ca thất bại lần hai.\n- Chỉ cập nhật sau khi thu đủ bài và kết thúc các ca đang mở.",
+  "isMandatory": false,
+  "fileSizeBytes": 19043478
 }
