@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.97/VietTest_v1.0.97.zip",
-  "sha256": "404E56E3561AC60C23E6188EAEE5FEB69535B9E4E3487E0CF1780A8D1B837AC2",
-  "changelog": "VietTest 1.0.97 – Chuẩn hóa các mẫu Excel\n- Tự căn độ rộng cột và chiều cao hàng theo nội dung. Các ô dài tự xuống dòng để bảng dễ đọc.\n- Căn giữa theo chiều dọc, bỏ nút lọc trên hàng tiêu đề và giữ các hàng đã cố định khi cuộn.\n- Giữ công thức tính điểm và các cột ẩn phục vụ nhập điểm giáo viên.\n- Áp dụng khi xuất tệp mới. Vui lòng cập nhật sau khi đóng ca thi.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.98/VietTest_v1.0.98.zip",
+  "sha256": "9B4CCF6FB761E8D9B9B5254D1CC08822A2D5CCEFC38AAB9707D3A11AD297BEBA",
+  "changelog": "VietTest 1.0.98 – Tắt âm báo khi thi nghe\n- Trên trang Coi thi, bấm Âm báo để tắt tiếng cảnh báo cho tất cả ca trên máy chủ. Cảnh báo trên màn hình và nhật ký vẫn hoạt động. Âm báo tự bật lại sau khi đóng hết ca.\n- Kiểm tra bài chưa thu trong CSDL trước khi đóng ca. Khi ghép phòng, thông báo rõ môn, ca, SBD và số câu đã lưu nếu có bài chưa chốt.\n- Khi đối chiếu đề, bỏ qua khác biệt chỉ nằm ở cảnh báo nhận dạng.\n- Cập nhật sau khi đã thu đủ bài và đóng ca thi.",
   "isMandatory": false,
-  "fileSizeBytes": 19045516
+  "fileSizeBytes": 19046797
 }
