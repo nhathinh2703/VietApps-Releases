@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.104",
+  "version": "1.0.105",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.104/VietTest_v1.0.104.zip",
-  "sha256": "C15FDE94187F654BFBA77FF8EA641E573A6FE72097CDAA496F9C12785BA951BF",
-  "changelog": "### VietTest 1.0.104 – Chi tiết luồng AI, tách cooldown theo từng key, nâng cấp Hồ sơ & giao diện chọn kỳ thi\n- **Chấm AI thông minh & minh bạch hơn (`Tiến độ chấm toàn kỳ`):**\n  - Tách bộ điều tiết cooldown `429` và hạ tải AIMD **độc lập theo từng API key** (`keyCooldownUntilTicks[]`, `keyActiveLimits[]`): 1 key dính `429` không còn làm đứng các luồng của key còn lại.\n  - Bổ sung bảng **`Chi tiết luồng AI`** trong modal `Tiến độ chấm toàn kỳ`: hiển thị rõ trạng thái từng luồng (`Đang gọi AI`, `Tạm nghỉ 429`, `Hạ tải (chờ)`, `Nghỉ nhịp`, `Đã xong`, `Đã dừng`, `Lỗi gọi AI`), key tương ứng (đã che `••••XXXX`), câu đang chấm, bộ đếm `Xong / 429 / Lỗi`, hàng đợi và tốc độ **`câu/phút`**.\n- **Trang `Hồ sơ và lưu trữ`:**\n  - Tách trạng thái xoay (`Loading`) riêng theo từng nút thao tác (`Xem danh sách`, `Xuất Excel`, `Xuất Excel toàn kỳ`, `Báo cáo`, `Đóng kỳ`, `Xác nhận xếp ca`).\n  - Nâng cấp 6 thẻ KPI và bổ sung dải 4 ô thống kê tổng kết & đánh giá hiệu quả: số **học sinh vắng duy nhất** (kèm lượt vắng & thi bù), số môn/học sinh **tự luận trên máy**, **tự luận trên giấy**, **chỉ trắc nghiệm**, **bài thu tự động**, **Điểm ngoài**, **ĐTB** và tỷ lệ **≥ 5,0 / ≥ 8,0**.\n- **Trang `Chấm thi` & các combobox chọn kỳ thi:**\n  - Mở rộng ô chọn **Kỳ thi** trên trang `Chấm thi` (`165px → 290px`, dropdown `420px`) để đọc trọn tên kỳ thi.\n  - Bổ sung `Placeholder` cho các `VietAppsSelect` kiểu `Guid`, khắc phục triệt để lỗi hiển thị `00000000-0000-0000-0000-000000000000` thay bằng chữ **`Chọn kỳ thi`** / **`Chọn ca thi`**.",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.105/VietTest_v1.0.105.zip",
+  "sha256": "FD4B6642DEFF212573ED0EF4606D7DECEAA932500740A5AA91CB8D3B41DF9978",
+  "changelog": "### VietTest 1.0.105 – Sửa treo luồng AI sau `429`, đồng nhất thẻ thống kê Hồ sơ & hiển thị tên môn đầy đủ khi nhập điểm GV\n- **Chấm AI (`MainApp.AiGrading.cs`):**\n  - **Sửa lỗi luồng phụ treo vô hạn ở `Hạ tải (chờ)` sau `429`:** Thay cơ chế giữ chỗ theo `slotInKey` cố định bằng **bộ cấp slot động `keyActiveHolders[]`** (nhả slot trước khi ngủ cooldown `429` và trong `finally`), đảm bảo bất kỳ luồng nào còn sống cũng tự nhận việc ngay khi trống.\n  - Giảm ngưỡng tự phục hồi hạn mức luồng của từng key từ `8` → **`6` câu thành công liên tiếp**.\n- **Trang `Hồ sơ và lưu trữ`:**\n  - Đồng nhất toàn bộ **10 thẻ thống kê `<VietAppsStatCard>`** theo lưới **5 × 2**, bổ sung icon xem chi tiết (`fa-regular fa-eye`) và modal drill-down cho `Vắng thi`, `Tự luận trên máy`, `Tự luận trên giấy`, `Chỉ trắc nghiệm`, và `Tổng kết điểm`.\n  - Trong modal `Danh sách vắng`: bổ sung chỉ dẫn **`Theo học sinh` → `Theo lượt (SBD)`** và hiển thị rõ lý do trong cột `Thi bù` (`Cần rà soát` / `Đã xếp ca` / `Kỳ đã đóng` / `Đã chốt điểm`) bên cạnh nút **`Xếp ca`**.\n- **Modal `Nhập điểm giáo viên` (`TeacherExchangeModal`):**\n  - Hiển thị đầy đủ dạng **`HO11 - Hóa học 11`** ở bảng danh sách môn nhập, bảng xem trước tệp nhập và cảnh báo bài tạm bỏ qua (giữ gọn mã ở bảng `Xuất` 8 cột kèm tooltip đầy đủ).",
   "isMandatory": false,
-  "fileSizeBytes": 18600234
+  "fileSizeBytes": 18610467
 }
