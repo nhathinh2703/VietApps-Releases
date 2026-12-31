@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.111",
+  "version": "1.0.112",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.111/VietTest_v1.0.111.zip",
-  "sha256": "8634BE4C6A1717F5BB214C2E6F3D15AB98D706AE4D43D283540B9DEEC31BCF2E",
-  "changelog": "### VietTest 1.0.111 – Tự động tách ca đề riêng (`HSKT`) khi phân câu chấm tự luận Word\n- **`TeacherExchange.ByTeam` (`TeacherExchange.cs`):** ngoài nhóm theo danh sách giám khảo, các gói Word tự luận giờ được tách thêm theo **cấu trúc câu tự luận thực tế** (`OriginalNumber`, `MaxScore`, mã băm `StemHtml`).\n- **Tác dụng:** các ca đề riêng như **`KHTN 6 · Ca HSKT`** tự tách thành 1 dòng độc lập trong `Xuất gửi GV` / `Nhập điểm GV`, không còn làm kẹt nút **`Phân câu`** của các ca đề chuẩn (`Ca 6A1, Ca 6A2...`).\n- **Kiểm thử:** bổ sung `CustomEssayShiftSplitsIntoSeparatePacketForDivision` (**412/412 đạt**).",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.112/VietTest_v1.0.112.zip",
+  "sha256": "8AAE3E8D426DCE47E11FF7172EA860D754D7F7EEE3B346E559B512C0930A1D0E",
+  "changelog": "### VietTest 1.0.112 – Phân biệt học sinh `Đang học` / `Nghỉ học` trong `Vắng thi` & gỡ nhanh an toàn\n- **Đối chiếu trực tiếp từ Trang Thí sinh (`Student.IsActive`):**\n  - Thẻ **`Vắng thi`** tại trang **Hồ sơ** ghi rõ số em **`đang học`** vs **`nghỉ học`** (VD: `12 HS · 8 đang học · 4 nghỉ học`).\n  - Modal **`Danh sách vắng`** bổ sung cột/badge **`Tình trạng`** (`Đang học` / `Nghỉ học`) cùng bộ lọc nhanh: **Tất cả · Đang học (cần thi bù) · Nghỉ học**.\n  - **Khóa nút `Xếp ca` thi bù** đối với học sinh đã nghỉ học (cả trên giao diện lẫn tầng CSDL `AssignMakeupAsync`).\n  - Xuất **Excel `Vắng thi`** bổ sung cột **`Tình trạng`** ở cả sheet `Vắng thi` và `Theo học sinh`.\n- **Gỡ nhanh hàng loạt an toàn (`Gỡ HS nghỉ học`):**\n  - Hỗ trợ chọn từng em (checkbox ở tab `Theo học sinh`) hoặc gỡ tất cả học sinh `Nghỉ học`.\n  - **4 chốt an toàn:** chỉ gỡ khỏi ca chưa hề mở bài/chưa nộp *(giữ nguyên 100% các môn đã nộp trước khi nghỉ)*, bỏ qua ca đang mở, chặn khi kỳ đã khóa/đóng, **hiện bảng xem trước & tự sao lưu CSDL** trước khi thực hiện.\n- **Kiểm thử:** bổ sung `InactiveStudentsMarkedAndSafelyRemovedOnlyFromUnstartedShifts` (**413/413 đạt**).",
   "isMandatory": false,
-  "fileSizeBytes": 18619457
+  "fileSizeBytes": 18637095
 }
