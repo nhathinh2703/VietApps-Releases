@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.105",
+  "version": "1.0.106",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.105/VietTest_v1.0.105.zip",
-  "sha256": "FD4B6642DEFF212573ED0EF4606D7DECEAA932500740A5AA91CB8D3B41DF9978",
-  "changelog": "### VietTest 1.0.105 – Sửa treo luồng AI sau `429`, đồng nhất thẻ thống kê Hồ sơ & hiển thị tên môn đầy đủ khi nhập điểm GV\n- **Chấm AI (`MainApp.AiGrading.cs`):**\n  - **Sửa lỗi luồng phụ treo vô hạn ở `Hạ tải (chờ)` sau `429`:** Thay cơ chế giữ chỗ theo `slotInKey` cố định bằng **bộ cấp slot động `keyActiveHolders[]`** (nhả slot trước khi ngủ cooldown `429` và trong `finally`), đảm bảo bất kỳ luồng nào còn sống cũng tự nhận việc ngay khi trống.\n  - Giảm ngưỡng tự phục hồi hạn mức luồng của từng key từ `8` → **`6` câu thành công liên tiếp**.\n- **Trang `Hồ sơ và lưu trữ`:**\n  - Đồng nhất toàn bộ **10 thẻ thống kê `<VietAppsStatCard>`** theo lưới **5 × 2**, bổ sung icon xem chi tiết (`fa-regular fa-eye`) và modal drill-down cho `Vắng thi`, `Tự luận trên máy`, `Tự luận trên giấy`, `Chỉ trắc nghiệm`, và `Tổng kết điểm`.\n  - Trong modal `Danh sách vắng`: bổ sung chỉ dẫn **`Theo học sinh` → `Theo lượt (SBD)`** và hiển thị rõ lý do trong cột `Thi bù` (`Cần rà soát` / `Đã xếp ca` / `Kỳ đã đóng` / `Đã chốt điểm`) bên cạnh nút **`Xếp ca`**.\n- **Modal `Nhập điểm giáo viên` (`TeacherExchangeModal`):**\n  - Hiển thị đầy đủ dạng **`HO11 - Hóa học 11`** ở bảng danh sách môn nhập, bảng xem trước tệp nhập và cảnh báo bài tạm bỏ qua (giữ gọn mã ở bảng `Xuất` 8 cột kèm tooltip đầy đủ).",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.106/VietTest_v1.0.106.zip",
+  "sha256": "D2B74F9241E3F020421FFD5B8BD8CA09B0BC150AD367ECAA4B5BB01558D4DE16",
+  "changelog": "### VietTest 1.0.106 – Đổi nhãn & hiện sẵn nút `Duyệt theo gợi ý`, thêm dấu `-` tách mã môn và khối\n- **Trang `Chấm thi` (`GradingAndReportsView.razor`):**\n  - Đổi tên nút `Duyệt AI` thành **`Duyệt theo gợi ý`** cho rõ nghĩa.\n  - Tự động hiển thị nút **`Duyệt theo gợi ý`** ở cả chế độ *Theo ca* và *Toàn môn* khi môn/ca đã có gợi ý chấm sẵn (không bắt buộc bật công tắc `AI`).\n- **Hiển thị rõ ràng mã môn kèm khối (`TeacherExchange.cs`):**\n  - Tự động chèn dấu **`-`** giữa mã môn và khối khi hiển thị gói chấm gửi/nhập giáo viên (ví dụ: `N1` + `6` → **`N1-6`**, `N1` + `10` → **`N1-10`**, `HO` + `11` → **`HO-11`**, `SU` + `10` → **`SU-10`**).\n  - Trong modal `Nhập điểm giáo viên` hiển thị dạng **`N1-6 - Tiếng Anh 6`** dễ đọc hơn hẳn `N16`.\n- **Tương thích ngược an toàn:**\n  - Giữ nguyên `SubjectCode` trong CSDL, giữ nguyên tiền tố mã phách (`N16-001`, `SU10-003`) và giữ nguyên định dạng tên tệp ASCII (`BangDiem_HO10_`, `CanCham_SU10_`).",
   "isMandatory": false,
-  "fileSizeBytes": 18610467
+  "fileSizeBytes": 18610687
 }
