@@ -1,12 +1,12 @@
 {
   "appId": "VietTest",
   "appName": "VietTest",
-  "version": "1.0.106",
+  "version": "1.0.107",
   "minRequiredVersion": "1.0.0",
   "releaseDate": "2026-12-31",
-  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.106/VietTest_v1.0.106.zip",
-  "sha256": "D2B74F9241E3F020421FFD5B8BD8CA09B0BC150AD367ECAA4B5BB01558D4DE16",
-  "changelog": "### VietTest 1.0.106 – Đổi nhãn & hiện sẵn nút `Duyệt theo gợi ý`, thêm dấu `-` tách mã môn và khối\n- **Trang `Chấm thi` (`GradingAndReportsView.razor`):**\n  - Đổi tên nút `Duyệt AI` thành **`Duyệt theo gợi ý`** cho rõ nghĩa.\n  - Tự động hiển thị nút **`Duyệt theo gợi ý`** ở cả chế độ *Theo ca* và *Toàn môn* khi môn/ca đã có gợi ý chấm sẵn (không bắt buộc bật công tắc `AI`).\n- **Hiển thị rõ ràng mã môn kèm khối (`TeacherExchange.cs`):**\n  - Tự động chèn dấu **`-`** giữa mã môn và khối khi hiển thị gói chấm gửi/nhập giáo viên (ví dụ: `N1` + `6` → **`N1-6`**, `N1` + `10` → **`N1-10`**, `HO` + `11` → **`HO-11`**, `SU` + `10` → **`SU-10`**).\n  - Trong modal `Nhập điểm giáo viên` hiển thị dạng **`N1-6 - Tiếng Anh 6`** dễ đọc hơn hẳn `N16`.\n- **Tương thích ngược an toàn:**\n  - Giữ nguyên `SubjectCode` trong CSDL, giữ nguyên tiền tố mã phách (`N16-001`, `SU10-003`) và giữ nguyên định dạng tên tệp ASCII (`BangDiem_HO10_`, `CanCham_SU10_`).",
+  "downloadUrl": "https://github.com/nhathinh2703/VietApps-Releases/releases/download/viettest-v1.0.107/VietTest_v1.0.107.zip",
+  "sha256": "23A5348252C637D86C0B818B42C6D05CA5CD6DC25DA638F49187995D49AB5297",
+  "changelog": "### VietTest 1.0.107 – Bỏ chữ `AI` trên toàn bộ phiếu chấm tự luận & báo cáo HTML (`Gợi ý` / `Nhận xét`)\n- **Đồng bộ ngôn ngữ trung lập trên phiếu chấm gửi GV & báo cáo:**\n  - **Word bảng gọn (`EssayReviewDocxService.Compact.cs`):** đổi tiêu đề cột `AI gợi ý` → **`Gợi ý`**, dòng `Nhận xét AI:` → **`Nhận xét:`**, cập nhật hướng dẫn đầu trang.\n  - **Word chi tiết (`EssayReviewDocxService.cs`):** đổi `Điểm AI` → **`Gợi ý`** (khi tắt gợi ý: `Ghi chú`), `Gợi ý AI tham khảo:` → **`Gợi ý tham khảo:`**.\n  - **Excel phiếu duyệt tự luận (`StudentExcelService.cs`):** đổi `Điểm AI` → **`Gợi ý`**, `Nhận xét AI` → **`Nhận xét`**.\n  - **Báo cáo HTML (`ExamReportService.cs`):** đổi `🤖 AI đề xuất:` → **`Gợi ý:`**, `🤖 Nhận xét AI:` → **`Nhận xét:`**.\n  - **Màn hình xem trước khi nhập (`EssayWordImportPreview.razor`, `TeacherExchangeModal.razor`):** đổi `AI gợi ý` → **`Gợi ý`**.\n- **Tương thích hoàn toàn mẫu cũ:**\n  - Hàm `IsHintColumnHeader` nhận diện cả cột cũ (`AI gợi ý` / `Điểm AI`) lẫn cột mới (`Gợi ý`) khi nhập lại tệp Word/Excel đã xuất trước đây.",
   "isMandatory": false,
-  "fileSizeBytes": 18610687
+  "fileSizeBytes": 18610623
 }
